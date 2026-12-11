@@ -23,7 +23,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="chaste-logo-60x60.jpg"/></td>
   <td id="projectalign">
-   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::8d34c4c5f3a11c528626501bf2bdff4e8ae2fcbf</span>
+   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::f8e77d3abcad25a6df2f8be47278f03c933c95d8</span>
    </div>
   </td>
  </tr>
@@ -312,7 +312,7 @@ Friends</h2></td></tr>
   </table>
   </dd>
 </dl>
-<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000072">Todo:</a></b></dt><dd>: if we create a linear system object outside a cardiac solver, these are gonna be the default solver and preconditioner. Not consitent with ChasteDefaults.xml though... </dd></dl>
+<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000070">Todo:</a></b></dt><dd>: if we create a linear system object outside a cardiac solver, these are gonna be the default solver and preconditioner. Not consitent with ChasteDefaults.xml though... </dd></dl>
 
 <p class="definition">Definition at line <a class="el" href="LinearSystem_8cpp_source.html#l00054">54</a> of file <a class="el" href="LinearSystem_8cpp_source.html">LinearSystem.cpp</a>.</p>
 
@@ -362,7 +362,7 @@ Friends</h2></td></tr>
   </table>
   </dd>
 </dl>
-<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000073">Todo:</a></b></dt><dd>: if we create a linear system object outside a cardiac solver, these are gonna be the default solver and preconditioner. Not consistent with ChasteDefaults.xml though... </dd></dl>
+<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000076">Todo:</a></b></dt><dd>: if we create a linear system object outside a cardiac solver, these are gonna be the default solver and preconditioner. Not consistent with ChasteDefaults.xml though... </dd></dl>
 
 <p class="definition">Definition at line <a class="el" href="LinearSystem_8cpp_source.html#l00146">146</a> of file <a class="el" href="LinearSystem_8cpp_source.html">LinearSystem.cpp</a>.</p>
 
@@ -405,7 +405,7 @@ Friends</h2></td></tr>
   </table>
   </dd>
 </dl>
-<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000074">Todo:</a></b></dt><dd>: if we create a linear system object outside a cardiac solver, these are gonna be the default solver and preconditioner. Not consitent with ChasteDefaults.xml though... </dd></dl>
+<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000077">Todo:</a></b></dt><dd>: if we create a linear system object outside a cardiac solver, these are gonna be the default solver and preconditioner. Not consitent with ChasteDefaults.xml though... </dd></dl>
 
 <p class="definition">Definition at line <a class="el" href="LinearSystem_8cpp_source.html#l00187">187</a> of file <a class="el" href="LinearSystem_8cpp_source.html">LinearSystem.cpp</a>.</p>
 
@@ -475,7 +475,7 @@ Friends</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>Destructor. </p>
-<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000075">Todo:</a></b></dt><dd>Never tested in linalg component </dd></dl>
+<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000078">Todo:</a></b></dt><dd>Never tested in linalg component </dd></dl>
 
 <p class="definition">Definition at line <a class="el" href="LinearSystem_8cpp_source.html#l00251">251</a> of file <a class="el" href="LinearSystem_8cpp_source.html">LinearSystem.cpp</a>.</p>
 
@@ -985,6 +985,8 @@ template&lt;size_t VECTOR_SIZE&gt; </div>
 
 <p class="reference">References <a class="el" href="LinearSystem_8hpp_source.html#l00085">mOwnershipRangeHi</a>, and <a class="el" href="LinearSystem_8hpp_source.html#l00084">mOwnershipRangeLo</a>.</p>
 
+<p class="reference">Referenced by <a class="el" href="BoundaryConditionsContainerImplementation_8hpp_source.html#l00599">BoundaryConditionsContainer&lt; ELEMENT_DIM, SPACE_DIM, 3 &gt;::HasNeumannBoundaryCondition()</a>.</p>
+
 </div>
 </div>
 <a id="a7de0fcd068e8af191231a7eb700548a2" name="a7de0fcd068e8af191231a7eb700548a2"></a>
@@ -1081,6 +1083,8 @@ template&lt;size_t VECTOR_SIZE&gt; </div>
 
 <p class="reference">References <a class="el" href="LinearSystem_8hpp_source.html#l00075">mLhsMatrix</a>.</p>
 
+<p class="reference">Referenced by <a class="el" href="BoundaryConditionsContainerImplementation_8hpp_source.html#l00520">BoundaryConditionsContainer&lt; ELEMENT_DIM, SPACE_DIM, 3 &gt;::ApplyDirichletToNonlinearJacobian()</a>.</p>
+
 </div>
 </div>
 <a id="ae62a5b33319b55b87eb203ae539d810c" name="ae62a5b33319b55b87eb203ae539d810c"></a>
@@ -1121,7 +1125,7 @@ template&lt;size_t VECTOR_SIZE&gt; </div>
       </table>
 </div><div class="memdoc">
 <p>Method to regenerate all KSP objects, including the solver and the preconditioner (e.g. after changing the PDE time step when using time adaptivity). </p>
-<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000083">Todo:</a></b></dt><dd>#1695 Store this number in a member variable. </dd></dl>
+<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000086">Todo:</a></b></dt><dd>#1695 Store this number in a member variable. </dd></dl>
 
 <p class="definition">Definition at line <a class="el" href="LinearSystem_8cpp_source.html#l01252">1252</a> of file <a class="el" href="LinearSystem_8cpp_source.html">LinearSystem.cpp</a>.</p>
 
@@ -1152,6 +1156,8 @@ template&lt;size_t VECTOR_SIZE&gt; </div>
 
 <p class="reference">References <a class="el" href="LinearSystem_8hpp_source.html#l00105">mDirichletBoundaryConditionsVector</a>.</p>
 
+<p class="reference">Referenced by <a class="el" href="BoundaryConditionsContainerImplementation_8hpp_source.html#l00547">BoundaryConditionsContainer&lt; ELEMENT_DIM, SPACE_DIM, 3 &gt;::Validate()</a>.</p>
+
 </div>
 </div>
 <a id="a3bb3a0a074662745bb035aaee9a3d6b3" name="a3bb3a0a074662745bb035aaee9a3d6b3"></a>
@@ -1174,7 +1180,7 @@ template&lt;size_t VECTOR_SIZE&gt; </div>
 
 <p class="reference">References <a class="el" href="LinearSystem_8hpp_source.html#l00075">mLhsMatrix</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="BoundaryConditionsContainerImplementation_8hpp_source.html#l00423">BoundaryConditionsContainer&lt; ELEMENT_DIM, SPACE_DIM, PROBLEM_DIM &gt;::ApplyPeriodicBcsToLinearProblem()</a>, <a class="el" href="OdeLinearSystemSolver_8cpp_source.html#l00060">OdeLinearSystemSolver::rGetLhsMatrix()</a>, <a class="el" href="AbstractAssemblerSolverHybrid_8hpp_source.html#l00111">AbstractAssemblerSolverHybrid&lt; ELEMENT_DIM, SPACE_DIM, PROBLEM_DIM, INTERPOLATION_LEVEL &gt;::SetupGivenLinearSystem()</a>, <a class="el" href="SimpleNewtonNonlinearSolver_8cpp_source.html#l00057">SimpleNewtonNonlinearSolver::Solve()</a>, and <a class="el" href="OdeLinearSystemSolver_8cpp_source.html#l00075">OdeLinearSystemSolver::SolveOneTimeStep()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="BoundaryConditionsContainerImplementation_8hpp_source.html#l00426">BoundaryConditionsContainer&lt; ELEMENT_DIM, SPACE_DIM, PROBLEM_DIM &gt;::ApplyPeriodicBcsToLinearProblem()</a>, <a class="el" href="OdeLinearSystemSolver_8cpp_source.html#l00060">OdeLinearSystemSolver::rGetLhsMatrix()</a>, <a class="el" href="AbstractAssemblerSolverHybrid_8hpp_source.html#l00111">AbstractAssemblerSolverHybrid&lt; ELEMENT_DIM, SPACE_DIM, PROBLEM_DIM, INTERPOLATION_LEVEL &gt;::SetupGivenLinearSystem()</a>, <a class="el" href="SimpleNewtonNonlinearSolver_8cpp_source.html#l00057">SimpleNewtonNonlinearSolver::Solve()</a>, and <a class="el" href="OdeLinearSystemSolver_8cpp_source.html#l00075">OdeLinearSystemSolver::SolveOneTimeStep()</a>.</p>
 
 </div>
 </div>
@@ -1220,7 +1226,7 @@ template&lt;size_t VECTOR_SIZE&gt; </div>
 
 <p class="reference">References <a class="el" href="LinearSystem_8hpp_source.html#l00077">mRhsVector</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="AbstractAssemblerSolverHybrid_8hpp_source.html#l00111">AbstractAssemblerSolverHybrid&lt; ELEMENT_DIM, SPACE_DIM, PROBLEM_DIM, INTERPOLATION_LEVEL &gt;::SetupGivenLinearSystem()</a>, <a class="el" href="SimpleNewtonNonlinearSolver_8cpp_source.html#l00057">SimpleNewtonNonlinearSolver::Solve()</a>, <a class="el" href="OdeLinearSystemSolver_8cpp_source.html#l00075">OdeLinearSystemSolver::SolveOneTimeStep()</a>, and <a class="el" href="BoundaryConditionsContainerImplementation_8hpp_source.html#l00550">BoundaryConditionsContainer&lt; ELEMENT_DIM, SPACE_DIM, 3 &gt;::Validate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="AbstractAssemblerSolverHybrid_8hpp_source.html#l00111">AbstractAssemblerSolverHybrid&lt; ELEMENT_DIM, SPACE_DIM, PROBLEM_DIM, INTERPOLATION_LEVEL &gt;::SetupGivenLinearSystem()</a>, <a class="el" href="SimpleNewtonNonlinearSolver_8cpp_source.html#l00057">SimpleNewtonNonlinearSolver::Solve()</a>, <a class="el" href="OdeLinearSystemSolver_8cpp_source.html#l00075">OdeLinearSystemSolver::SolveOneTimeStep()</a>, and <a class="el" href="BoundaryConditionsContainerImplementation_8hpp_source.html#l00547">BoundaryConditionsContainer&lt; ELEMENT_DIM, SPACE_DIM, 3 &gt;::Validate()</a>.</p>
 
 </div>
 </div>
@@ -1430,7 +1436,7 @@ template&lt;class Archive &gt; </div>
   </table>
   </dd>
 </dl>
-<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000076">Todo:</a></b></dt><dd>: shall we allow modifying the symmetry flag anytime? </dd></dl>
+<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000079">Todo:</a></b></dt><dd>: shall we allow modifying the symmetry flag anytime? </dd></dl>
 
 <p class="definition">Definition at line <a class="el" href="LinearSystem_8cpp_source.html#l00547">547</a> of file <a class="el" href="LinearSystem_8cpp_source.html">LinearSystem.cpp</a>.</p>
 
@@ -1554,10 +1560,10 @@ template&lt;class Archive &gt; </div>
   </table>
   </dd>
 </dl>
-<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000086">Todo:</a></b></dt><dd>: #1082 is this the way of defining a null pointer as the default value of pBathNodes? </dd></dl>
-<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000077">Todo:</a></b></dt><dd>: #1082 use a single pointer to abstract class </dd></dl>
-<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000078">Todo:</a></b></dt><dd>: #1082 use a single pointer to abstract class </dd></dl>
-<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000079">Todo:</a></b></dt><dd>: #1082 use a single pointer to abstract class </dd></dl>
+<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000069">Todo:</a></b></dt><dd>: #1082 is this the way of defining a null pointer as the default value of pBathNodes? </dd></dl>
+<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000080">Todo:</a></b></dt><dd>: #1082 use a single pointer to abstract class </dd></dl>
+<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000081">Todo:</a></b></dt><dd>: #1082 use a single pointer to abstract class </dd></dl>
+<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000082">Todo:</a></b></dt><dd>: #1082 use a single pointer to abstract class </dd></dl>
 
 <p class="definition">Definition at line <a class="el" href="LinearSystem_8cpp_source.html#l00617">617</a> of file <a class="el" href="LinearSystem_8cpp_source.html">LinearSystem.cpp</a>.</p>
 
@@ -1660,7 +1666,7 @@ template&lt;class Archive &gt; </div>
 
 <p class="reference">References <a class="el" href="LinearSystem_8hpp_source.html#l00077">mRhsVector</a>, and <a class="el" href="PetscVecTools_8cpp_source.html#l00054">PetscVecTools::SetElement()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="BoundaryConditionsContainerImplementation_8hpp_source.html#l00423">BoundaryConditionsContainer&lt; ELEMENT_DIM, SPACE_DIM, PROBLEM_DIM &gt;::ApplyPeriodicBcsToLinearProblem()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="BoundaryConditionsContainerImplementation_8hpp_source.html#l00426">BoundaryConditionsContainer&lt; ELEMENT_DIM, SPACE_DIM, PROBLEM_DIM &gt;::ApplyPeriodicBcsToLinearProblem()</a>.</p>
 
 </div>
 </div>
@@ -1725,9 +1731,9 @@ template&lt;class Archive &gt; </div>
   </table>
   </dd>
 </dl>
-<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000080">Todo:</a></b></dt><dd>This is a magic number. Do we want a warning here? </dd></dl>
-<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000081">Todo:</a></b></dt><dd>Should it be compulsory for the caller to supply this and manage the memory? </dd></dl>
-<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000082">Todo:</a></b></dt><dd>#1695 Store this number in a member variable. </dd></dl>
+<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000083">Todo:</a></b></dt><dd>This is a magic number. Do we want a warning here? </dd></dl>
+<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000084">Todo:</a></b></dt><dd>Should it be compulsory for the caller to supply this and manage the memory? </dd></dl>
+<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000085">Todo:</a></b></dt><dd>#1695 Store this number in a member variable. </dd></dl>
 
 <p class="definition">Definition at line <a class="el" href="LinearSystem_8cpp_source.html#l00677">677</a> of file <a class="el" href="LinearSystem_8cpp_source.html">LinearSystem.cpp</a>.</p>
 
@@ -1918,7 +1924,7 @@ template&lt;class Archive &gt; </div>
 
 <p class="reference">References <a class="el" href="LinearSystem_8hpp_source.html#l00075">mLhsMatrix</a>, and <a class="el" href="PetscMatTools_8cpp_source.html#l00109">PetscMatTools::ZeroRowsWithValueOnDiagonal()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="BoundaryConditionsContainerImplementation_8hpp_source.html#l00423">BoundaryConditionsContainer&lt; ELEMENT_DIM, SPACE_DIM, PROBLEM_DIM &gt;::ApplyPeriodicBcsToLinearProblem()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="BoundaryConditionsContainerImplementation_8hpp_source.html#l00426">BoundaryConditionsContainer&lt; ELEMENT_DIM, SPACE_DIM, PROBLEM_DIM &gt;::ApplyPeriodicBcsToLinearProblem()</a>.</p>
 
 </div>
 </div>
@@ -2517,7 +2523,7 @@ template&lt;class Archive &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000084">Todo:</a></b></dt><dd>Verify claim that ownership range for Vec and Mat is same. This should only matter for efficiency if the claim is false. </dd></dl>
+<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000065">Todo:</a></b></dt><dd>Verify claim that ownership range for Vec and Mat is same. This should only matter for efficiency if the claim is false. </dd></dl>
 <p>For parallel code. Stores lowest index of vectors and lowest row of matrix stored locally. </p>
 
 <p class="definition">Definition at line <a class="el" href="LinearSystem_8hpp_source.html#l00084">84</a> of file <a class="el" href="LinearSystem_8hpp_source.html">LinearSystem.hpp</a>.</p>
@@ -2572,7 +2578,7 @@ template&lt;class Archive &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000085">Todo:</a></b></dt><dd>: #1082 Create an abstract class for the preconditioners and use a single pointer </dd></dl>
+<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000067">Todo:</a></b></dt><dd>: #1082 Create an abstract class for the preconditioners and use a single pointer </dd></dl>
 <p>Stores a pointer to a purpose-build preconditioner </p>
 
 <p class="definition">Definition at line <a class="el" href="LinearSystem_8hpp_source.html#l00109">109</a> of file <a class="el" href="LinearSystem_8hpp_source.html">LinearSystem.hpp</a>.</p>
