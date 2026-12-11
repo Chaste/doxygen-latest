@@ -23,7 +23,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="chaste-logo-60x60.jpg"/></td>
   <td id="projectalign">
-   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::f8e77d3abcad25a6df2f8be47278f03c933c95d8</span>
+   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::cc7bd9cca48d93c9b506b47af1eafddbb11effc1</span>
    </div>
   </td>
  </tr>
@@ -307,9 +307,9 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </dl>
 <p>Note that the domain size may be increased because each process should have at least one slice of boxes in the largest dimension. For example, if the box size is 1 and the domain is [(0,0,0), (3,3,3)] then, if there are more than 3 processes the domain will be swollen to [(0,0,0), (3,3,num_procs)]. The user is warned when this happens. </p>
 
-<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00045">45</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00047">47</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="DistributedVectorFactory_8hpp_source.html#l00204">DistributedVectorFactory::GetHigh()</a>, <a class="el" href="DistributedVectorFactory_8hpp_source.html#l00212">DistributedVectorFactory::GetLow()</a>, <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00231">DistributedBoxCollection&lt; DIM &gt;::GetNumLocalRows()</a>, <a class="el" href="PetscTools_8cpp_source.html#l00108">PetscTools::GetNumProcs()</a>, <a class="el" href="DistributedBoxCollection_8hpp_source.html#l00060">DistributedBoxCollection&lt; DIM &gt;::mBoxes</a>, <a class="el" href="DistributedBoxCollection_8hpp_source.html#l00084">DistributedBoxCollection&lt; DIM &gt;::mBoxWidth</a>, <a class="el" href="DistributedBoxCollection_8hpp_source.html#l00081">DistributedBoxCollection&lt; DIM &gt;::mDomainSize</a>, <a class="el" href="DistributedBoxCollection_8hpp_source.html#l00114">DistributedBoxCollection&lt; DIM &gt;::mIsPeriodicAcrossProcs</a>, <a class="el" href="DistributedBoxCollection_8hpp_source.html#l00105">DistributedBoxCollection&lt; DIM &gt;::mIsPeriodicInX</a>, <a class="el" href="DistributedBoxCollection_8hpp_source.html#l00108">DistributedBoxCollection&lt; DIM &gt;::mIsPeriodicInY</a>, <a class="el" href="DistributedBoxCollection_8hpp_source.html#l00111">DistributedBoxCollection&lt; DIM &gt;::mIsPeriodicInZ</a>, <a class="el" href="DistributedBoxCollection_8hpp_source.html#l00102">DistributedBoxCollection&lt; DIM &gt;::mMaxBoxIndex</a>, <a class="el" href="DistributedBoxCollection_8hpp_source.html#l00099">DistributedBoxCollection&lt; DIM &gt;::mMinBoxIndex</a>, <a class="el" href="DistributedBoxCollection_8hpp_source.html#l00087">DistributedBoxCollection&lt; DIM &gt;::mNumBoxes</a>, <a class="el" href="DistributedBoxCollection_8hpp_source.html#l00090">DistributedBoxCollection&lt; DIM &gt;::mNumBoxesEachDirection</a>, <a class="el" href="DistributedBoxCollection_8hpp_source.html#l00093">DistributedBoxCollection&lt; DIM &gt;::mNumBoxesInAFace</a>, <a class="el" href="DistributedBoxCollection_8hpp_source.html#l00123">DistributedBoxCollection&lt; DIM &gt;::mpDistributedBoxStackFactory</a>, <a class="el" href="DistributedBoxCollection_8hpp_source.html#l00120">DistributedBoxCollection&lt; DIM &gt;::msFudge</a>, and <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00131">DistributedBoxCollection&lt; DIM &gt;::SetupHaloBoxes()</a>.</p>
+<p class="reference">References <a class="el" href="DistributedVectorFactory_8hpp_source.html#l00204">DistributedVectorFactory::GetHigh()</a>, <a class="el" href="DistributedVectorFactory_8hpp_source.html#l00212">DistributedVectorFactory::GetLow()</a>, <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00233">DistributedBoxCollection&lt; DIM &gt;::GetNumLocalRows()</a>, <a class="el" href="PetscTools_8cpp_source.html#l00108">PetscTools::GetNumProcs()</a>, <a class="el" href="DistributedBoxCollection_8hpp_source.html#l00060">DistributedBoxCollection&lt; DIM &gt;::mBoxes</a>, <a class="el" href="DistributedBoxCollection_8hpp_source.html#l00084">DistributedBoxCollection&lt; DIM &gt;::mBoxWidth</a>, <a class="el" href="DistributedBoxCollection_8hpp_source.html#l00081">DistributedBoxCollection&lt; DIM &gt;::mDomainSize</a>, <a class="el" href="DistributedBoxCollection_8hpp_source.html#l00114">DistributedBoxCollection&lt; DIM &gt;::mIsPeriodicAcrossProcs</a>, <a class="el" href="DistributedBoxCollection_8hpp_source.html#l00105">DistributedBoxCollection&lt; DIM &gt;::mIsPeriodicInX</a>, <a class="el" href="DistributedBoxCollection_8hpp_source.html#l00108">DistributedBoxCollection&lt; DIM &gt;::mIsPeriodicInY</a>, <a class="el" href="DistributedBoxCollection_8hpp_source.html#l00111">DistributedBoxCollection&lt; DIM &gt;::mIsPeriodicInZ</a>, <a class="el" href="DistributedBoxCollection_8hpp_source.html#l00102">DistributedBoxCollection&lt; DIM &gt;::mMaxBoxIndex</a>, <a class="el" href="DistributedBoxCollection_8hpp_source.html#l00099">DistributedBoxCollection&lt; DIM &gt;::mMinBoxIndex</a>, <a class="el" href="DistributedBoxCollection_8hpp_source.html#l00087">DistributedBoxCollection&lt; DIM &gt;::mNumBoxes</a>, <a class="el" href="DistributedBoxCollection_8hpp_source.html#l00090">DistributedBoxCollection&lt; DIM &gt;::mNumBoxesEachDirection</a>, <a class="el" href="DistributedBoxCollection_8hpp_source.html#l00093">DistributedBoxCollection&lt; DIM &gt;::mNumBoxesInAFace</a>, <a class="el" href="DistributedBoxCollection_8hpp_source.html#l00123">DistributedBoxCollection&lt; DIM &gt;::mpDistributedBoxStackFactory</a>, <a class="el" href="DistributedBoxCollection_8hpp_source.html#l00120">DistributedBoxCollection&lt; DIM &gt;::msFudge</a>, and <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00133">DistributedBoxCollection&lt; DIM &gt;::SetupHaloBoxes()</a>.</p>
 
 </div>
 </div>
@@ -331,7 +331,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <p>Destructor - frees memory allocated to distributed vector. </p>
 
-<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00112">112</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00114">114</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
 
 </div>
 </div>
@@ -372,7 +372,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l01779">1779</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l01774">1774</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
 
 <p class="reference">References <a class="el" href="Box_8cpp_source.html#l00056">Box&lt; DIM &gt;::rGetNodesContained()</a>.</p>
 
@@ -414,7 +414,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l01751">1751</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l01746">1746</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
 
 </div>
 </div>
@@ -443,7 +443,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>the global index of the box that contains the rLocation. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00315">315</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00317">317</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
 
 </div>
 </div>
@@ -472,7 +472,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>the global index of the box that contains pNode. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00307">307</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00309">309</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
 
 <p class="reference">References <a class="el" href="Node_8cpp_source.html#l00139">Node&lt; SPACE_DIM &gt;::rGetLocation()</a>.</p>
 
@@ -507,7 +507,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 <dl class="section return"><dt>Returns</dt><dd>the global index of the box in the collection. </dd></dl>
 <dl class="todo"><dt><b><a class="el" href="todo.html#_todo000131">Todo:</a></b></dt><dd>#2308 etc. We need to make allowance for periodicity here... </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00273">273</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00275">275</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
 
 </div>
 </div>
@@ -537,7 +537,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>the grid indices (boxes across, boxes up, boxes deep) of a box </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00357">357</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00359">359</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
 
 </div>
 </div>
@@ -577,7 +577,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l01707">1707</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l01702">1702</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
 
 </div>
 </div>
@@ -617,7 +617,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l01668">1668</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l01663">1663</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
 
 </div>
 </div>
@@ -640,7 +640,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 <p>Calculate how many cells lie in each strip / face of boxes, used in load balancing</p>
 <dl class="section return"><dt>Returns</dt><dd>A vector containing the number of nodes in each of the strips of boxes. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l01844">1844</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l01839">1839</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
 
 </div>
 </div>
@@ -662,7 +662,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <p>Remove the list of nodes stored in each box. </p>
 
-<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00118">118</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00120">120</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
 
 </div>
 </div>
@@ -684,7 +684,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <dl class="section return"><dt>Returns</dt><dd>Whether or not the local boxes have been set up. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00435">435</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00437">437</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
 
 </div>
 </div>
@@ -706,7 +706,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <dl class="section return"><dt>Returns</dt><dd><a class="el" href="classDistributedBoxCollection.html#a0ae4ec12bc5bcae9771034f378a3bb6b">mBoxWidth</a> </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00441">441</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00443">443</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
 
 </div>
 </div>
@@ -728,7 +728,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <dl class="section return"><dt>Returns</dt><dd>Whether the domain is periodic across processors </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00465">465</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00467">467</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
 
 </div>
 </div>
@@ -750,7 +750,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <p>A function to get whether each dimension is periodic </p><dl class="section return"><dt>Returns</dt><dd>A vector containing booleans of the periodicity </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00471">471</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00473">473</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
 
 </div>
 </div>
@@ -772,7 +772,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <dl class="section return"><dt>Returns</dt><dd>Whether the domain is periodic in x </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00447">447</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00449">449</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
 
 </div>
 </div>
@@ -794,7 +794,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <dl class="section return"><dt>Returns</dt><dd>Whether the domain is periodic in y </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00453">453</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00455">455</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
 
 </div>
 </div>
@@ -816,7 +816,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <dl class="section return"><dt>Returns</dt><dd>Whether the domain is periodic in z </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00459">459</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00461">461</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
 
 </div>
 </div>
@@ -838,7 +838,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <dl class="section return"><dt>Returns</dt><dd>the total (global) number of boxes. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00417">417</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00419">419</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
 
 </div>
 </div>
@@ -860,7 +860,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <dl class="section return"><dt>Returns</dt><dd>the number of locally owned boxes. Not including halos. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00423">423</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00425">425</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
 
 </div>
 </div>
@@ -882,9 +882,9 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <dl class="section return"><dt>Returns</dt><dd>the number of local rows / faces (2d, 3d) of boxes owned. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00231">231</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00233">233</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00045">DistributedBoxCollection&lt; DIM &gt;::DistributedBoxCollection()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00047">DistributedBoxCollection&lt; DIM &gt;::DistributedBoxCollection()</a>.</p>
 
 </div>
 </div>
@@ -906,7 +906,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <dl class="section return"><dt>Returns</dt><dd>the number of rows in the DIM-1th direction on this process. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00495">495</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00497">497</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
 
 </div>
 </div>
@@ -936,7 +936,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>the ID of the process that should own the node. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l01617">1617</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l01612">1612</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
 
 <p class="reference">References <a class="el" href="PetscTools_8cpp_source.html#l00120">PetscTools::AmMaster()</a>, <a class="el" href="PetscTools_8cpp_source.html#l00126">PetscTools::AmTopMost()</a>, <a class="el" href="PetscTools_8cpp_source.html#l00114">PetscTools::GetMyRank()</a>, and <a class="el" href="PetscTools_8cpp_source.html#l00108">PetscTools::GetNumProcs()</a>.</p>
 
@@ -967,7 +967,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>whether the box with global index globalIndex is owned by this process. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00237">237</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00239">239</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="FineCoarseMeshPair_8cpp_source.html#l00104">FineCoarseMeshPair&lt; DIM &gt;::SetUpBoxes()</a>.</p>
 
@@ -998,7 +998,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>whether the box with global index globalIndex is a halo to this process. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00243">243</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00245">245</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
 
 </div>
 </div>
@@ -1028,7 +1028,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>whether the box is interior or not. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00265">265</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00267">267</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
 
 </div>
 </div>
@@ -1057,7 +1057,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>whether the point at location is owned on this process. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l01609">1609</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l01604">1604</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
 
 </div>
 </div>
@@ -1086,7 +1086,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>whether the point at pNode-&gt;rGetLocation() is owned on this process. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l01601">1601</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l01596">1596</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="FineCoarseMeshPair_8cpp_source.html#l00104">FineCoarseMeshPair&lt; DIM &gt;::SetUpBoxes()</a>.</p>
 
@@ -1120,7 +1120,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 <p>Shift information on distribution of nodes to the right, so processes can manage their left/bottom/back boundary (1d/2d/3d)</p>
 <p>Calculate change in balance of loads by shifting the left/bottom boundary in either direction</p>
 
-<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00501">501</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00503">503</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
 
 <p class="reference">References <a class="el" href="PetscTools_8cpp_source.html#l00120">PetscTools::AmMaster()</a>, <a class="el" href="PetscTools_8cpp_source.html#l00126">PetscTools::AmTopMost()</a>, and <a class="el" href="PetscTools_8cpp_source.html#l00114">PetscTools::GetMyRank()</a>.</p>
 
@@ -1151,7 +1151,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>a reference to the box with global index boxIndex. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00394">394</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00396">396</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="FineCoarseMeshPair_8cpp_source.html#l00561">FineCoarseMeshPair&lt; DIM &gt;::CollectElementsInContainingBox()</a>, <a class="el" href="FineCoarseMeshPair_8cpp_source.html#l00574">FineCoarseMeshPair&lt; DIM &gt;::CollectElementsInLocalBoxes()</a>, and <a class="el" href="FineCoarseMeshPair_8cpp_source.html#l00104">FineCoarseMeshPair&lt; DIM &gt;::SetUpBoxes()</a>.</p>
 
@@ -1175,7 +1175,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <dl class="section return"><dt>Returns</dt><dd><a class="el" href="classDistributedBoxCollection.html#aca8f91ce0b00c1df223172c8fade4f96">mDomainSize</a> </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00429">429</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00431">431</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
 
 </div>
 </div>
@@ -1204,7 +1204,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>a reference to the halo box with global index boxIndex. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00407">407</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00409">409</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
 
 </div>
 </div>
@@ -1226,7 +1226,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <dl class="section return"><dt>Returns</dt><dd><a class="el" href="classDistributedBoxCollection.html#a4f51c0505c66f0125e412213e878fbfb">mHaloNodesRight</a> the list of nodes that are close to the left boundary </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l01656">1656</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l01651">1651</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
 
 </div>
 </div>
@@ -1248,7 +1248,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <dl class="section return"><dt>Returns</dt><dd><a class="el" href="classDistributedBoxCollection.html#a4f51c0505c66f0125e412213e878fbfb">mHaloNodesRight</a> the list of nodes that are close to the right boundary </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l01650">1650</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l01645">1645</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
 
 </div>
 </div>
@@ -1278,7 +1278,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>the set containing the indices of boxes local to box boxIndex. i.e. the box boxIndex itself and its nearest-neighbours. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l01593">1593</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l01588">1588</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="FineCoarseMeshPair_8cpp_source.html#l00574">FineCoarseMeshPair&lt; DIM &gt;::CollectElementsInLocalBoxes()</a>.</p>
 
@@ -1359,7 +1359,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l01662">1662</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l01657">1657</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
 
 </div>
 </div>
@@ -1381,7 +1381,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <p>Set up the local boxes (ie itself and its nearest-neighbours) for each of the boxes. </p>
 
-<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00842">842</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00837">837</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
 
 <p class="reference">References <a class="el" href="Exception_8hpp_source.html#l00227">NEVER_REACHED</a>.</p>
 
@@ -1416,9 +1416,9 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 <p>Setup the halo box structure on this process. (Private method since this is called as a helper method by the constructor.)</p>
 <p>Sets up the containers mHaloBoxes, mHalosRight, mHalosLeft </p>
 
-<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00131">131</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00133">133</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00045">DistributedBoxCollection&lt; DIM &gt;::DistributedBoxCollection()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00047">DistributedBoxCollection&lt; DIM &gt;::DistributedBoxCollection()</a>.</p>
 
 </div>
 </div>
@@ -1440,7 +1440,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <p>Set up the local boxes (ie itself and its nearest-neighbours) for each of the boxes. This method just sets up half of the local boxes (for example, in 1D, local boxes for box0 = {1} local boxes for box1 = {2} not {0,2}, and so on. Similar to 2d, 3d. </p>
 
-<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00589">589</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00584">584</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
 
 <p class="reference">References <a class="el" href="Exception_8hpp_source.html#l00156">EXCEPTION</a>, and <a class="el" href="Exception_8hpp_source.html#l00227">NEVER_REACHED</a>.</p>
 
@@ -1464,7 +1464,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <p>Update the halo boxes on this process, by transferring the nodes to be sent into the lists mHaloNodesRight / Left. </p>
 
-<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00204">204</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00206">206</a> of file <a class="el" href="DistributedBoxCollection_8cpp_source.html">DistributedBoxCollection.cpp</a>.</p>
 
 </div>
 </div>
@@ -1575,7 +1575,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 
 <p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8hpp_source.html#l00060">60</a> of file <a class="el" href="DistributedBoxCollection_8hpp_source.html">DistributedBoxCollection.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00045">DistributedBoxCollection&lt; DIM &gt;::DistributedBoxCollection()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00047">DistributedBoxCollection&lt; DIM &gt;::DistributedBoxCollection()</a>.</p>
 
 </div>
 </div>
@@ -1604,7 +1604,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 
 <p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8hpp_source.html#l00084">84</a> of file <a class="el" href="DistributedBoxCollection_8hpp_source.html">DistributedBoxCollection.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00045">DistributedBoxCollection&lt; DIM &gt;::DistributedBoxCollection()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00047">DistributedBoxCollection&lt; DIM &gt;::DistributedBoxCollection()</a>.</p>
 
 </div>
 </div>
@@ -1660,7 +1660,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 
 <p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8hpp_source.html#l00081">81</a> of file <a class="el" href="DistributedBoxCollection_8hpp_source.html">DistributedBoxCollection.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00045">DistributedBoxCollection&lt; DIM &gt;::DistributedBoxCollection()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00047">DistributedBoxCollection&lt; DIM &gt;::DistributedBoxCollection()</a>.</p>
 
 </div>
 </div>
@@ -1851,7 +1851,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 
 <p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8hpp_source.html#l00114">114</a> of file <a class="el" href="DistributedBoxCollection_8hpp_source.html">DistributedBoxCollection.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00045">DistributedBoxCollection&lt; DIM &gt;::DistributedBoxCollection()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00047">DistributedBoxCollection&lt; DIM &gt;::DistributedBoxCollection()</a>.</p>
 
 </div>
 </div>
@@ -1880,7 +1880,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 
 <p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8hpp_source.html#l00105">105</a> of file <a class="el" href="DistributedBoxCollection_8hpp_source.html">DistributedBoxCollection.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00045">DistributedBoxCollection&lt; DIM &gt;::DistributedBoxCollection()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00047">DistributedBoxCollection&lt; DIM &gt;::DistributedBoxCollection()</a>.</p>
 
 </div>
 </div>
@@ -1909,7 +1909,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 
 <p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8hpp_source.html#l00108">108</a> of file <a class="el" href="DistributedBoxCollection_8hpp_source.html">DistributedBoxCollection.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00045">DistributedBoxCollection&lt; DIM &gt;::DistributedBoxCollection()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00047">DistributedBoxCollection&lt; DIM &gt;::DistributedBoxCollection()</a>.</p>
 
 </div>
 </div>
@@ -1938,7 +1938,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 
 <p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8hpp_source.html#l00111">111</a> of file <a class="el" href="DistributedBoxCollection_8hpp_source.html">DistributedBoxCollection.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00045">DistributedBoxCollection&lt; DIM &gt;::DistributedBoxCollection()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00047">DistributedBoxCollection&lt; DIM &gt;::DistributedBoxCollection()</a>.</p>
 
 </div>
 </div>
@@ -1994,7 +1994,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 
 <p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8hpp_source.html#l00102">102</a> of file <a class="el" href="DistributedBoxCollection_8hpp_source.html">DistributedBoxCollection.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00045">DistributedBoxCollection&lt; DIM &gt;::DistributedBoxCollection()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00047">DistributedBoxCollection&lt; DIM &gt;::DistributedBoxCollection()</a>.</p>
 
 </div>
 </div>
@@ -2023,7 +2023,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 
 <p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8hpp_source.html#l00099">99</a> of file <a class="el" href="DistributedBoxCollection_8hpp_source.html">DistributedBoxCollection.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00045">DistributedBoxCollection&lt; DIM &gt;::DistributedBoxCollection()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00047">DistributedBoxCollection&lt; DIM &gt;::DistributedBoxCollection()</a>.</p>
 
 </div>
 </div>
@@ -2052,7 +2052,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 
 <p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8hpp_source.html#l00087">87</a> of file <a class="el" href="DistributedBoxCollection_8hpp_source.html">DistributedBoxCollection.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00045">DistributedBoxCollection&lt; DIM &gt;::DistributedBoxCollection()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00047">DistributedBoxCollection&lt; DIM &gt;::DistributedBoxCollection()</a>.</p>
 
 </div>
 </div>
@@ -2081,7 +2081,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 
 <p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8hpp_source.html#l00090">90</a> of file <a class="el" href="DistributedBoxCollection_8hpp_source.html">DistributedBoxCollection.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00045">DistributedBoxCollection&lt; DIM &gt;::DistributedBoxCollection()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00047">DistributedBoxCollection&lt; DIM &gt;::DistributedBoxCollection()</a>.</p>
 
 </div>
 </div>
@@ -2110,7 +2110,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 
 <p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8hpp_source.html#l00093">93</a> of file <a class="el" href="DistributedBoxCollection_8hpp_source.html">DistributedBoxCollection.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00045">DistributedBoxCollection&lt; DIM &gt;::DistributedBoxCollection()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00047">DistributedBoxCollection&lt; DIM &gt;::DistributedBoxCollection()</a>.</p>
 
 </div>
 </div>
@@ -2139,7 +2139,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 
 <p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8hpp_source.html#l00123">123</a> of file <a class="el" href="DistributedBoxCollection_8hpp_source.html">DistributedBoxCollection.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00045">DistributedBoxCollection&lt; DIM &gt;::DistributedBoxCollection()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00047">DistributedBoxCollection&lt; DIM &gt;::DistributedBoxCollection()</a>.</p>
 
 </div>
 </div>
@@ -2168,7 +2168,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 
 <p class="definition">Definition at line <a class="el" href="DistributedBoxCollection_8hpp_source.html#l00120">120</a> of file <a class="el" href="DistributedBoxCollection_8hpp_source.html">DistributedBoxCollection.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00045">DistributedBoxCollection&lt; DIM &gt;::DistributedBoxCollection()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="DistributedBoxCollection_8cpp_source.html#l00047">DistributedBoxCollection&lt; DIM &gt;::DistributedBoxCollection()</a>.</p>
 
 </div>
 </div>
