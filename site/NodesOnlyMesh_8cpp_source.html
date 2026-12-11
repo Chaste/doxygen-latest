@@ -23,7 +23,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="chaste-logo-60x60.jpg"/></td>
   <td id="projectalign">
-   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::cc7bd9cca48d93c9b506b47af1eafddbb11effc1</span>
+   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::1754ac96e9f992a48c39c02086b3712aa391dc19</span>
    </div>
   </td>
  </tr>
@@ -103,87 +103,87 @@ $(document).ready(function(){initNavTree('NodesOnlyMesh_8cpp_source.html',''); i
 <div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span><span class="comment"></span> </div>
 <div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span><span class="comment">*/</span></div>
 <div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span> </div>
-<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span><span class="preprocessor">#include &lt;map&gt;</span></div>
-<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span><span class="preprocessor">#include &quot;NodesOnlyMesh.hpp&quot;</span></div>
-<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span><span class="preprocessor">#include &quot;ChasteCuboid.hpp&quot;</span></div>
-<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span> </div>
-<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span><span class="keyword">template</span>&lt;<span class="keywordtype">unsigned</span> SPACE_DIM&gt;</div>
-<div class="foldopen" id="foldopen00041" data-start="{" data-end="}">
-<div class="line"><a id="l00041" name="l00041"></a><span class="lineno"><a class="line" href="classNodesOnlyMesh.html#aea50a7a6b55a11283e5766e72ecb4f56">   41</a></span><a class="code hl_function" href="classNodesOnlyMesh.html#aea50a7a6b55a11283e5766e72ecb4f56">NodesOnlyMesh&lt;SPACE_DIM&gt;::NodesOnlyMesh</a>()</div>
-<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>        : <a class="code hl_class" href="classMutableMesh.html">MutableMesh</a>&lt;SPACE_DIM, SPACE_DIM&gt;(),</div>
-<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>          mMaximumInteractionDistance(1.0),</div>
-<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>          mIndexCounter(0u),</div>
-<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>          mMinimumNodeDomainBoundarySeparation(1.0),</div>
-<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>          mMaxAddedNodeIndex(0u),</div>
-<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>          mpBoxCollection(nullptr),</div>
-<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>          mCalculateNodeNeighbours(true)</div>
-<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>{</div>
-<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>}</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span><span class="preprocessor">#include &lt;algorithm&gt;</span></div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span> </div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span><span class="preprocessor">#include &lt;map&gt;</span></div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span><span class="preprocessor">#include &quot;NodesOnlyMesh.hpp&quot;</span></div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span><span class="preprocessor">#include &quot;ChasteCuboid.hpp&quot;</span></div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span> </div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span><span class="keyword">template</span>&lt;<span class="keywordtype">unsigned</span> SPACE_DIM&gt;</div>
+<div class="foldopen" id="foldopen00043" data-start="{" data-end="}">
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno"><a class="line" href="classNodesOnlyMesh.html#aea50a7a6b55a11283e5766e72ecb4f56">   43</a></span><a class="code hl_function" href="classNodesOnlyMesh.html#aea50a7a6b55a11283e5766e72ecb4f56">NodesOnlyMesh&lt;SPACE_DIM&gt;::NodesOnlyMesh</a>()</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>        : <a class="code hl_class" href="classMutableMesh.html">MutableMesh</a>&lt;SPACE_DIM, SPACE_DIM&gt;(),</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>          mMaximumInteractionDistance(1.0),</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>          mIndexCounter(0u),</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>          mMinimumNodeDomainBoundarySeparation(1.0),</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>          mMaxAddedNodeIndex(0u),</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>          mpBoxCollection(nullptr),</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>          mCalculateNodeNeighbours(true)</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>{</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>}</div>
 </div>
-<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span> </div>
-<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span><span class="keyword">template</span>&lt;<span class="keywordtype">unsigned</span> SPACE_DIM&gt;</div>
-<div class="foldopen" id="foldopen00053" data-start="{" data-end="}">
-<div class="line"><a id="l00053" name="l00053"></a><span class="lineno"><a class="line" href="classNodesOnlyMesh.html#a6854be0c56074ebc7f5097de6728a8be">   53</a></span><a class="code hl_function" href="classNodesOnlyMesh.html#a6854be0c56074ebc7f5097de6728a8be">NodesOnlyMesh&lt;SPACE_DIM&gt;::~NodesOnlyMesh</a>()</div>
-<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>{</div>
-<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>    Clear();</div>
-<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>    ClearBoxCollection();</div>
-<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>}</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span> </div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span><span class="keyword">template</span>&lt;<span class="keywordtype">unsigned</span> SPACE_DIM&gt;</div>
+<div class="foldopen" id="foldopen00055" data-start="{" data-end="}">
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno"><a class="line" href="classNodesOnlyMesh.html#a6854be0c56074ebc7f5097de6728a8be">   55</a></span><a class="code hl_function" href="classNodesOnlyMesh.html#a6854be0c56074ebc7f5097de6728a8be">NodesOnlyMesh&lt;SPACE_DIM&gt;::~NodesOnlyMesh</a>()</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>{</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>    Clear();</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>    ClearBoxCollection();</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>}</div>
 </div>
-<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span> </div>
-<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span><span class="keyword">template</span>&lt;<span class="keywordtype">unsigned</span> SPACE_DIM&gt;</div>
-<div class="foldopen" id="foldopen00060" data-start="{" data-end="}">
-<div class="line"><a id="l00060" name="l00060"></a><span class="lineno"><a class="line" href="classNodesOnlyMesh.html#a22b796bc5befd6698fde4d25b6201e77">   60</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classNodesOnlyMesh.html#a22b796bc5befd6698fde4d25b6201e77">NodesOnlyMesh&lt;SPACE_DIM&gt;::ConstructNodesWithoutMesh</a>(<span class="keyword">const</span> std::vector&lt;<a class="code hl_class" href="classNode.html">Node&lt;SPACE_DIM&gt;</a>*&gt;&amp; rNodes, <span class="keywordtype">double</span> maxInteractionDistance)</div>
-<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>{</div>
-<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>    assert(maxInteractionDistance &gt; 0.0 &amp;&amp; maxInteractionDistance &lt; DBL_MAX);</div>
-<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>    mMaximumInteractionDistance = maxInteractionDistance;</div>
-<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span> </div>
-<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>    mMinimumNodeDomainBoundarySeparation = mMaximumInteractionDistance;</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span> </div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span><span class="keyword">template</span>&lt;<span class="keywordtype">unsigned</span> SPACE_DIM&gt;</div>
+<div class="foldopen" id="foldopen00062" data-start="{" data-end="}">
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno"><a class="line" href="classNodesOnlyMesh.html#a22b796bc5befd6698fde4d25b6201e77">   62</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classNodesOnlyMesh.html#a22b796bc5befd6698fde4d25b6201e77">NodesOnlyMesh&lt;SPACE_DIM&gt;::ConstructNodesWithoutMesh</a>(<span class="keyword">const</span> std::vector&lt;<a class="code hl_class" href="classNode.html">Node&lt;SPACE_DIM&gt;</a>*&gt;&amp; rNodes, <span class="keywordtype">double</span> maxInteractionDistance)</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>{</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>    assert(maxInteractionDistance &gt; 0.0 &amp;&amp; maxInteractionDistance &lt; DBL_MAX);</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>    mMaximumInteractionDistance = maxInteractionDistance;</div>
 <div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span> </div>
-<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>    Clear();</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>    mMinimumNodeDomainBoundarySeparation = mMaximumInteractionDistance;</div>
 <div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span> </div>
-<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>    SetUpBoxCollection(rNodes);</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>    Clear();</div>
 <div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span> </div>
-<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>    mLocalInitialNodes.resize(rNodes.size(), <span class="keyword">false</span>);</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>    SetUpBoxCollection(rNodes);</div>
 <div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span> </div>
-<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>    <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> i=0; i&lt;rNodes.size(); i++)</div>
-<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>    {</div>
-<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>        <span class="keywordflow">if</span> (mpBoxCollection-&gt;IsOwned(rNodes[i]))</div>
-<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>        {</div>
-<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>            assert(!rNodes[i]-&gt;IsDeleted());</div>
-<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span> </div>
-<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>            mLocalInitialNodes[i] = <span class="keyword">true</span>;</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>    mLocalInitialNodes.resize(rNodes.size(), <span class="keyword">false</span>);</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span> </div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>    <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> i=0; i&lt;rNodes.size(); i++)</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>    {</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>        <span class="keywordflow">if</span> (mpBoxCollection-&gt;IsOwned(rNodes[i]))</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>        {</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>            assert(!rNodes[i]-&gt;IsDeleted());</div>
 <div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span> </div>
-<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>            <span class="comment">// Create a copy of the node, sharing its location</span></div>
-<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>            c_vector&lt;double, SPACE_DIM&gt; location = rNodes[i]-&gt;rGetLocation();</div>
-<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>            <a class="code hl_class" href="classNode.html">Node&lt;SPACE_DIM&gt;</a>* p_node_copy = <span class="keyword">new</span> <a class="code hl_class" href="classNode.html">Node&lt;SPACE_DIM&gt;</a>(GetNextAvailableIndex(), location);</div>
-<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span> </div>
-<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>            p_node_copy-&gt;<a class="code hl_function" href="classNode.html#a4190e5b6589fc27676fc1ecc8cfb9475">SetRadius</a>(0.5);</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>            mLocalInitialNodes[i] = <span class="keyword">true</span>;</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span> </div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>            <span class="comment">// Create a copy of the node, sharing its location</span></div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>            c_vector&lt;double, SPACE_DIM&gt; location = rNodes[i]-&gt;rGetLocation();</div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>            <a class="code hl_class" href="classNode.html">Node&lt;SPACE_DIM&gt;</a>* p_node_copy = <span class="keyword">new</span> <a class="code hl_class" href="classNode.html">Node&lt;SPACE_DIM&gt;</a>(GetNextAvailableIndex(), location);</div>
 <div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span> </div>
-<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>            <span class="comment">// If the original node has attributes, then copy these</span></div>
-<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>            <span class="keywordflow">if</span> (rNodes[i]-&gt;HasNodeAttributes())</div>
-<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>            {</div>
-<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>                p_node_copy-&gt;<a class="code hl_function" href="classNode.html#a22167568c4f6b3bf3e144109929761d0">rGetNodeAttributes</a>() = rNodes[i]-&gt;rGetNodeAttributes();</div>
-<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>            }</div>
-<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span> </div>
-<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>            this-&gt;mNodes.push_back(p_node_copy);</div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>            p_node_copy-&gt;<a class="code hl_function" href="classNode.html#a4190e5b6589fc27676fc1ecc8cfb9475">SetRadius</a>(0.5);</div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span> </div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>            <span class="comment">// If the original node has attributes, then copy these</span></div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>            <span class="keywordflow">if</span> (rNodes[i]-&gt;HasNodeAttributes())</div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>            {</div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>                p_node_copy-&gt;<a class="code hl_function" href="classNode.html#a22167568c4f6b3bf3e144109929761d0">rGetNodeAttributes</a>() = rNodes[i]-&gt;rGetNodeAttributes();</div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>            }</div>
 <div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span> </div>
-<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>            <span class="comment">// Update the node map</span></div>
-<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>            mNodesMapping[p_node_copy-&gt;<a class="code hl_function" href="classNode.html#ab316c0b1ee76c5a0eecde5d38320f418">GetIndex</a>()] = this-&gt;mNodes.size()-1;</div>
-<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>        }</div>
-<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>    }</div>
-<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>}</div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>            this-&gt;mNodes.push_back(p_node_copy);</div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span> </div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>            <span class="comment">// Update the node map</span></div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>            mNodesMapping[p_node_copy-&gt;<a class="code hl_function" href="classNode.html#ab316c0b1ee76c5a0eecde5d38320f418">GetIndex</a>()] = this-&gt;mNodes.size()-1;</div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>        }</div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>    }</div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>}</div>
 </div>
-<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span> </div>
-<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span><span class="keyword">template</span>&lt;<span class="keywordtype">unsigned</span> SPACE_DIM&gt;</div>
-<div class="foldopen" id="foldopen00102" data-start="{" data-end="}">
-<div class="line"><a id="l00102" name="l00102"></a><span class="lineno"><a class="line" href="classNodesOnlyMesh.html#ae44abddfabe3787fab9985a52f28893b">  102</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classNodesOnlyMesh.html#a22b796bc5befd6698fde4d25b6201e77">NodesOnlyMesh&lt;SPACE_DIM&gt;::ConstructNodesWithoutMesh</a>(<span class="keyword">const</span> std::vector&lt;boost::shared_ptr&lt;<a class="code hl_class" href="classNode.html">Node&lt;SPACE_DIM&gt;</a> &gt; &gt;&amp; rNodes, <span class="keywordtype">double</span> maxInteractionDistance)</div>
-<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span>{</div>
-<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>    <span class="comment">// This is not efficient. It should replace the corresponding raw ptr method if SetUpBoxCollection and Chaste Cuboid methods are changed to take shared ptrs.</span></div>
-<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>    std::vector&lt;Node&lt;SPACE_DIM&gt;*&gt; temp_nodes(rNodes.size());</div>
-<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span>    <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> idx = 0; idx &lt; rNodes.size(); idx++)</div>
-<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span>    {</div>
-<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span>        temp_nodes[idx] = rNodes[idx].get();</div>
-<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>    }</div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span> </div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span><span class="keyword">template</span>&lt;<span class="keywordtype">unsigned</span> SPACE_DIM&gt;</div>
+<div class="foldopen" id="foldopen00104" data-start="{" data-end="}">
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno"><a class="line" href="classNodesOnlyMesh.html#ae44abddfabe3787fab9985a52f28893b">  104</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classNodesOnlyMesh.html#a22b796bc5befd6698fde4d25b6201e77">NodesOnlyMesh&lt;SPACE_DIM&gt;::ConstructNodesWithoutMesh</a>(<span class="keyword">const</span> std::vector&lt;boost::shared_ptr&lt;<a class="code hl_class" href="classNode.html">Node&lt;SPACE_DIM&gt;</a> &gt; &gt;&amp; rNodes, <span class="keywordtype">double</span> maxInteractionDistance)</div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>{</div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span>    <span class="comment">// This is not efficient. It should replace the corresponding raw ptr method if SetUpBoxCollection and Chaste Cuboid methods are changed to take shared ptrs.</span></div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span>    std::vector&lt;Node&lt;SPACE_DIM&gt;*&gt; temp_nodes(rNodes.size());</div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span>    std::transform(rNodes.begin(), rNodes.end(), temp_nodes.begin(),</div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>                   [](<span class="keyword">const</span> boost::shared_ptr&lt;<a class="code hl_class" href="classNode.html">Node&lt;SPACE_DIM&gt;</a> &gt;&amp; pNode) { return pNode.get(); });</div>
 <div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span> </div>
 <div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>    ConstructNodesWithoutMesh(temp_nodes, maxInteractionDistance);</div>
 <div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>}</div>
@@ -1027,19 +1027,19 @@ $(document).ready(function(){initNavTree('NodesOnlyMesh_8cpp_source.html',''); i
 <div class="ttc" id="aclassMutableMesh_html_ad9808b176d9be206b9a7d1f00ddf3a4a"><div class="ttname"><a href="classMutableMesh.html#ad9808b176d9be206b9a7d1f00ddf3a4a">MutableMesh::Clear</a></div><div class="ttdeci">void Clear()</div><div class="ttdef"><b>Definition</b> <a href="MutableMesh_8cpp_source.html#l00124">MutableMesh.cpp:124</a></div></div>
 <div class="ttc" id="aclassNodeMap_html"><div class="ttname"><a href="classNodeMap.html">NodeMap</a></div><div class="ttdef"><b>Definition</b> <a href="NodeMap_8hpp_source.html#l00046">NodeMap.hpp:47</a></div></div>
 <div class="ttc" id="aclassNodeMap_html_a0d19e10575ddfa90be160ca6100fa28d"><div class="ttname"><a href="classNodeMap.html#a0d19e10575ddfa90be160ca6100fa28d">NodeMap::SetDeleted</a></div><div class="ttdeci">void SetDeleted(unsigned index)</div><div class="ttdef"><b>Definition</b> <a href="NodeMap_8cpp_source.html#l00076">NodeMap.cpp:76</a></div></div>
-<div class="ttc" id="aclassNodeMap_html_a8e6c99354324ef83bc8f2675f20f6763"><div class="ttname"><a href="classNodeMap.html#a8e6c99354324ef83bc8f2675f20f6763">NodeMap::ResetToIdentity</a></div><div class="ttdeci">void ResetToIdentity()</div><div class="ttdef"><b>Definition</b> <a href="NodeMap_8cpp_source.html#l00057">NodeMap.cpp:57</a></div></div>
+<div class="ttc" id="aclassNodeMap_html_a8e6c99354324ef83bc8f2675f20f6763"><div class="ttname"><a href="classNodeMap.html#a8e6c99354324ef83bc8f2675f20f6763">NodeMap::ResetToIdentity</a></div><div class="ttdeci">void ResetToIdentity()</div><div class="ttdef"><b>Definition</b> <a href="NodeMap_8cpp_source.html#l00059">NodeMap.cpp:59</a></div></div>
 <div class="ttc" id="aclassNode_html"><div class="ttname"><a href="classNode.html">Node</a></div><div class="ttdef"><b>Definition</b> <a href="Node_8hpp_source.html#l00058">Node.hpp:59</a></div></div>
-<div class="ttc" id="aclassNode_html_a0e3be2d9104bcfe4971dd91b6cca0d23"><div class="ttname"><a href="classNode.html#a0e3be2d9104bcfe4971dd91b6cca0d23">Node::SetRegion</a></div><div class="ttdeci">void SetRegion(unsigned region)</div><div class="ttdef"><b>Definition</b> <a href="Node_8cpp_source.html#l00430">Node.cpp:430</a></div></div>
-<div class="ttc" id="aclassNode_html_a107ec3441a36b513c33ac20c8a10f806"><div class="ttname"><a href="classNode.html#a107ec3441a36b513c33ac20c8a10f806">Node::AddNodeAttribute</a></div><div class="ttdeci">void AddNodeAttribute(double attribute)</div><div class="ttdef"><b>Definition</b> <a href="Node_8cpp_source.html#l00170">Node.cpp:170</a></div></div>
-<div class="ttc" id="aclassNode_html_a22167568c4f6b3bf3e144109929761d0"><div class="ttname"><a href="classNode.html#a22167568c4f6b3bf3e144109929761d0">Node::rGetNodeAttributes</a></div><div class="ttdeci">std::vector&lt; double &gt; &amp; rGetNodeAttributes()</div><div class="ttdef"><b>Definition</b> <a href="Node_8cpp_source.html#l00178">Node.cpp:178</a></div></div>
-<div class="ttc" id="aclassNode_html_a310b54a082a8ec4619feb714acac68ea"><div class="ttname"><a href="classNode.html#a310b54a082a8ec4619feb714acac68ea">Node::SetIndex</a></div><div class="ttdeci">void SetIndex(unsigned index)</div><div class="ttdef"><b>Definition</b> <a href="Node_8cpp_source.html#l00121">Node.cpp:121</a></div></div>
-<div class="ttc" id="aclassNode_html_a4190e5b6589fc27676fc1ecc8cfb9475"><div class="ttname"><a href="classNode.html#a4190e5b6589fc27676fc1ecc8cfb9475">Node::SetRadius</a></div><div class="ttdeci">void SetRadius(double radius)</div><div class="ttdef"><b>Definition</b> <a href="Node_8cpp_source.html#l00256">Node.cpp:256</a></div></div>
-<div class="ttc" id="aclassNode_html_ab316c0b1ee76c5a0eecde5d38320f418"><div class="ttname"><a href="classNode.html#ab316c0b1ee76c5a0eecde5d38320f418">Node::GetIndex</a></div><div class="ttdeci">unsigned GetIndex() const</div><div class="ttdef"><b>Definition</b> <a href="Node_8cpp_source.html#l00158">Node.cpp:158</a></div></div>
-<div class="ttc" id="aclassNode_html_acb87788cd1ed2eaf0d53d149113fbd8b"><div class="ttname"><a href="classNode.html#acb87788cd1ed2eaf0d53d149113fbd8b">Node::SetIsParticle</a></div><div class="ttdeci">void SetIsParticle(bool isParticle)</div><div class="ttdef"><b>Definition</b> <a href="Node_8cpp_source.html#l00240">Node.cpp:240</a></div></div>
+<div class="ttc" id="aclassNode_html_a0e3be2d9104bcfe4971dd91b6cca0d23"><div class="ttname"><a href="classNode.html#a0e3be2d9104bcfe4971dd91b6cca0d23">Node::SetRegion</a></div><div class="ttdeci">void SetRegion(unsigned region)</div><div class="ttdef"><b>Definition</b> <a href="Node_8cpp_source.html#l00428">Node.cpp:428</a></div></div>
+<div class="ttc" id="aclassNode_html_a107ec3441a36b513c33ac20c8a10f806"><div class="ttname"><a href="classNode.html#a107ec3441a36b513c33ac20c8a10f806">Node::AddNodeAttribute</a></div><div class="ttdeci">void AddNodeAttribute(double attribute)</div><div class="ttdef"><b>Definition</b> <a href="Node_8cpp_source.html#l00168">Node.cpp:168</a></div></div>
+<div class="ttc" id="aclassNode_html_a22167568c4f6b3bf3e144109929761d0"><div class="ttname"><a href="classNode.html#a22167568c4f6b3bf3e144109929761d0">Node::rGetNodeAttributes</a></div><div class="ttdeci">std::vector&lt; double &gt; &amp; rGetNodeAttributes()</div><div class="ttdef"><b>Definition</b> <a href="Node_8cpp_source.html#l00176">Node.cpp:176</a></div></div>
+<div class="ttc" id="aclassNode_html_a310b54a082a8ec4619feb714acac68ea"><div class="ttname"><a href="classNode.html#a310b54a082a8ec4619feb714acac68ea">Node::SetIndex</a></div><div class="ttdeci">void SetIndex(unsigned index)</div><div class="ttdef"><b>Definition</b> <a href="Node_8cpp_source.html#l00119">Node.cpp:119</a></div></div>
+<div class="ttc" id="aclassNode_html_a4190e5b6589fc27676fc1ecc8cfb9475"><div class="ttname"><a href="classNode.html#a4190e5b6589fc27676fc1ecc8cfb9475">Node::SetRadius</a></div><div class="ttdeci">void SetRadius(double radius)</div><div class="ttdef"><b>Definition</b> <a href="Node_8cpp_source.html#l00254">Node.cpp:254</a></div></div>
+<div class="ttc" id="aclassNode_html_ab316c0b1ee76c5a0eecde5d38320f418"><div class="ttname"><a href="classNode.html#ab316c0b1ee76c5a0eecde5d38320f418">Node::GetIndex</a></div><div class="ttdeci">unsigned GetIndex() const</div><div class="ttdef"><b>Definition</b> <a href="Node_8cpp_source.html#l00156">Node.cpp:156</a></div></div>
+<div class="ttc" id="aclassNode_html_acb87788cd1ed2eaf0d53d149113fbd8b"><div class="ttname"><a href="classNode.html#acb87788cd1ed2eaf0d53d149113fbd8b">Node::SetIsParticle</a></div><div class="ttdeci">void SetIsParticle(bool isParticle)</div><div class="ttdef"><b>Definition</b> <a href="Node_8cpp_source.html#l00238">Node.cpp:238</a></div></div>
 <div class="ttc" id="aclassNodesOnlyMesh_html"><div class="ttname"><a href="classNodesOnlyMesh.html">NodesOnlyMesh</a></div><div class="ttdef"><b>Definition</b> <a href="NodesOnlyMesh_8hpp_source.html#l00052">NodesOnlyMesh.hpp:53</a></div></div>
 <div class="ttc" id="aclassNodesOnlyMesh_html_a0d56e05c49e8d0a81c2a4e0120c82a82"><div class="ttname"><a href="classNodesOnlyMesh.html#a0d56e05c49e8d0a81c2a4e0120c82a82">NodesOnlyMesh::ClearBoxCollection</a></div><div class="ttdeci">void ClearBoxCollection()</div><div class="ttdef"><b>Definition</b> <a href="NodesOnlyMesh_8cpp_source.html#l00570">NodesOnlyMesh.cpp:570</a></div></div>
 <div class="ttc" id="aclassNodesOnlyMesh_html_a204f18b5e32cf60a156544983b71a259"><div class="ttname"><a href="classNodesOnlyMesh.html#a204f18b5e32cf60a156544983b71a259">NodesOnlyMesh::AddMovedNode</a></div><div class="ttdeci">void AddMovedNode(boost::shared_ptr&lt; Node&lt; SPACE_DIM &gt; &gt; pMovedNode)</div><div class="ttdef"><b>Definition</b> <a href="NodesOnlyMesh_8cpp_source.html#l00424">NodesOnlyMesh.cpp:424</a></div></div>
-<div class="ttc" id="aclassNodesOnlyMesh_html_a22b796bc5befd6698fde4d25b6201e77"><div class="ttname"><a href="classNodesOnlyMesh.html#a22b796bc5befd6698fde4d25b6201e77">NodesOnlyMesh::ConstructNodesWithoutMesh</a></div><div class="ttdeci">void ConstructNodesWithoutMesh(const std::vector&lt; Node&lt; SPACE_DIM &gt; * &gt; &amp;rNodes, double maxInteractionDistance)</div><div class="ttdef"><b>Definition</b> <a href="NodesOnlyMesh_8cpp_source.html#l00060">NodesOnlyMesh.cpp:60</a></div></div>
+<div class="ttc" id="aclassNodesOnlyMesh_html_a22b796bc5befd6698fde4d25b6201e77"><div class="ttname"><a href="classNodesOnlyMesh.html#a22b796bc5befd6698fde4d25b6201e77">NodesOnlyMesh::ConstructNodesWithoutMesh</a></div><div class="ttdeci">void ConstructNodesWithoutMesh(const std::vector&lt; Node&lt; SPACE_DIM &gt; * &gt; &amp;rNodes, double maxInteractionDistance)</div><div class="ttdef"><b>Definition</b> <a href="NodesOnlyMesh_8cpp_source.html#l00062">NodesOnlyMesh.cpp:62</a></div></div>
 <div class="ttc" id="aclassNodesOnlyMesh_html_a24b58c4a942da3d0c5d148637e5afb55"><div class="ttname"><a href="classNodesOnlyMesh.html#a24b58c4a942da3d0c5d148637e5afb55">NodesOnlyMesh::GetMaximumInteractionDistance</a></div><div class="ttdeci">double GetMaximumInteractionDistance()</div><div class="ttdef"><b>Definition</b> <a href="NodesOnlyMesh_8cpp_source.html#l00203">NodesOnlyMesh.cpp:203</a></div></div>
 <div class="ttc" id="aclassNodesOnlyMesh_html_a2ad3d3bcfc2083b6234099ded6c80f77"><div class="ttname"><a href="classNodesOnlyMesh.html#a2ad3d3bcfc2083b6234099ded6c80f77">NodesOnlyMesh::EnlargeBoxCollection</a></div><div class="ttdeci">void EnlargeBoxCollection()</div><div class="ttdef"><b>Definition</b> <a href="NodesOnlyMesh_8cpp_source.html#l00506">NodesOnlyMesh.cpp:506</a></div></div>
 <div class="ttc" id="aclassNodesOnlyMesh_html_a2af999c8ae99c385428c4c6900257b91"><div class="ttname"><a href="classNodesOnlyMesh.html#a2af999c8ae99c385428c4c6900257b91">NodesOnlyMesh::GetNumNodes</a></div><div class="ttdeci">unsigned GetNumNodes() const</div><div class="ttdef"><b>Definition</b> <a href="NodesOnlyMesh_8cpp_source.html#l00185">NodesOnlyMesh.cpp:185</a></div></div>
@@ -1060,7 +1060,7 @@ $(document).ready(function(){initNavTree('NodesOnlyMesh_8cpp_source.html',''); i
 <div class="ttc" id="aclassNodesOnlyMesh_html_a5f4fc9c269e2c1ddba3bae59ebb9b2bb"><div class="ttname"><a href="classNodesOnlyMesh.html#a5f4fc9c269e2c1ddba3bae59ebb9b2bb">NodesOnlyMesh::ConstructFromMeshReader</a></div><div class="ttdeci">void ConstructFromMeshReader(AbstractMeshReader&lt; SPACE_DIM, SPACE_DIM &gt; &amp;rMeshReader)</div><div class="ttdef"><b>Definition</b> <a href="NodesOnlyMesh_8cpp_source.html#l00710">NodesOnlyMesh.cpp:710</a></div></div>
 <div class="ttc" id="aclassNodesOnlyMesh_html_a64fa14fbb8ace90b5f299b1044141781"><div class="ttname"><a href="classNodesOnlyMesh.html#a64fa14fbb8ace90b5f299b1044141781">NodesOnlyMesh::SetNode</a></div><div class="ttdeci">void SetNode(unsigned nodeIndex, ChastePoint&lt; SPACE_DIM &gt; point, bool concreteMove=false)</div><div class="ttdef"><b>Definition</b> <a href="NodesOnlyMesh_8cpp_source.html#l00414">NodesOnlyMesh.cpp:414</a></div></div>
 <div class="ttc" id="aclassNodesOnlyMesh_html_a6542eacadc52539bbcea8ff2549a6419"><div class="ttname"><a href="classNodesOnlyMesh.html#a6542eacadc52539bbcea8ff2549a6419">NodesOnlyMesh::GetNodeOrHaloNode</a></div><div class="ttdeci">Node&lt; SPACE_DIM &gt; * GetNodeOrHaloNode(unsigned index) const</div><div class="ttdef"><b>Definition</b> <a href="NodesOnlyMesh_8cpp_source.html#l00158">NodesOnlyMesh.cpp:158</a></div></div>
-<div class="ttc" id="aclassNodesOnlyMesh_html_a6854be0c56074ebc7f5097de6728a8be"><div class="ttname"><a href="classNodesOnlyMesh.html#a6854be0c56074ebc7f5097de6728a8be">NodesOnlyMesh::~NodesOnlyMesh</a></div><div class="ttdeci">virtual ~NodesOnlyMesh()</div><div class="ttdef"><b>Definition</b> <a href="NodesOnlyMesh_8cpp_source.html#l00053">NodesOnlyMesh.cpp:53</a></div></div>
+<div class="ttc" id="aclassNodesOnlyMesh_html_a6854be0c56074ebc7f5097de6728a8be"><div class="ttname"><a href="classNodesOnlyMesh.html#a6854be0c56074ebc7f5097de6728a8be">NodesOnlyMesh::~NodesOnlyMesh</a></div><div class="ttdeci">virtual ~NodesOnlyMesh()</div><div class="ttdef"><b>Definition</b> <a href="NodesOnlyMesh_8cpp_source.html#l00055">NodesOnlyMesh.cpp:55</a></div></div>
 <div class="ttc" id="aclassNodesOnlyMesh_html_a76c6f18cf090c4dc77347ec8a65f6058"><div class="ttname"><a href="classNodesOnlyMesh.html#a76c6f18cf090c4dc77347ec8a65f6058">NodesOnlyMesh::IsANodeCloseToDomainBoundary</a></div><div class="ttdeci">bool IsANodeCloseToDomainBoundary()</div><div class="ttdef"><b>Definition</b> <a href="NodesOnlyMesh_8cpp_source.html#l00532">NodesOnlyMesh.cpp:532</a></div></div>
 <div class="ttc" id="aclassNodesOnlyMesh_html_a7ac3eff86181bd8186eb824c7199dfb5"><div class="ttname"><a href="classNodesOnlyMesh.html#a7ac3eff86181bd8186eb824c7199dfb5">NodesOnlyMesh::rGetHaloNodesToSendRight</a></div><div class="ttdeci">std::vector&lt; unsigned &gt; &amp; rGetHaloNodesToSendRight()</div><div class="ttdef"><b>Definition</b> <a href="NodesOnlyMesh_8cpp_source.html#l00347">NodesOnlyMesh.cpp:347</a></div></div>
 <div class="ttc" id="aclassNodesOnlyMesh_html_a7d4227c2f4c6e1bf9783dcec8eacb663"><div class="ttname"><a href="classNodesOnlyMesh.html#a7d4227c2f4c6e1bf9783dcec8eacb663">NodesOnlyMesh::UpdateNodeIndices</a></div><div class="ttdeci">void UpdateNodeIndices()</div><div class="ttdef"><b>Definition</b> <a href="NodesOnlyMesh_8cpp_source.html#l00280">NodesOnlyMesh.cpp:280</a></div></div>
@@ -1081,7 +1081,7 @@ $(document).ready(function(){initNavTree('NodesOnlyMesh_8cpp_source.html',''); i
 <div class="ttc" id="aclassNodesOnlyMesh_html_adf66cf1fd280dd1c3ccb8fdbcabeda5a"><div class="ttname"><a href="classNodesOnlyMesh.html#adf66cf1fd280dd1c3ccb8fdbcabeda5a">NodesOnlyMesh::CalculateInteriorNodePairs</a></div><div class="ttdeci">void CalculateInteriorNodePairs(std::vector&lt; std::pair&lt; Node&lt; SPACE_DIM &gt; *, Node&lt; SPACE_DIM &gt; * &gt; &gt; &amp;rNodePairs)</div><div class="ttdef"><b>Definition</b> <a href="NodesOnlyMesh_8cpp_source.html#l00226">NodesOnlyMesh.cpp:226</a></div></div>
 <div class="ttc" id="aclassNodesOnlyMesh_html_ae1887a9816508fbaf14c06051cf35342"><div class="ttname"><a href="classNodesOnlyMesh.html#ae1887a9816508fbaf14c06051cf35342">NodesOnlyMesh::GetIsPeriodicAcrossProcsFromBoxCollection</a></div><div class="ttdeci">bool GetIsPeriodicAcrossProcsFromBoxCollection() const</div><div class="ttdef"><b>Definition</b> <a href="NodesOnlyMesh_8cpp_source.html#l00685">NodesOnlyMesh.cpp:685</a></div></div>
 <div class="ttc" id="aclassNodesOnlyMesh_html_ae83029e05c1a3754c3f0e95ff003cec3"><div class="ttname"><a href="classNodesOnlyMesh.html#ae83029e05c1a3754c3f0e95ff003cec3">NodesOnlyMesh::IsOwned</a></div><div class="ttdeci">bool IsOwned(c_vector&lt; double, SPACE_DIM &gt; &amp;location)</div><div class="ttdef"><b>Definition</b> <a href="NodesOnlyMesh_8cpp_source.html#l00179">NodesOnlyMesh.cpp:179</a></div></div>
-<div class="ttc" id="aclassNodesOnlyMesh_html_aea50a7a6b55a11283e5766e72ecb4f56"><div class="ttname"><a href="classNodesOnlyMesh.html#aea50a7a6b55a11283e5766e72ecb4f56">NodesOnlyMesh::NodesOnlyMesh</a></div><div class="ttdeci">NodesOnlyMesh()</div><div class="ttdef"><b>Definition</b> <a href="NodesOnlyMesh_8cpp_source.html#l00041">NodesOnlyMesh.cpp:41</a></div></div>
+<div class="ttc" id="aclassNodesOnlyMesh_html_aea50a7a6b55a11283e5766e72ecb4f56"><div class="ttname"><a href="classNodesOnlyMesh.html#aea50a7a6b55a11283e5766e72ecb4f56">NodesOnlyMesh::NodesOnlyMesh</a></div><div class="ttdeci">NodesOnlyMesh()</div><div class="ttdef"><b>Definition</b> <a href="NodesOnlyMesh_8cpp_source.html#l00043">NodesOnlyMesh.cpp:43</a></div></div>
 <div class="ttc" id="aclassNodesOnlyMesh_html_af486cf7f8399e9449c1f6d9ee5298612"><div class="ttname"><a href="classNodesOnlyMesh.html#af486cf7f8399e9449c1f6d9ee5298612">NodesOnlyMesh::rGetNodesToSendRight</a></div><div class="ttdeci">std::vector&lt; unsigned &gt; &amp; rGetNodesToSendRight()</div><div class="ttdef"><b>Definition</b> <a href="NodesOnlyMesh_8cpp_source.html#l00341">NodesOnlyMesh.cpp:341</a></div></div>
 <div class="ttc" id="aclassNodesOnlyMesh_html_afaf0e57baa64d01b68c3de904633317c"><div class="ttname"><a href="classNodesOnlyMesh.html#afaf0e57baa64d01b68c3de904633317c">NodesOnlyMesh::AddNodesToBoxes</a></div><div class="ttdeci">void AddNodesToBoxes()</div><div class="ttdef"><b>Definition</b> <a href="NodesOnlyMesh_8cpp_source.html#l00632">NodesOnlyMesh.cpp:632</a></div></div>
 <div class="ttc" id="aclassPetscTools_html_a2e8d61300b4ec2d16605b0d38fefaf2c"><div class="ttname"><a href="classPetscTools.html#a2e8d61300b4ec2d16605b0d38fefaf2c">PetscTools::GetWorld</a></div><div class="ttdeci">static MPI_Comm GetWorld()</div><div class="ttdef"><b>Definition</b> <a href="PetscTools_8cpp_source.html#l00178">PetscTools.cpp:178</a></div></div>

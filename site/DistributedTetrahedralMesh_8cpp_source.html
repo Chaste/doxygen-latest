@@ -23,7 +23,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="chaste-logo-60x60.jpg"/></td>
   <td id="projectalign">
-   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::cc7bd9cca48d93c9b506b47af1eafddbb11effc1</span>
+   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::1754ac96e9f992a48c39c02086b3712aa391dc19</span>
    </div>
   </td>
  </tr>
@@ -1650,321 +1650,320 @@ $(document).ready(function(){initNavTree('DistributedTetrahedralMesh_8cpp_source
 <div class="line"><a id="l01486" name="l01486"></a><span class="lineno"> 1486</span>        mpi_idx_t = MPI_INT;</div>
 <div class="line"><a id="l01487" name="l01487"></a><span class="lineno"> 1487</span>    }</div>
 <div class="line"><a id="l01488" name="l01488"></a><span class="lineno"> 1488</span>    boost::scoped_array&lt;int&gt; int_element_distribution(<span class="keyword">new</span> <span class="keywordtype">int</span>[num_procs+1]);</div>
-<div class="line"><a id="l01489" name="l01489"></a><span class="lineno"> 1489</span>    <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> i=0; i&lt;num_procs+1; ++i)</div>
-<div class="line"><a id="l01490" name="l01490"></a><span class="lineno"> 1490</span>    {</div>
-<div class="line"><a id="l01491" name="l01491"></a><span class="lineno"> 1491</span>        int_element_distribution[i] = element_distribution[i];</div>
-<div class="line"><a id="l01492" name="l01492"></a><span class="lineno"> 1492</span>    }</div>
-<div class="line"><a id="l01493" name="l01493"></a><span class="lineno"> 1493</span>    MPI_Allgatherv(local_partition.get(), num_local_elements, mpi_idx_t,</div>
-<div class="line"><a id="l01494" name="l01494"></a><span class="lineno"> 1494</span>                   global_element_partition.get(), element_counts.get(), int_element_distribution.get(), mpi_idx_t, PETSC_COMM_WORLD);</div>
-<div class="line"><a id="l01495" name="l01495"></a><span class="lineno"> 1495</span> </div>
-<div class="line"><a id="l01496" name="l01496"></a><span class="lineno"> 1496</span>    local_partition.reset();</div>
-<div class="line"><a id="l01497" name="l01497"></a><span class="lineno"> 1497</span> </div>
-<div class="line"><a id="l01498" name="l01498"></a><span class="lineno"> 1498</span>    <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> elem_index=0; elem_index&lt;num_elements; elem_index++)</div>
-<div class="line"><a id="l01499" name="l01499"></a><span class="lineno"> 1499</span>    {</div>
-<div class="line"><a id="l01500" name="l01500"></a><span class="lineno"> 1500</span>        <span class="keywordflow">if</span> ((<span class="keywordtype">unsigned</span>) global_element_partition[elem_index] == local_proc_index)</div>
-<div class="line"><a id="l01501" name="l01501"></a><span class="lineno"> 1501</span>        {</div>
-<div class="line"><a id="l01502" name="l01502"></a><span class="lineno"> 1502</span>            rElementsOwned.insert(elem_index);</div>
-<div class="line"><a id="l01503" name="l01503"></a><span class="lineno"> 1503</span>        }</div>
-<div class="line"><a id="l01504" name="l01504"></a><span class="lineno"> 1504</span>    }</div>
-<div class="line"><a id="l01505" name="l01505"></a><span class="lineno"> 1505</span> </div>
-<div class="line"><a id="l01506" name="l01506"></a><span class="lineno"> 1506</span>    rMeshReader.<a class="code hl_function" href="classAbstractMeshReader.html#a359c40f76709bed38695aeb598fea7cd">Reset</a>();</div>
-<div class="line"><a id="l01507" name="l01507"></a><span class="lineno"> 1507</span><span class="preprocessor">#ifdef CHASTE_HOMEMADE_MESH_TO_DUAL</span></div>
-<div class="line"><a id="l01508" name="l01508"></a><span class="lineno"> 1508</span>    <span class="comment">// These are contained in std::vectors that are automatically freed</span></div>
-<div class="line"><a id="l01509" name="l01509"></a><span class="lineno"> 1509</span>    xadj = NULL;</div>
-<div class="line"><a id="l01510" name="l01510"></a><span class="lineno"> 1510</span>    adjncy = NULL;</div>
-<div class="line"><a id="l01511" name="l01511"></a><span class="lineno"> 1511</span><span class="preprocessor">#endif</span></div>
-<div class="line"><a id="l01512" name="l01512"></a><span class="lineno"> 1512</span>    free(xadj);</div>
-<div class="line"><a id="l01513" name="l01513"></a><span class="lineno"> 1513</span>    free(adjncy);</div>
-<div class="line"><a id="l01514" name="l01514"></a><span class="lineno"> 1514</span>    <span class="comment">//unsigned num_nodes = rMeshReader.GetNumNodes();</span></div>
-<div class="line"><a id="l01515" name="l01515"></a><span class="lineno"> 1515</span> </div>
-<div class="line"><a id="l01516" name="l01516"></a><span class="lineno"> 1516</span>    <span class="comment">// Initialise with no nodes known</span></div>
-<div class="line"><a id="l01517" name="l01517"></a><span class="lineno"> 1517</span>    std::vector&lt;unsigned&gt; global_node_partition(num_nodes, UNASSIGNED_NODE);</div>
-<div class="line"><a id="l01518" name="l01518"></a><span class="lineno"> 1518</span> </div>
-<div class="line"><a id="l01519" name="l01519"></a><span class="lineno"> 1519</span>    assert(rProcessorsOffset.size() == 0); <span class="comment">// Making sure the vector is empty. After calling resize() only newly created memory will be initialised to 0.</span></div>
-<div class="line"><a id="l01520" name="l01520"></a><span class="lineno"> 1520</span>    rProcessorsOffset.resize(<a class="code hl_function" href="classPetscTools.html#af356e0bc76119082d764ce55397fd4b1">PetscTools::GetNumProcs</a>(), 0);</div>
-<div class="line"><a id="l01521" name="l01521"></a><span class="lineno"> 1521</span> </div>
-<div class="line"><a id="l01522" name="l01522"></a><span class="lineno"> 1522</span>    <span class="comment">/*</span></div>
-<div class="line"><a id="l01523" name="l01523"></a><span class="lineno"> 1523</span><span class="comment">     *  Work out node distribution based on initial element distribution returned by ParMETIS</span></div>
-<div class="line"><a id="l01524" name="l01524"></a><span class="lineno"> 1524</span><span class="comment">     *</span></div>
-<div class="line"><a id="l01525" name="l01525"></a><span class="lineno"> 1525</span><span class="comment">     *  In this loop we handle 4 different data structures:</span></div>
-<div class="line"><a id="l01526" name="l01526"></a><span class="lineno"> 1526</span><span class="comment">     *      global_node_partition and rProcessorsOffset are global,</span></div>
-<div class="line"><a id="l01527" name="l01527"></a><span class="lineno"> 1527</span><span class="comment">     *      rNodesOwned and rHaloNodesOwned are local.</span></div>
-<div class="line"><a id="l01528" name="l01528"></a><span class="lineno"> 1528</span><span class="comment">     */</span></div>
-<div class="line"><a id="l01529" name="l01529"></a><span class="lineno"> 1529</span> </div>
-<div class="line"><a id="l01530" name="l01530"></a><span class="lineno"> 1530</span>    <span class="comment">/*</span></div>
-<div class="line"><a id="l01531" name="l01531"></a><span class="lineno"> 1531</span><span class="comment">     * Note that at this point each process has to read the entire element file in order to compute</span></div>
-<div class="line"><a id="l01532" name="l01532"></a><span class="lineno"> 1532</span><span class="comment">     * the node partition form the initial element distribution.</span></div>
-<div class="line"><a id="l01533" name="l01533"></a><span class="lineno"> 1533</span><span class="comment">     *  * Previously we randomly permuted the BIN file element access order on each process so that the processes</span></div>
-<div class="line"><a id="l01534" name="l01534"></a><span class="lineno"> 1534</span><span class="comment">     *    weren&#39;t reading the same file sectors at the same time</span></div>
-<div class="line"><a id="l01535" name="l01535"></a><span class="lineno"> 1535</span><span class="comment">     *  * We noted that with large files (above about 0.5 GigaByte) on HECToR the random access file reader</span></div>
-<div class="line"><a id="l01536" name="l01536"></a><span class="lineno"> 1536</span><span class="comment">     *    was spending all its time in fseekg.  This is presumably because each fseekg from the start of the file</span></div>
-<div class="line"><a id="l01537" name="l01537"></a><span class="lineno"> 1537</span><span class="comment">     *    involves multiple levels of indirect file block pointers.</span></div>
-<div class="line"><a id="l01538" name="l01538"></a><span class="lineno"> 1538</span><span class="comment">     *  * Hence the use of random element reading is only useful for the niche of moderately large meshes with</span></div>
-<div class="line"><a id="l01539" name="l01539"></a><span class="lineno"> 1539</span><span class="comment">     *    process counts in the thousands.</span></div>
-<div class="line"><a id="l01540" name="l01540"></a><span class="lineno"> 1540</span><span class="comment">     *  Hence BIN file element permuting is deprecated - we just read the file in order.</span></div>
-<div class="line"><a id="l01541" name="l01541"></a><span class="lineno"> 1541</span><span class="comment">     *  See</span></div>
-<div class="line"><a id="l01542" name="l01542"></a><span class="lineno"> 1542</span><span class="comment">     *  https://github.com/Chaste/Old-Chaste-svn-mirror/blob/554dbbf5cb7e95105aa8a6f48ee57551edea2a8a/mesh/src/common/DistributedTetrahedralMesh.cpp#L1459</span></div>
-<div class="line"><a id="l01543" name="l01543"></a><span class="lineno"> 1543</span><span class="comment">     */</span></div>
-<div class="line"><a id="l01544" name="l01544"></a><span class="lineno"> 1544</span> </div>
-<div class="line"><a id="l01545" name="l01545"></a><span class="lineno"> 1545</span>    <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> element_number = 0; element_number &lt; mTotalNumElements; element_number++)</div>
-<div class="line"><a id="l01546" name="l01546"></a><span class="lineno"> 1546</span>    {</div>
-<div class="line"><a id="l01547" name="l01547"></a><span class="lineno"> 1547</span>        <span class="keywordtype">unsigned</span> element_owner = global_element_partition[element_number];</div>
-<div class="line"><a id="l01548" name="l01548"></a><span class="lineno"> 1548</span> </div>
-<div class="line"><a id="l01549" name="l01549"></a><span class="lineno"> 1549</span>        <a class="code hl_struct" href="structElementData.html">ElementData</a> element_data;</div>
-<div class="line"><a id="l01550" name="l01550"></a><span class="lineno"> 1550</span> </div>
-<div class="line"><a id="l01551" name="l01551"></a><span class="lineno"> 1551</span>        element_data = rMeshReader.<a class="code hl_function" href="classAbstractMeshReader.html#a4ceb3e49e1dd2b29d2ff06ad44e232bf">GetNextElementData</a>();</div>
-<div class="line"><a id="l01552" name="l01552"></a><span class="lineno"> 1552</span> </div>
-<div class="line"><a id="l01553" name="l01553"></a><span class="lineno"> 1553</span>        <span class="keywordflow">for</span> (std::vector&lt;unsigned&gt;::const_iterator node_it = element_data.<a class="code hl_variable" href="structElementData.html#af35723d8159897b085d0d3bfc582d482">NodeIndices</a>.begin();</div>
-<div class="line"><a id="l01554" name="l01554"></a><span class="lineno"> 1554</span>             node_it != element_data.<a class="code hl_variable" href="structElementData.html#af35723d8159897b085d0d3bfc582d482">NodeIndices</a>.end();</div>
-<div class="line"><a id="l01555" name="l01555"></a><span class="lineno"> 1555</span>             ++node_it)</div>
-<div class="line"><a id="l01556" name="l01556"></a><span class="lineno"> 1556</span>        {</div>
-<div class="line"><a id="l01557" name="l01557"></a><span class="lineno"> 1557</span>            <span class="comment">/*</span></div>
-<div class="line"><a id="l01558" name="l01558"></a><span class="lineno"> 1558</span><span class="comment">             * For each node in this element, check whether it hasn&#39;t been assigned to another processor yet.</span></div>
-<div class="line"><a id="l01559" name="l01559"></a><span class="lineno"> 1559</span><span class="comment">             * If so, assign it to the owner of the element. Otherwise, consider it halo.</span></div>
-<div class="line"><a id="l01560" name="l01560"></a><span class="lineno"> 1560</span><span class="comment">             */</span></div>
-<div class="line"><a id="l01561" name="l01561"></a><span class="lineno"> 1561</span>            <span class="keywordflow">if</span> (global_node_partition[*node_it] == UNASSIGNED_NODE)</div>
-<div class="line"><a id="l01562" name="l01562"></a><span class="lineno"> 1562</span>            {</div>
-<div class="line"><a id="l01563" name="l01563"></a><span class="lineno"> 1563</span>                <span class="keywordflow">if</span> (element_owner == local_proc_index)</div>
-<div class="line"><a id="l01564" name="l01564"></a><span class="lineno"> 1564</span>                {</div>
-<div class="line"><a id="l01565" name="l01565"></a><span class="lineno"> 1565</span>                    rNodesOwned.insert(*node_it);</div>
-<div class="line"><a id="l01566" name="l01566"></a><span class="lineno"> 1566</span>                }</div>
-<div class="line"><a id="l01567" name="l01567"></a><span class="lineno"> 1567</span> </div>
-<div class="line"><a id="l01568" name="l01568"></a><span class="lineno"> 1568</span>                global_node_partition[*node_it] = element_owner;</div>
-<div class="line"><a id="l01569" name="l01569"></a><span class="lineno"> 1569</span> </div>
-<div class="line"><a id="l01570" name="l01570"></a><span class="lineno"> 1570</span>                <span class="comment">// Offset is defined as the first node owned by a processor. We compute it incrementally.</span></div>
-<div class="line"><a id="l01571" name="l01571"></a><span class="lineno"> 1571</span>                <span class="comment">// i.e. if node_index belongs to proc 3 (of 6) we have to shift the processors 4, 5, and 6</span></div>
-<div class="line"><a id="l01572" name="l01572"></a><span class="lineno"> 1572</span>                <span class="comment">// offset a position.</span></div>
-<div class="line"><a id="l01573" name="l01573"></a><span class="lineno"> 1573</span>                <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> proc=element_owner+1; proc&lt;<a class="code hl_function" href="classPetscTools.html#af356e0bc76119082d764ce55397fd4b1">PetscTools::GetNumProcs</a>(); proc++)</div>
-<div class="line"><a id="l01574" name="l01574"></a><span class="lineno"> 1574</span>                {</div>
-<div class="line"><a id="l01575" name="l01575"></a><span class="lineno"> 1575</span>                    rProcessorsOffset[proc]++;</div>
-<div class="line"><a id="l01576" name="l01576"></a><span class="lineno"> 1576</span>                }</div>
-<div class="line"><a id="l01577" name="l01577"></a><span class="lineno"> 1577</span>            }</div>
-<div class="line"><a id="l01578" name="l01578"></a><span class="lineno"> 1578</span>            <span class="keywordflow">else</span></div>
-<div class="line"><a id="l01579" name="l01579"></a><span class="lineno"> 1579</span>            {</div>
-<div class="line"><a id="l01580" name="l01580"></a><span class="lineno"> 1580</span>                <span class="keywordflow">if</span> (element_owner == local_proc_index)</div>
-<div class="line"><a id="l01581" name="l01581"></a><span class="lineno"> 1581</span>                {</div>
-<div class="line"><a id="l01582" name="l01582"></a><span class="lineno"> 1582</span>                    <span class="comment">//if (rNodesOwned.find(*node_it) == rNodesOwned.end())</span></div>
-<div class="line"><a id="l01583" name="l01583"></a><span class="lineno"> 1583</span>                    <span class="keywordflow">if</span> (global_node_partition[*node_it] != local_proc_index)</div>
-<div class="line"><a id="l01584" name="l01584"></a><span class="lineno"> 1584</span>                    {</div>
-<div class="line"><a id="l01585" name="l01585"></a><span class="lineno"> 1585</span>                        rHaloNodesOwned.insert(*node_it);</div>
-<div class="line"><a id="l01586" name="l01586"></a><span class="lineno"> 1586</span>                    }</div>
-<div class="line"><a id="l01587" name="l01587"></a><span class="lineno"> 1587</span>                }</div>
-<div class="line"><a id="l01588" name="l01588"></a><span class="lineno"> 1588</span>            }</div>
-<div class="line"><a id="l01589" name="l01589"></a><span class="lineno"> 1589</span>        }</div>
-<div class="line"><a id="l01590" name="l01590"></a><span class="lineno"> 1590</span>    }</div>
+<div class="line"><a id="l01489" name="l01489"></a><span class="lineno"> 1489</span>    <span class="comment">// idx_t may be 64 bit, but MPI needs int displacements</span></div>
+<div class="line"><a id="l01490" name="l01490"></a><span class="lineno"> 1490</span>    std::copy(element_distribution.get(), element_distribution.get() + num_procs + 1,</div>
+<div class="line"><a id="l01491" name="l01491"></a><span class="lineno"> 1491</span>              int_element_distribution.get());</div>
+<div class="line"><a id="l01492" name="l01492"></a><span class="lineno"> 1492</span>    MPI_Allgatherv(local_partition.get(), num_local_elements, mpi_idx_t,</div>
+<div class="line"><a id="l01493" name="l01493"></a><span class="lineno"> 1493</span>                   global_element_partition.get(), element_counts.get(), int_element_distribution.get(), mpi_idx_t, PETSC_COMM_WORLD);</div>
+<div class="line"><a id="l01494" name="l01494"></a><span class="lineno"> 1494</span> </div>
+<div class="line"><a id="l01495" name="l01495"></a><span class="lineno"> 1495</span>    local_partition.reset();</div>
+<div class="line"><a id="l01496" name="l01496"></a><span class="lineno"> 1496</span> </div>
+<div class="line"><a id="l01497" name="l01497"></a><span class="lineno"> 1497</span>    <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> elem_index=0; elem_index&lt;num_elements; elem_index++)</div>
+<div class="line"><a id="l01498" name="l01498"></a><span class="lineno"> 1498</span>    {</div>
+<div class="line"><a id="l01499" name="l01499"></a><span class="lineno"> 1499</span>        <span class="keywordflow">if</span> ((<span class="keywordtype">unsigned</span>) global_element_partition[elem_index] == local_proc_index)</div>
+<div class="line"><a id="l01500" name="l01500"></a><span class="lineno"> 1500</span>        {</div>
+<div class="line"><a id="l01501" name="l01501"></a><span class="lineno"> 1501</span>            rElementsOwned.insert(elem_index);</div>
+<div class="line"><a id="l01502" name="l01502"></a><span class="lineno"> 1502</span>        }</div>
+<div class="line"><a id="l01503" name="l01503"></a><span class="lineno"> 1503</span>    }</div>
+<div class="line"><a id="l01504" name="l01504"></a><span class="lineno"> 1504</span> </div>
+<div class="line"><a id="l01505" name="l01505"></a><span class="lineno"> 1505</span>    rMeshReader.<a class="code hl_function" href="classAbstractMeshReader.html#a359c40f76709bed38695aeb598fea7cd">Reset</a>();</div>
+<div class="line"><a id="l01506" name="l01506"></a><span class="lineno"> 1506</span><span class="preprocessor">#ifdef CHASTE_HOMEMADE_MESH_TO_DUAL</span></div>
+<div class="line"><a id="l01507" name="l01507"></a><span class="lineno"> 1507</span>    <span class="comment">// These are contained in std::vectors that are automatically freed</span></div>
+<div class="line"><a id="l01508" name="l01508"></a><span class="lineno"> 1508</span>    xadj = NULL;</div>
+<div class="line"><a id="l01509" name="l01509"></a><span class="lineno"> 1509</span>    adjncy = NULL;</div>
+<div class="line"><a id="l01510" name="l01510"></a><span class="lineno"> 1510</span><span class="preprocessor">#endif</span></div>
+<div class="line"><a id="l01511" name="l01511"></a><span class="lineno"> 1511</span>    free(xadj);</div>
+<div class="line"><a id="l01512" name="l01512"></a><span class="lineno"> 1512</span>    free(adjncy);</div>
+<div class="line"><a id="l01513" name="l01513"></a><span class="lineno"> 1513</span>    <span class="comment">//unsigned num_nodes = rMeshReader.GetNumNodes();</span></div>
+<div class="line"><a id="l01514" name="l01514"></a><span class="lineno"> 1514</span> </div>
+<div class="line"><a id="l01515" name="l01515"></a><span class="lineno"> 1515</span>    <span class="comment">// Initialise with no nodes known</span></div>
+<div class="line"><a id="l01516" name="l01516"></a><span class="lineno"> 1516</span>    std::vector&lt;unsigned&gt; global_node_partition(num_nodes, UNASSIGNED_NODE);</div>
+<div class="line"><a id="l01517" name="l01517"></a><span class="lineno"> 1517</span> </div>
+<div class="line"><a id="l01518" name="l01518"></a><span class="lineno"> 1518</span>    assert(rProcessorsOffset.size() == 0); <span class="comment">// Making sure the vector is empty. After calling resize() only newly created memory will be initialised to 0.</span></div>
+<div class="line"><a id="l01519" name="l01519"></a><span class="lineno"> 1519</span>    rProcessorsOffset.resize(<a class="code hl_function" href="classPetscTools.html#af356e0bc76119082d764ce55397fd4b1">PetscTools::GetNumProcs</a>(), 0);</div>
+<div class="line"><a id="l01520" name="l01520"></a><span class="lineno"> 1520</span> </div>
+<div class="line"><a id="l01521" name="l01521"></a><span class="lineno"> 1521</span>    <span class="comment">/*</span></div>
+<div class="line"><a id="l01522" name="l01522"></a><span class="lineno"> 1522</span><span class="comment">     *  Work out node distribution based on initial element distribution returned by ParMETIS</span></div>
+<div class="line"><a id="l01523" name="l01523"></a><span class="lineno"> 1523</span><span class="comment">     *</span></div>
+<div class="line"><a id="l01524" name="l01524"></a><span class="lineno"> 1524</span><span class="comment">     *  In this loop we handle 4 different data structures:</span></div>
+<div class="line"><a id="l01525" name="l01525"></a><span class="lineno"> 1525</span><span class="comment">     *      global_node_partition and rProcessorsOffset are global,</span></div>
+<div class="line"><a id="l01526" name="l01526"></a><span class="lineno"> 1526</span><span class="comment">     *      rNodesOwned and rHaloNodesOwned are local.</span></div>
+<div class="line"><a id="l01527" name="l01527"></a><span class="lineno"> 1527</span><span class="comment">     */</span></div>
+<div class="line"><a id="l01528" name="l01528"></a><span class="lineno"> 1528</span> </div>
+<div class="line"><a id="l01529" name="l01529"></a><span class="lineno"> 1529</span>    <span class="comment">/*</span></div>
+<div class="line"><a id="l01530" name="l01530"></a><span class="lineno"> 1530</span><span class="comment">     * Note that at this point each process has to read the entire element file in order to compute</span></div>
+<div class="line"><a id="l01531" name="l01531"></a><span class="lineno"> 1531</span><span class="comment">     * the node partition form the initial element distribution.</span></div>
+<div class="line"><a id="l01532" name="l01532"></a><span class="lineno"> 1532</span><span class="comment">     *  * Previously we randomly permuted the BIN file element access order on each process so that the processes</span></div>
+<div class="line"><a id="l01533" name="l01533"></a><span class="lineno"> 1533</span><span class="comment">     *    weren&#39;t reading the same file sectors at the same time</span></div>
+<div class="line"><a id="l01534" name="l01534"></a><span class="lineno"> 1534</span><span class="comment">     *  * We noted that with large files (above about 0.5 GigaByte) on HECToR the random access file reader</span></div>
+<div class="line"><a id="l01535" name="l01535"></a><span class="lineno"> 1535</span><span class="comment">     *    was spending all its time in fseekg.  This is presumably because each fseekg from the start of the file</span></div>
+<div class="line"><a id="l01536" name="l01536"></a><span class="lineno"> 1536</span><span class="comment">     *    involves multiple levels of indirect file block pointers.</span></div>
+<div class="line"><a id="l01537" name="l01537"></a><span class="lineno"> 1537</span><span class="comment">     *  * Hence the use of random element reading is only useful for the niche of moderately large meshes with</span></div>
+<div class="line"><a id="l01538" name="l01538"></a><span class="lineno"> 1538</span><span class="comment">     *    process counts in the thousands.</span></div>
+<div class="line"><a id="l01539" name="l01539"></a><span class="lineno"> 1539</span><span class="comment">     *  Hence BIN file element permuting is deprecated - we just read the file in order.</span></div>
+<div class="line"><a id="l01540" name="l01540"></a><span class="lineno"> 1540</span><span class="comment">     *  See</span></div>
+<div class="line"><a id="l01541" name="l01541"></a><span class="lineno"> 1541</span><span class="comment">     *  https://github.com/Chaste/Old-Chaste-svn-mirror/blob/554dbbf5cb7e95105aa8a6f48ee57551edea2a8a/mesh/src/common/DistributedTetrahedralMesh.cpp#L1459</span></div>
+<div class="line"><a id="l01542" name="l01542"></a><span class="lineno"> 1542</span><span class="comment">     */</span></div>
+<div class="line"><a id="l01543" name="l01543"></a><span class="lineno"> 1543</span> </div>
+<div class="line"><a id="l01544" name="l01544"></a><span class="lineno"> 1544</span>    <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> element_number = 0; element_number &lt; mTotalNumElements; element_number++)</div>
+<div class="line"><a id="l01545" name="l01545"></a><span class="lineno"> 1545</span>    {</div>
+<div class="line"><a id="l01546" name="l01546"></a><span class="lineno"> 1546</span>        <span class="keywordtype">unsigned</span> element_owner = global_element_partition[element_number];</div>
+<div class="line"><a id="l01547" name="l01547"></a><span class="lineno"> 1547</span> </div>
+<div class="line"><a id="l01548" name="l01548"></a><span class="lineno"> 1548</span>        <a class="code hl_struct" href="structElementData.html">ElementData</a> element_data;</div>
+<div class="line"><a id="l01549" name="l01549"></a><span class="lineno"> 1549</span> </div>
+<div class="line"><a id="l01550" name="l01550"></a><span class="lineno"> 1550</span>        element_data = rMeshReader.<a class="code hl_function" href="classAbstractMeshReader.html#a4ceb3e49e1dd2b29d2ff06ad44e232bf">GetNextElementData</a>();</div>
+<div class="line"><a id="l01551" name="l01551"></a><span class="lineno"> 1551</span> </div>
+<div class="line"><a id="l01552" name="l01552"></a><span class="lineno"> 1552</span>        <span class="keywordflow">for</span> (std::vector&lt;unsigned&gt;::const_iterator node_it = element_data.<a class="code hl_variable" href="structElementData.html#af35723d8159897b085d0d3bfc582d482">NodeIndices</a>.begin();</div>
+<div class="line"><a id="l01553" name="l01553"></a><span class="lineno"> 1553</span>             node_it != element_data.<a class="code hl_variable" href="structElementData.html#af35723d8159897b085d0d3bfc582d482">NodeIndices</a>.end();</div>
+<div class="line"><a id="l01554" name="l01554"></a><span class="lineno"> 1554</span>             ++node_it)</div>
+<div class="line"><a id="l01555" name="l01555"></a><span class="lineno"> 1555</span>        {</div>
+<div class="line"><a id="l01556" name="l01556"></a><span class="lineno"> 1556</span>            <span class="comment">/*</span></div>
+<div class="line"><a id="l01557" name="l01557"></a><span class="lineno"> 1557</span><span class="comment">             * For each node in this element, check whether it hasn&#39;t been assigned to another processor yet.</span></div>
+<div class="line"><a id="l01558" name="l01558"></a><span class="lineno"> 1558</span><span class="comment">             * If so, assign it to the owner of the element. Otherwise, consider it halo.</span></div>
+<div class="line"><a id="l01559" name="l01559"></a><span class="lineno"> 1559</span><span class="comment">             */</span></div>
+<div class="line"><a id="l01560" name="l01560"></a><span class="lineno"> 1560</span>            <span class="keywordflow">if</span> (global_node_partition[*node_it] == UNASSIGNED_NODE)</div>
+<div class="line"><a id="l01561" name="l01561"></a><span class="lineno"> 1561</span>            {</div>
+<div class="line"><a id="l01562" name="l01562"></a><span class="lineno"> 1562</span>                <span class="keywordflow">if</span> (element_owner == local_proc_index)</div>
+<div class="line"><a id="l01563" name="l01563"></a><span class="lineno"> 1563</span>                {</div>
+<div class="line"><a id="l01564" name="l01564"></a><span class="lineno"> 1564</span>                    rNodesOwned.insert(*node_it);</div>
+<div class="line"><a id="l01565" name="l01565"></a><span class="lineno"> 1565</span>                }</div>
+<div class="line"><a id="l01566" name="l01566"></a><span class="lineno"> 1566</span> </div>
+<div class="line"><a id="l01567" name="l01567"></a><span class="lineno"> 1567</span>                global_node_partition[*node_it] = element_owner;</div>
+<div class="line"><a id="l01568" name="l01568"></a><span class="lineno"> 1568</span> </div>
+<div class="line"><a id="l01569" name="l01569"></a><span class="lineno"> 1569</span>                <span class="comment">// Offset is defined as the first node owned by a processor. We compute it incrementally.</span></div>
+<div class="line"><a id="l01570" name="l01570"></a><span class="lineno"> 1570</span>                <span class="comment">// i.e. if node_index belongs to proc 3 (of 6) we have to shift the processors 4, 5, and 6</span></div>
+<div class="line"><a id="l01571" name="l01571"></a><span class="lineno"> 1571</span>                <span class="comment">// offset a position.</span></div>
+<div class="line"><a id="l01572" name="l01572"></a><span class="lineno"> 1572</span>                <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> proc=element_owner+1; proc&lt;<a class="code hl_function" href="classPetscTools.html#af356e0bc76119082d764ce55397fd4b1">PetscTools::GetNumProcs</a>(); proc++)</div>
+<div class="line"><a id="l01573" name="l01573"></a><span class="lineno"> 1573</span>                {</div>
+<div class="line"><a id="l01574" name="l01574"></a><span class="lineno"> 1574</span>                    rProcessorsOffset[proc]++;</div>
+<div class="line"><a id="l01575" name="l01575"></a><span class="lineno"> 1575</span>                }</div>
+<div class="line"><a id="l01576" name="l01576"></a><span class="lineno"> 1576</span>            }</div>
+<div class="line"><a id="l01577" name="l01577"></a><span class="lineno"> 1577</span>            <span class="keywordflow">else</span></div>
+<div class="line"><a id="l01578" name="l01578"></a><span class="lineno"> 1578</span>            {</div>
+<div class="line"><a id="l01579" name="l01579"></a><span class="lineno"> 1579</span>                <span class="keywordflow">if</span> (element_owner == local_proc_index)</div>
+<div class="line"><a id="l01580" name="l01580"></a><span class="lineno"> 1580</span>                {</div>
+<div class="line"><a id="l01581" name="l01581"></a><span class="lineno"> 1581</span>                    <span class="comment">//if (rNodesOwned.find(*node_it) == rNodesOwned.end())</span></div>
+<div class="line"><a id="l01582" name="l01582"></a><span class="lineno"> 1582</span>                    <span class="keywordflow">if</span> (global_node_partition[*node_it] != local_proc_index)</div>
+<div class="line"><a id="l01583" name="l01583"></a><span class="lineno"> 1583</span>                    {</div>
+<div class="line"><a id="l01584" name="l01584"></a><span class="lineno"> 1584</span>                        rHaloNodesOwned.insert(*node_it);</div>
+<div class="line"><a id="l01585" name="l01585"></a><span class="lineno"> 1585</span>                    }</div>
+<div class="line"><a id="l01586" name="l01586"></a><span class="lineno"> 1586</span>                }</div>
+<div class="line"><a id="l01587" name="l01587"></a><span class="lineno"> 1587</span>            }</div>
+<div class="line"><a id="l01588" name="l01588"></a><span class="lineno"> 1588</span>        }</div>
+<div class="line"><a id="l01589" name="l01589"></a><span class="lineno"> 1589</span>    }</div>
+<div class="line"><a id="l01590" name="l01590"></a><span class="lineno"> 1590</span> </div>
 <div class="line"><a id="l01591" name="l01591"></a><span class="lineno"> 1591</span> </div>
-<div class="line"><a id="l01592" name="l01592"></a><span class="lineno"> 1592</span> </div>
-<div class="line"><a id="l01593" name="l01593"></a><span class="lineno"> 1593</span>    <span class="comment">/*</span></div>
-<div class="line"><a id="l01594" name="l01594"></a><span class="lineno"> 1594</span><span class="comment">     * Refine element distribution. Add extra elements that parMETIS didn&#39;t consider initially but</span></div>
-<div class="line"><a id="l01595" name="l01595"></a><span class="lineno"> 1595</span><span class="comment">     * include any node owned by the processor. This ensures that all the system matrix rows are</span></div>
-<div class="line"><a id="l01596" name="l01596"></a><span class="lineno"> 1596</span><span class="comment">     * assembled locally.</span></div>
-<div class="line"><a id="l01597" name="l01597"></a><span class="lineno"> 1597</span><span class="comment">     * It may be that some of these elements are in the set of owned nodes erroneously.</span></div>
-<div class="line"><a id="l01598" name="l01598"></a><span class="lineno"> 1598</span><span class="comment">     * The original set of owned elements (from the k-way partition) informed a</span></div>
-<div class="line"><a id="l01599" name="l01599"></a><span class="lineno"> 1599</span><span class="comment">     * node partition.  It may be that an element near the edge of this new node</span></div>
-<div class="line"><a id="l01600" name="l01600"></a><span class="lineno"> 1600</span><span class="comment">     * partition may no longer be needed.</span></div>
-<div class="line"><a id="l01601" name="l01601"></a><span class="lineno"> 1601</span><span class="comment">     *</span></div>
-<div class="line"><a id="l01602" name="l01602"></a><span class="lineno"> 1602</span><span class="comment">     * Note that rather than clearing the set we could remove elements to the original element partition set</span></div>
-<div class="line"><a id="l01603" name="l01603"></a><span class="lineno"> 1603</span><span class="comment">     * with erase(), if (!element_owned) below.</span></div>
-<div class="line"><a id="l01604" name="l01604"></a><span class="lineno"> 1604</span><span class="comment">     */</span></div>
-<div class="line"><a id="l01605" name="l01605"></a><span class="lineno"> 1605</span>    rElementsOwned.clear();</div>
-<div class="line"><a id="l01606" name="l01606"></a><span class="lineno"> 1606</span>    rMeshReader.<a class="code hl_function" href="classAbstractMeshReader.html#a359c40f76709bed38695aeb598fea7cd">Reset</a>();</div>
-<div class="line"><a id="l01607" name="l01607"></a><span class="lineno"> 1607</span>    <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> element_number = 0; element_number &lt; mTotalNumElements; element_number++)</div>
-<div class="line"><a id="l01608" name="l01608"></a><span class="lineno"> 1608</span>    {</div>
-<div class="line"><a id="l01609" name="l01609"></a><span class="lineno"> 1609</span>        <a class="code hl_struct" href="structElementData.html">ElementData</a> element_data = rMeshReader.<a class="code hl_function" href="classAbstractMeshReader.html#a4ceb3e49e1dd2b29d2ff06ad44e232bf">GetNextElementData</a>();</div>
-<div class="line"><a id="l01610" name="l01610"></a><span class="lineno"> 1610</span> </div>
-<div class="line"><a id="l01611" name="l01611"></a><span class="lineno"> 1611</span>        <span class="keywordtype">bool</span> element_owned = <span class="keyword">false</span>;</div>
-<div class="line"><a id="l01612" name="l01612"></a><span class="lineno"> 1612</span>        std::set&lt;unsigned&gt; temp_halo_nodes;</div>
-<div class="line"><a id="l01613" name="l01613"></a><span class="lineno"> 1613</span> </div>
-<div class="line"><a id="l01614" name="l01614"></a><span class="lineno"> 1614</span>        <span class="keywordflow">for</span> (std::vector&lt;unsigned&gt;::const_iterator node_it = element_data.<a class="code hl_variable" href="structElementData.html#af35723d8159897b085d0d3bfc582d482">NodeIndices</a>.begin();</div>
-<div class="line"><a id="l01615" name="l01615"></a><span class="lineno"> 1615</span>             node_it != element_data.<a class="code hl_variable" href="structElementData.html#af35723d8159897b085d0d3bfc582d482">NodeIndices</a>.end();</div>
-<div class="line"><a id="l01616" name="l01616"></a><span class="lineno"> 1616</span>             ++node_it)</div>
-<div class="line"><a id="l01617" name="l01617"></a><span class="lineno"> 1617</span>        {</div>
-<div class="line"><a id="l01618" name="l01618"></a><span class="lineno"> 1618</span>            <span class="keywordflow">if</span> (rNodesOwned.find(*node_it) != rNodesOwned.end())</div>
-<div class="line"><a id="l01619" name="l01619"></a><span class="lineno"> 1619</span>            {</div>
-<div class="line"><a id="l01620" name="l01620"></a><span class="lineno"> 1620</span>                element_owned = <span class="keyword">true</span>;</div>
-<div class="line"><a id="l01621" name="l01621"></a><span class="lineno"> 1621</span>                rElementsOwned.insert(element_number);</div>
-<div class="line"><a id="l01622" name="l01622"></a><span class="lineno"> 1622</span>            }</div>
-<div class="line"><a id="l01623" name="l01623"></a><span class="lineno"> 1623</span>            <span class="keywordflow">else</span></div>
-<div class="line"><a id="l01624" name="l01624"></a><span class="lineno"> 1624</span>            {</div>
-<div class="line"><a id="l01625" name="l01625"></a><span class="lineno"> 1625</span>                temp_halo_nodes.insert(*node_it);</div>
-<div class="line"><a id="l01626" name="l01626"></a><span class="lineno"> 1626</span>            }</div>
-<div class="line"><a id="l01627" name="l01627"></a><span class="lineno"> 1627</span>        }</div>
-<div class="line"><a id="l01628" name="l01628"></a><span class="lineno"> 1628</span> </div>
-<div class="line"><a id="l01629" name="l01629"></a><span class="lineno"> 1629</span>        <span class="keywordflow">if</span> (element_owned)</div>
-<div class="line"><a id="l01630" name="l01630"></a><span class="lineno"> 1630</span>        {</div>
-<div class="line"><a id="l01631" name="l01631"></a><span class="lineno"> 1631</span>            rHaloNodesOwned.insert(temp_halo_nodes.begin(), temp_halo_nodes.end());</div>
-<div class="line"><a id="l01632" name="l01632"></a><span class="lineno"> 1632</span>        }</div>
-<div class="line"><a id="l01633" name="l01633"></a><span class="lineno"> 1633</span>    }</div>
-<div class="line"><a id="l01634" name="l01634"></a><span class="lineno"> 1634</span> </div>
-<div class="line"><a id="l01635" name="l01635"></a><span class="lineno"> 1635</span>    rMeshReader.<a class="code hl_function" href="classAbstractMeshReader.html#a359c40f76709bed38695aeb598fea7cd">Reset</a>();</div>
-<div class="line"><a id="l01636" name="l01636"></a><span class="lineno"> 1636</span> </div>
-<div class="line"><a id="l01637" name="l01637"></a><span class="lineno"> 1637</span>    <span class="comment">/*</span></div>
-<div class="line"><a id="l01638" name="l01638"></a><span class="lineno"> 1638</span><span class="comment">     *  Once we know the offsets we can compute the permutation vector</span></div>
-<div class="line"><a id="l01639" name="l01639"></a><span class="lineno"> 1639</span><span class="comment">     */</span></div>
-<div class="line"><a id="l01640" name="l01640"></a><span class="lineno"> 1640</span>    std::vector&lt;unsigned&gt; local_index(<a class="code hl_function" href="classPetscTools.html#af356e0bc76119082d764ce55397fd4b1">PetscTools::GetNumProcs</a>(), 0);</div>
-<div class="line"><a id="l01641" name="l01641"></a><span class="lineno"> 1641</span> </div>
-<div class="line"><a id="l01642" name="l01642"></a><span class="lineno"> 1642</span>    this-&gt;mNodePermutation.resize(this-&gt;GetNumNodes());</div>
-<div class="line"><a id="l01643" name="l01643"></a><span class="lineno"> 1643</span> </div>
-<div class="line"><a id="l01644" name="l01644"></a><span class="lineno"> 1644</span>    <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> node_index=0; node_index&lt;this-&gt;GetNumNodes(); node_index++)</div>
-<div class="line"><a id="l01645" name="l01645"></a><span class="lineno"> 1645</span>    {</div>
-<div class="line"><a id="l01646" name="l01646"></a><span class="lineno"> 1646</span>        <span class="keywordtype">unsigned</span> partition = global_node_partition[node_index];</div>
-<div class="line"><a id="l01647" name="l01647"></a><span class="lineno"> 1647</span>        assert(partition != UNASSIGNED_NODE);</div>
-<div class="line"><a id="l01648" name="l01648"></a><span class="lineno"> 1648</span> </div>
-<div class="line"><a id="l01649" name="l01649"></a><span class="lineno"> 1649</span>        this-&gt;mNodePermutation[node_index] = rProcessorsOffset[partition] + local_index[partition];</div>
-<div class="line"><a id="l01650" name="l01650"></a><span class="lineno"> 1650</span> </div>
-<div class="line"><a id="l01651" name="l01651"></a><span class="lineno"> 1651</span>        local_index[partition]++;</div>
-<div class="line"><a id="l01652" name="l01652"></a><span class="lineno"> 1652</span>    }</div>
-<div class="line"><a id="l01653" name="l01653"></a><span class="lineno"> 1653</span>}</div>
+<div class="line"><a id="l01592" name="l01592"></a><span class="lineno"> 1592</span>    <span class="comment">/*</span></div>
+<div class="line"><a id="l01593" name="l01593"></a><span class="lineno"> 1593</span><span class="comment">     * Refine element distribution. Add extra elements that parMETIS didn&#39;t consider initially but</span></div>
+<div class="line"><a id="l01594" name="l01594"></a><span class="lineno"> 1594</span><span class="comment">     * include any node owned by the processor. This ensures that all the system matrix rows are</span></div>
+<div class="line"><a id="l01595" name="l01595"></a><span class="lineno"> 1595</span><span class="comment">     * assembled locally.</span></div>
+<div class="line"><a id="l01596" name="l01596"></a><span class="lineno"> 1596</span><span class="comment">     * It may be that some of these elements are in the set of owned nodes erroneously.</span></div>
+<div class="line"><a id="l01597" name="l01597"></a><span class="lineno"> 1597</span><span class="comment">     * The original set of owned elements (from the k-way partition) informed a</span></div>
+<div class="line"><a id="l01598" name="l01598"></a><span class="lineno"> 1598</span><span class="comment">     * node partition.  It may be that an element near the edge of this new node</span></div>
+<div class="line"><a id="l01599" name="l01599"></a><span class="lineno"> 1599</span><span class="comment">     * partition may no longer be needed.</span></div>
+<div class="line"><a id="l01600" name="l01600"></a><span class="lineno"> 1600</span><span class="comment">     *</span></div>
+<div class="line"><a id="l01601" name="l01601"></a><span class="lineno"> 1601</span><span class="comment">     * Note that rather than clearing the set we could remove elements to the original element partition set</span></div>
+<div class="line"><a id="l01602" name="l01602"></a><span class="lineno"> 1602</span><span class="comment">     * with erase(), if (!element_owned) below.</span></div>
+<div class="line"><a id="l01603" name="l01603"></a><span class="lineno"> 1603</span><span class="comment">     */</span></div>
+<div class="line"><a id="l01604" name="l01604"></a><span class="lineno"> 1604</span>    rElementsOwned.clear();</div>
+<div class="line"><a id="l01605" name="l01605"></a><span class="lineno"> 1605</span>    rMeshReader.<a class="code hl_function" href="classAbstractMeshReader.html#a359c40f76709bed38695aeb598fea7cd">Reset</a>();</div>
+<div class="line"><a id="l01606" name="l01606"></a><span class="lineno"> 1606</span>    <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> element_number = 0; element_number &lt; mTotalNumElements; element_number++)</div>
+<div class="line"><a id="l01607" name="l01607"></a><span class="lineno"> 1607</span>    {</div>
+<div class="line"><a id="l01608" name="l01608"></a><span class="lineno"> 1608</span>        <a class="code hl_struct" href="structElementData.html">ElementData</a> element_data = rMeshReader.<a class="code hl_function" href="classAbstractMeshReader.html#a4ceb3e49e1dd2b29d2ff06ad44e232bf">GetNextElementData</a>();</div>
+<div class="line"><a id="l01609" name="l01609"></a><span class="lineno"> 1609</span> </div>
+<div class="line"><a id="l01610" name="l01610"></a><span class="lineno"> 1610</span>        <span class="keywordtype">bool</span> element_owned = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l01611" name="l01611"></a><span class="lineno"> 1611</span>        std::set&lt;unsigned&gt; temp_halo_nodes;</div>
+<div class="line"><a id="l01612" name="l01612"></a><span class="lineno"> 1612</span> </div>
+<div class="line"><a id="l01613" name="l01613"></a><span class="lineno"> 1613</span>        <span class="keywordflow">for</span> (std::vector&lt;unsigned&gt;::const_iterator node_it = element_data.<a class="code hl_variable" href="structElementData.html#af35723d8159897b085d0d3bfc582d482">NodeIndices</a>.begin();</div>
+<div class="line"><a id="l01614" name="l01614"></a><span class="lineno"> 1614</span>             node_it != element_data.<a class="code hl_variable" href="structElementData.html#af35723d8159897b085d0d3bfc582d482">NodeIndices</a>.end();</div>
+<div class="line"><a id="l01615" name="l01615"></a><span class="lineno"> 1615</span>             ++node_it)</div>
+<div class="line"><a id="l01616" name="l01616"></a><span class="lineno"> 1616</span>        {</div>
+<div class="line"><a id="l01617" name="l01617"></a><span class="lineno"> 1617</span>            <span class="keywordflow">if</span> (rNodesOwned.find(*node_it) != rNodesOwned.end())</div>
+<div class="line"><a id="l01618" name="l01618"></a><span class="lineno"> 1618</span>            {</div>
+<div class="line"><a id="l01619" name="l01619"></a><span class="lineno"> 1619</span>                element_owned = <span class="keyword">true</span>;</div>
+<div class="line"><a id="l01620" name="l01620"></a><span class="lineno"> 1620</span>                rElementsOwned.insert(element_number);</div>
+<div class="line"><a id="l01621" name="l01621"></a><span class="lineno"> 1621</span>            }</div>
+<div class="line"><a id="l01622" name="l01622"></a><span class="lineno"> 1622</span>            <span class="keywordflow">else</span></div>
+<div class="line"><a id="l01623" name="l01623"></a><span class="lineno"> 1623</span>            {</div>
+<div class="line"><a id="l01624" name="l01624"></a><span class="lineno"> 1624</span>                temp_halo_nodes.insert(*node_it);</div>
+<div class="line"><a id="l01625" name="l01625"></a><span class="lineno"> 1625</span>            }</div>
+<div class="line"><a id="l01626" name="l01626"></a><span class="lineno"> 1626</span>        }</div>
+<div class="line"><a id="l01627" name="l01627"></a><span class="lineno"> 1627</span> </div>
+<div class="line"><a id="l01628" name="l01628"></a><span class="lineno"> 1628</span>        <span class="keywordflow">if</span> (element_owned)</div>
+<div class="line"><a id="l01629" name="l01629"></a><span class="lineno"> 1629</span>        {</div>
+<div class="line"><a id="l01630" name="l01630"></a><span class="lineno"> 1630</span>            rHaloNodesOwned.insert(temp_halo_nodes.begin(), temp_halo_nodes.end());</div>
+<div class="line"><a id="l01631" name="l01631"></a><span class="lineno"> 1631</span>        }</div>
+<div class="line"><a id="l01632" name="l01632"></a><span class="lineno"> 1632</span>    }</div>
+<div class="line"><a id="l01633" name="l01633"></a><span class="lineno"> 1633</span> </div>
+<div class="line"><a id="l01634" name="l01634"></a><span class="lineno"> 1634</span>    rMeshReader.<a class="code hl_function" href="classAbstractMeshReader.html#a359c40f76709bed38695aeb598fea7cd">Reset</a>();</div>
+<div class="line"><a id="l01635" name="l01635"></a><span class="lineno"> 1635</span> </div>
+<div class="line"><a id="l01636" name="l01636"></a><span class="lineno"> 1636</span>    <span class="comment">/*</span></div>
+<div class="line"><a id="l01637" name="l01637"></a><span class="lineno"> 1637</span><span class="comment">     *  Once we know the offsets we can compute the permutation vector</span></div>
+<div class="line"><a id="l01638" name="l01638"></a><span class="lineno"> 1638</span><span class="comment">     */</span></div>
+<div class="line"><a id="l01639" name="l01639"></a><span class="lineno"> 1639</span>    std::vector&lt;unsigned&gt; local_index(<a class="code hl_function" href="classPetscTools.html#af356e0bc76119082d764ce55397fd4b1">PetscTools::GetNumProcs</a>(), 0);</div>
+<div class="line"><a id="l01640" name="l01640"></a><span class="lineno"> 1640</span> </div>
+<div class="line"><a id="l01641" name="l01641"></a><span class="lineno"> 1641</span>    this-&gt;mNodePermutation.resize(this-&gt;GetNumNodes());</div>
+<div class="line"><a id="l01642" name="l01642"></a><span class="lineno"> 1642</span> </div>
+<div class="line"><a id="l01643" name="l01643"></a><span class="lineno"> 1643</span>    <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> node_index=0; node_index&lt;this-&gt;GetNumNodes(); node_index++)</div>
+<div class="line"><a id="l01644" name="l01644"></a><span class="lineno"> 1644</span>    {</div>
+<div class="line"><a id="l01645" name="l01645"></a><span class="lineno"> 1645</span>        <span class="keywordtype">unsigned</span> partition = global_node_partition[node_index];</div>
+<div class="line"><a id="l01646" name="l01646"></a><span class="lineno"> 1646</span>        assert(partition != UNASSIGNED_NODE);</div>
+<div class="line"><a id="l01647" name="l01647"></a><span class="lineno"> 1647</span> </div>
+<div class="line"><a id="l01648" name="l01648"></a><span class="lineno"> 1648</span>        this-&gt;mNodePermutation[node_index] = rProcessorsOffset[partition] + local_index[partition];</div>
+<div class="line"><a id="l01649" name="l01649"></a><span class="lineno"> 1649</span> </div>
+<div class="line"><a id="l01650" name="l01650"></a><span class="lineno"> 1650</span>        local_index[partition]++;</div>
+<div class="line"><a id="l01651" name="l01651"></a><span class="lineno"> 1651</span>    }</div>
+<div class="line"><a id="l01652" name="l01652"></a><span class="lineno"> 1652</span>}</div>
 </div>
-<div class="line"><a id="l01654" name="l01654"></a><span class="lineno"> 1654</span> </div>
-<div class="line"><a id="l01655" name="l01655"></a><span class="lineno"> 1655</span><span class="keyword">template</span> &lt;<span class="keywordtype">unsigned</span> ELEMENT_DIM, <span class="keywordtype">unsigned</span> SPACE_DIM&gt;</div>
-<div class="foldopen" id="foldopen01656" data-start="{" data-end="}">
-<div class="line"><a id="l01656" name="l01656"></a><span class="lineno"><a class="line" href="classDistributedTetrahedralMesh.html#aed408a1e534aedb51ec869a25cc49ec7"> 1656</a></span><a class="code hl_class" href="classChasteCuboid.html">ChasteCuboid&lt;SPACE_DIM&gt;</a> <a class="code hl_function" href="classDistributedTetrahedralMesh.html#aed408a1e534aedb51ec869a25cc49ec7">DistributedTetrahedralMesh&lt;ELEMENT_DIM, SPACE_DIM&gt;::CalculateBoundingBox</a>()<span class="keyword"> const</span></div>
-<div class="line"><a id="l01657" name="l01657"></a><span class="lineno"> 1657</span><span class="keyword"></span>{</div>
-<div class="line"><a id="l01658" name="l01658"></a><span class="lineno"> 1658</span>    <a class="code hl_class" href="classChastePoint.html">ChastePoint&lt;SPACE_DIM&gt;</a> my_minimum_point {};</div>
-<div class="line"><a id="l01659" name="l01659"></a><span class="lineno"> 1659</span>    <a class="code hl_class" href="classChastePoint.html">ChastePoint&lt;SPACE_DIM&gt;</a> my_maximum_point {};</div>
-<div class="line"><a id="l01660" name="l01660"></a><span class="lineno"> 1660</span> </div>
-<div class="line"><a id="l01661" name="l01661"></a><span class="lineno"> 1661</span>    <span class="keywordflow">try</span></div>
-<div class="line"><a id="l01662" name="l01662"></a><span class="lineno"> 1662</span>    {</div>
-<div class="line"><a id="l01663" name="l01663"></a><span class="lineno"> 1663</span>        <a class="code hl_class" href="classChasteCuboid.html">ChasteCuboid&lt;SPACE_DIM&gt;</a> my_box=<a class="code hl_function" href="classAbstractMesh.html#a4ff6da11e13b6bea1fbb5e0446c56b7b">AbstractMesh&lt;ELEMENT_DIM, SPACE_DIM&gt;::CalculateBoundingBox</a>();</div>
-<div class="line"><a id="l01664" name="l01664"></a><span class="lineno"> 1664</span>        my_minimum_point=my_box.<a class="code hl_function" href="classChasteCuboid.html#a8ebd74901de3cfaeba5650348f9ce66b">rGetLowerCorner</a>();</div>
-<div class="line"><a id="l01665" name="l01665"></a><span class="lineno"> 1665</span>        my_maximum_point=my_box.<a class="code hl_function" href="classChasteCuboid.html#a677688f43af4f977aa19d2bd6c7b6333">rGetUpperCorner</a>();</div>
-<div class="line"><a id="l01666" name="l01666"></a><span class="lineno"> 1666</span>    }</div>
-<div class="line"><a id="l01667" name="l01667"></a><span class="lineno"> 1667</span>    <span class="comment">// LCOV_EXCL_START</span></div>
-<div class="line"><a id="l01668" name="l01668"></a><span class="lineno"> 1668</span>    <span class="keywordflow">catch</span> (<a class="code hl_class" href="classException.html">Exception</a>&amp; e)</div>
-<div class="line"><a id="l01669" name="l01669"></a><span class="lineno"> 1669</span>    {</div>
-<div class="line"><a id="l01670" name="l01670"></a><span class="lineno"> 1670</span>        <a class="code hl_function" href="classPetscTools.html#ab8ed2dc3898ac75fb99def14d8a5af16">PetscTools::ReplicateException</a>(<span class="keyword">true</span>);</div>
-<div class="line"><a id="l01671" name="l01671"></a><span class="lineno"> 1671</span>        <span class="keywordflow">throw</span> e;</div>
-<div class="line"><a id="l01672" name="l01672"></a><span class="lineno"> 1672</span> </div>
-<div class="line"><a id="l01673" name="l01673"></a><span class="lineno"> 1673</span>    }</div>
-<div class="line"><a id="l01674" name="l01674"></a><span class="lineno"> 1674</span>    <span class="comment">// LCOV_EXCL_STOP</span></div>
-<div class="line"><a id="l01675" name="l01675"></a><span class="lineno"> 1675</span> </div>
-<div class="line"><a id="l01676" name="l01676"></a><span class="lineno"> 1676</span>    <a class="code hl_function" href="classPetscTools.html#ab8ed2dc3898ac75fb99def14d8a5af16">PetscTools::ReplicateException</a>(<span class="keyword">false</span>);</div>
-<div class="line"><a id="l01677" name="l01677"></a><span class="lineno"> 1677</span> </div>
-<div class="line"><a id="l01678" name="l01678"></a><span class="lineno"> 1678</span>    c_vector&lt;double, SPACE_DIM&gt; global_minimum_point;</div>
-<div class="line"><a id="l01679" name="l01679"></a><span class="lineno"> 1679</span>    c_vector&lt;double, SPACE_DIM&gt; global_maximum_point;</div>
-<div class="line"><a id="l01680" name="l01680"></a><span class="lineno"> 1680</span>    MPI_Allreduce(&amp;my_minimum_point.rGetLocation()[0], &amp;global_minimum_point[0], SPACE_DIM, MPI_DOUBLE, MPI_MIN, PETSC_COMM_WORLD);</div>
-<div class="line"><a id="l01681" name="l01681"></a><span class="lineno"> 1681</span>    MPI_Allreduce(&amp;my_maximum_point.rGetLocation()[0], &amp;global_maximum_point[0], SPACE_DIM, MPI_DOUBLE, MPI_MAX, PETSC_COMM_WORLD);</div>
-<div class="line"><a id="l01682" name="l01682"></a><span class="lineno"> 1682</span> </div>
-<div class="line"><a id="l01683" name="l01683"></a><span class="lineno"> 1683</span>    <a class="code hl_class" href="classChastePoint.html">ChastePoint&lt;SPACE_DIM&gt;</a> min(global_minimum_point);</div>
-<div class="line"><a id="l01684" name="l01684"></a><span class="lineno"> 1684</span>    <a class="code hl_class" href="classChastePoint.html">ChastePoint&lt;SPACE_DIM&gt;</a> max(global_maximum_point);</div>
-<div class="line"><a id="l01685" name="l01685"></a><span class="lineno"> 1685</span> </div>
-<div class="line"><a id="l01686" name="l01686"></a><span class="lineno"> 1686</span>    <span class="keywordflow">return</span> <a class="code hl_class" href="classChasteCuboid.html">ChasteCuboid&lt;SPACE_DIM&gt;</a>(min, max);</div>
-<div class="line"><a id="l01687" name="l01687"></a><span class="lineno"> 1687</span>}</div>
+<div class="line"><a id="l01653" name="l01653"></a><span class="lineno"> 1653</span> </div>
+<div class="line"><a id="l01654" name="l01654"></a><span class="lineno"> 1654</span><span class="keyword">template</span> &lt;<span class="keywordtype">unsigned</span> ELEMENT_DIM, <span class="keywordtype">unsigned</span> SPACE_DIM&gt;</div>
+<div class="foldopen" id="foldopen01655" data-start="{" data-end="}">
+<div class="line"><a id="l01655" name="l01655"></a><span class="lineno"><a class="line" href="classDistributedTetrahedralMesh.html#aed408a1e534aedb51ec869a25cc49ec7"> 1655</a></span><a class="code hl_class" href="classChasteCuboid.html">ChasteCuboid&lt;SPACE_DIM&gt;</a> <a class="code hl_function" href="classDistributedTetrahedralMesh.html#aed408a1e534aedb51ec869a25cc49ec7">DistributedTetrahedralMesh&lt;ELEMENT_DIM, SPACE_DIM&gt;::CalculateBoundingBox</a>()<span class="keyword"> const</span></div>
+<div class="line"><a id="l01656" name="l01656"></a><span class="lineno"> 1656</span><span class="keyword"></span>{</div>
+<div class="line"><a id="l01657" name="l01657"></a><span class="lineno"> 1657</span>    <a class="code hl_class" href="classChastePoint.html">ChastePoint&lt;SPACE_DIM&gt;</a> my_minimum_point {};</div>
+<div class="line"><a id="l01658" name="l01658"></a><span class="lineno"> 1658</span>    <a class="code hl_class" href="classChastePoint.html">ChastePoint&lt;SPACE_DIM&gt;</a> my_maximum_point {};</div>
+<div class="line"><a id="l01659" name="l01659"></a><span class="lineno"> 1659</span> </div>
+<div class="line"><a id="l01660" name="l01660"></a><span class="lineno"> 1660</span>    <span class="keywordflow">try</span></div>
+<div class="line"><a id="l01661" name="l01661"></a><span class="lineno"> 1661</span>    {</div>
+<div class="line"><a id="l01662" name="l01662"></a><span class="lineno"> 1662</span>        <a class="code hl_class" href="classChasteCuboid.html">ChasteCuboid&lt;SPACE_DIM&gt;</a> my_box=<a class="code hl_function" href="classAbstractMesh.html#a4ff6da11e13b6bea1fbb5e0446c56b7b">AbstractMesh&lt;ELEMENT_DIM, SPACE_DIM&gt;::CalculateBoundingBox</a>();</div>
+<div class="line"><a id="l01663" name="l01663"></a><span class="lineno"> 1663</span>        my_minimum_point=my_box.<a class="code hl_function" href="classChasteCuboid.html#a8ebd74901de3cfaeba5650348f9ce66b">rGetLowerCorner</a>();</div>
+<div class="line"><a id="l01664" name="l01664"></a><span class="lineno"> 1664</span>        my_maximum_point=my_box.<a class="code hl_function" href="classChasteCuboid.html#a677688f43af4f977aa19d2bd6c7b6333">rGetUpperCorner</a>();</div>
+<div class="line"><a id="l01665" name="l01665"></a><span class="lineno"> 1665</span>    }</div>
+<div class="line"><a id="l01666" name="l01666"></a><span class="lineno"> 1666</span>    <span class="comment">// LCOV_EXCL_START</span></div>
+<div class="line"><a id="l01667" name="l01667"></a><span class="lineno"> 1667</span>    <span class="keywordflow">catch</span> (<a class="code hl_class" href="classException.html">Exception</a>&amp; e)</div>
+<div class="line"><a id="l01668" name="l01668"></a><span class="lineno"> 1668</span>    {</div>
+<div class="line"><a id="l01669" name="l01669"></a><span class="lineno"> 1669</span>        <a class="code hl_function" href="classPetscTools.html#ab8ed2dc3898ac75fb99def14d8a5af16">PetscTools::ReplicateException</a>(<span class="keyword">true</span>);</div>
+<div class="line"><a id="l01670" name="l01670"></a><span class="lineno"> 1670</span>        <span class="keywordflow">throw</span> e;</div>
+<div class="line"><a id="l01671" name="l01671"></a><span class="lineno"> 1671</span> </div>
+<div class="line"><a id="l01672" name="l01672"></a><span class="lineno"> 1672</span>    }</div>
+<div class="line"><a id="l01673" name="l01673"></a><span class="lineno"> 1673</span>    <span class="comment">// LCOV_EXCL_STOP</span></div>
+<div class="line"><a id="l01674" name="l01674"></a><span class="lineno"> 1674</span> </div>
+<div class="line"><a id="l01675" name="l01675"></a><span class="lineno"> 1675</span>    <a class="code hl_function" href="classPetscTools.html#ab8ed2dc3898ac75fb99def14d8a5af16">PetscTools::ReplicateException</a>(<span class="keyword">false</span>);</div>
+<div class="line"><a id="l01676" name="l01676"></a><span class="lineno"> 1676</span> </div>
+<div class="line"><a id="l01677" name="l01677"></a><span class="lineno"> 1677</span>    c_vector&lt;double, SPACE_DIM&gt; global_minimum_point;</div>
+<div class="line"><a id="l01678" name="l01678"></a><span class="lineno"> 1678</span>    c_vector&lt;double, SPACE_DIM&gt; global_maximum_point;</div>
+<div class="line"><a id="l01679" name="l01679"></a><span class="lineno"> 1679</span>    MPI_Allreduce(&amp;my_minimum_point.rGetLocation()[0], &amp;global_minimum_point[0], SPACE_DIM, MPI_DOUBLE, MPI_MIN, PETSC_COMM_WORLD);</div>
+<div class="line"><a id="l01680" name="l01680"></a><span class="lineno"> 1680</span>    MPI_Allreduce(&amp;my_maximum_point.rGetLocation()[0], &amp;global_maximum_point[0], SPACE_DIM, MPI_DOUBLE, MPI_MAX, PETSC_COMM_WORLD);</div>
+<div class="line"><a id="l01681" name="l01681"></a><span class="lineno"> 1681</span> </div>
+<div class="line"><a id="l01682" name="l01682"></a><span class="lineno"> 1682</span>    <a class="code hl_class" href="classChastePoint.html">ChastePoint&lt;SPACE_DIM&gt;</a> min(global_minimum_point);</div>
+<div class="line"><a id="l01683" name="l01683"></a><span class="lineno"> 1683</span>    <a class="code hl_class" href="classChastePoint.html">ChastePoint&lt;SPACE_DIM&gt;</a> max(global_maximum_point);</div>
+<div class="line"><a id="l01684" name="l01684"></a><span class="lineno"> 1684</span> </div>
+<div class="line"><a id="l01685" name="l01685"></a><span class="lineno"> 1685</span>    <span class="keywordflow">return</span> <a class="code hl_class" href="classChasteCuboid.html">ChasteCuboid&lt;SPACE_DIM&gt;</a>(min, max);</div>
+<div class="line"><a id="l01686" name="l01686"></a><span class="lineno"> 1686</span>}</div>
 </div>
-<div class="line"><a id="l01688" name="l01688"></a><span class="lineno"> 1688</span> </div>
-<div class="line"><a id="l01689" name="l01689"></a><span class="lineno"> 1689</span><span class="keyword">template</span> &lt;<span class="keywordtype">unsigned</span> ELEMENT_DIM, <span class="keywordtype">unsigned</span> SPACE_DIM&gt;</div>
-<div class="foldopen" id="foldopen01690" data-start="{" data-end="}">
-<div class="line"><a id="l01690" name="l01690"></a><span class="lineno"><a class="line" href="classDistributedTetrahedralMesh.html#a631a3bb4d768b29b3cccba5550e0439a"> 1690</a></span><span class="keywordtype">unsigned</span> <a class="code hl_function" href="classDistributedTetrahedralMesh.html#a631a3bb4d768b29b3cccba5550e0439a">DistributedTetrahedralMesh&lt;ELEMENT_DIM, SPACE_DIM&gt;::GetNearestNodeIndex</a>(<span class="keyword">const</span> <a class="code hl_class" href="classChastePoint.html">ChastePoint&lt;SPACE_DIM&gt;</a>&amp; rTestPoint)</div>
-<div class="line"><a id="l01691" name="l01691"></a><span class="lineno"> 1691</span>{</div>
-<div class="line"><a id="l01692" name="l01692"></a><span class="lineno"> 1692</span>    <span class="comment">// Call base method to find closest on local processor</span></div>
-<div class="line"><a id="l01693" name="l01693"></a><span class="lineno"> 1693</span>    <span class="keywordtype">unsigned</span> best_node_index = <a class="code hl_function" href="classAbstractMesh.html#aa3a11a545813ee86e96779d44c1b4714">AbstractMesh&lt;ELEMENT_DIM, SPACE_DIM&gt;::GetNearestNodeIndex</a>(rTestPoint);</div>
-<div class="line"><a id="l01694" name="l01694"></a><span class="lineno"> 1694</span> </div>
-<div class="line"><a id="l01695" name="l01695"></a><span class="lineno"> 1695</span>    <span class="comment">// Recalculate the distance to the best node (if this process has one)</span></div>
-<div class="line"><a id="l01696" name="l01696"></a><span class="lineno"> 1696</span>    <span class="keywordtype">double</span> best_node_point_distance = DBL_MAX;</div>
-<div class="line"><a id="l01697" name="l01697"></a><span class="lineno"> 1697</span>    <span class="keywordflow">if</span> (best_node_index != UINT_MAX)</div>
-<div class="line"><a id="l01698" name="l01698"></a><span class="lineno"> 1698</span>    {</div>
-<div class="line"><a id="l01699" name="l01699"></a><span class="lineno"> 1699</span>        best_node_point_distance = norm_2(this-&gt;GetNode(best_node_index)-&gt;rGetLocation() - rTestPoint.<a class="code hl_function" href="classChastePoint.html#a75550dbb1f45ed92885214e79caaaf21">rGetLocation</a>());</div>
-<div class="line"><a id="l01700" name="l01700"></a><span class="lineno"> 1700</span>    }</div>
+<div class="line"><a id="l01687" name="l01687"></a><span class="lineno"> 1687</span> </div>
+<div class="line"><a id="l01688" name="l01688"></a><span class="lineno"> 1688</span><span class="keyword">template</span> &lt;<span class="keywordtype">unsigned</span> ELEMENT_DIM, <span class="keywordtype">unsigned</span> SPACE_DIM&gt;</div>
+<div class="foldopen" id="foldopen01689" data-start="{" data-end="}">
+<div class="line"><a id="l01689" name="l01689"></a><span class="lineno"><a class="line" href="classDistributedTetrahedralMesh.html#a631a3bb4d768b29b3cccba5550e0439a"> 1689</a></span><span class="keywordtype">unsigned</span> <a class="code hl_function" href="classDistributedTetrahedralMesh.html#a631a3bb4d768b29b3cccba5550e0439a">DistributedTetrahedralMesh&lt;ELEMENT_DIM, SPACE_DIM&gt;::GetNearestNodeIndex</a>(<span class="keyword">const</span> <a class="code hl_class" href="classChastePoint.html">ChastePoint&lt;SPACE_DIM&gt;</a>&amp; rTestPoint)</div>
+<div class="line"><a id="l01690" name="l01690"></a><span class="lineno"> 1690</span>{</div>
+<div class="line"><a id="l01691" name="l01691"></a><span class="lineno"> 1691</span>    <span class="comment">// Call base method to find closest on local processor</span></div>
+<div class="line"><a id="l01692" name="l01692"></a><span class="lineno"> 1692</span>    <span class="keywordtype">unsigned</span> best_node_index = <a class="code hl_function" href="classAbstractMesh.html#aa3a11a545813ee86e96779d44c1b4714">AbstractMesh&lt;ELEMENT_DIM, SPACE_DIM&gt;::GetNearestNodeIndex</a>(rTestPoint);</div>
+<div class="line"><a id="l01693" name="l01693"></a><span class="lineno"> 1693</span> </div>
+<div class="line"><a id="l01694" name="l01694"></a><span class="lineno"> 1694</span>    <span class="comment">// Recalculate the distance to the best node (if this process has one)</span></div>
+<div class="line"><a id="l01695" name="l01695"></a><span class="lineno"> 1695</span>    <span class="keywordtype">double</span> best_node_point_distance = DBL_MAX;</div>
+<div class="line"><a id="l01696" name="l01696"></a><span class="lineno"> 1696</span>    <span class="keywordflow">if</span> (best_node_index != UINT_MAX)</div>
+<div class="line"><a id="l01697" name="l01697"></a><span class="lineno"> 1697</span>    {</div>
+<div class="line"><a id="l01698" name="l01698"></a><span class="lineno"> 1698</span>        best_node_point_distance = norm_2(this-&gt;GetNode(best_node_index)-&gt;rGetLocation() - rTestPoint.<a class="code hl_function" href="classChastePoint.html#a75550dbb1f45ed92885214e79caaaf21">rGetLocation</a>());</div>
+<div class="line"><a id="l01699" name="l01699"></a><span class="lineno"> 1699</span>    }</div>
+<div class="line"><a id="l01700" name="l01700"></a><span class="lineno"> 1700</span> </div>
 <div class="line"><a id="l01701" name="l01701"></a><span class="lineno"> 1701</span> </div>
-<div class="line"><a id="l01702" name="l01702"></a><span class="lineno"> 1702</span> </div>
-<div class="line"><a id="l01703" name="l01703"></a><span class="lineno"> 1703</span>    <span class="comment">// This is a handy data structure that will work with MPI_DOUBLE_INT data type.</span></div>
-<div class="line"><a id="l01704" name="l01704"></a><span class="lineno"> 1704</span>    <span class="comment">// There is no MPI_DOUBLE_UNSIGNED</span></div>
-<div class="line"><a id="l01705" name="l01705"></a><span class="lineno"> 1705</span>    <span class="keyword">struct</span></div>
-<div class="line"><a id="l01706" name="l01706"></a><span class="lineno"> 1706</span>    {</div>
-<div class="line"><a id="l01707" name="l01707"></a><span class="lineno"> 1707</span>        <span class="keywordtype">double</span> distance;</div>
-<div class="line"><a id="l01708" name="l01708"></a><span class="lineno"> 1708</span>        <span class="keywordtype">int</span> node_index;</div>
-<div class="line"><a id="l01709" name="l01709"></a><span class="lineno"> 1709</span>    } value, minval;</div>
-<div class="line"><a id="l01710" name="l01710"></a><span class="lineno"> 1710</span> </div>
-<div class="line"><a id="l01711" name="l01711"></a><span class="lineno"> 1711</span>    value.node_index = best_node_index;</div>
-<div class="line"><a id="l01712" name="l01712"></a><span class="lineno"> 1712</span>    value.distance = best_node_point_distance;</div>
-<div class="line"><a id="l01713" name="l01713"></a><span class="lineno"> 1713</span> </div>
-<div class="line"><a id="l01714" name="l01714"></a><span class="lineno"> 1714</span>    MPI_Allreduce( &amp;value, &amp;minval, 1, MPI_DOUBLE_INT, MPI_MINLOC, MPI_COMM_WORLD );</div>
-<div class="line"><a id="l01715" name="l01715"></a><span class="lineno"> 1715</span> </div>
-<div class="line"><a id="l01716" name="l01716"></a><span class="lineno"> 1716</span>    <span class="keywordflow">return</span> minval.node_index;</div>
-<div class="line"><a id="l01717" name="l01717"></a><span class="lineno"> 1717</span>}</div>
+<div class="line"><a id="l01702" name="l01702"></a><span class="lineno"> 1702</span>    <span class="comment">// This is a handy data structure that will work with MPI_DOUBLE_INT data type.</span></div>
+<div class="line"><a id="l01703" name="l01703"></a><span class="lineno"> 1703</span>    <span class="comment">// There is no MPI_DOUBLE_UNSIGNED</span></div>
+<div class="line"><a id="l01704" name="l01704"></a><span class="lineno"> 1704</span>    <span class="keyword">struct</span></div>
+<div class="line"><a id="l01705" name="l01705"></a><span class="lineno"> 1705</span>    {</div>
+<div class="line"><a id="l01706" name="l01706"></a><span class="lineno"> 1706</span>        <span class="keywordtype">double</span> distance;</div>
+<div class="line"><a id="l01707" name="l01707"></a><span class="lineno"> 1707</span>        <span class="keywordtype">int</span> node_index;</div>
+<div class="line"><a id="l01708" name="l01708"></a><span class="lineno"> 1708</span>    } value, minval;</div>
+<div class="line"><a id="l01709" name="l01709"></a><span class="lineno"> 1709</span> </div>
+<div class="line"><a id="l01710" name="l01710"></a><span class="lineno"> 1710</span>    value.node_index = best_node_index;</div>
+<div class="line"><a id="l01711" name="l01711"></a><span class="lineno"> 1711</span>    value.distance = best_node_point_distance;</div>
+<div class="line"><a id="l01712" name="l01712"></a><span class="lineno"> 1712</span> </div>
+<div class="line"><a id="l01713" name="l01713"></a><span class="lineno"> 1713</span>    MPI_Allreduce( &amp;value, &amp;minval, 1, MPI_DOUBLE_INT, MPI_MINLOC, MPI_COMM_WORLD );</div>
+<div class="line"><a id="l01714" name="l01714"></a><span class="lineno"> 1714</span> </div>
+<div class="line"><a id="l01715" name="l01715"></a><span class="lineno"> 1715</span>    <span class="keywordflow">return</span> minval.node_index;</div>
+<div class="line"><a id="l01716" name="l01716"></a><span class="lineno"> 1716</span>}</div>
 </div>
-<div class="line"><a id="l01718" name="l01718"></a><span class="lineno"> 1718</span> </div>
-<div class="line"><a id="l01719" name="l01719"></a><span class="lineno"> 1719</span><span class="keyword">template</span> &lt;<span class="keywordtype">unsigned</span> ELEMENT_DIM, <span class="keywordtype">unsigned</span> SPACE_DIM&gt;</div>
-<div class="foldopen" id="foldopen01720" data-start="{" data-end="}">
-<div class="line"><a id="l01720" name="l01720"></a><span class="lineno"><a class="line" href="classDistributedTetrahedralMesh.html#a5a85b013bd5512a0b9aa1455d7874b4b"> 1720</a></span>c_vector&lt;double, 2&gt; <a class="code hl_function" href="classDistributedTetrahedralMesh.html#a5a85b013bd5512a0b9aa1455d7874b4b">DistributedTetrahedralMesh&lt;ELEMENT_DIM, SPACE_DIM&gt;::CalculateMinMaxEdgeLengths</a>()</div>
-<div class="line"><a id="l01721" name="l01721"></a><span class="lineno"> 1721</span>{</div>
-<div class="line"><a id="l01722" name="l01722"></a><span class="lineno"> 1722</span>    c_vector&lt;double, 2&gt; local_min_max =  <a class="code hl_function" href="classAbstractTetrahedralMesh.html#a915badea8c69373c2ad54099a0d69f3e">AbstractTetrahedralMesh&lt;ELEMENT_DIM, SPACE_DIM&gt;::CalculateMinMaxEdgeLengths</a>();</div>
-<div class="line"><a id="l01723" name="l01723"></a><span class="lineno"> 1723</span>    c_vector&lt;double, 2&gt; global_min_max;</div>
-<div class="line"><a id="l01724" name="l01724"></a><span class="lineno"> 1724</span> </div>
-<div class="line"><a id="l01725" name="l01725"></a><span class="lineno"> 1725</span>    MPI_Allreduce(&amp;local_min_max[0], &amp;global_min_max[0], 1, MPI_DOUBLE, MPI_MIN, PETSC_COMM_WORLD);</div>
-<div class="line"><a id="l01726" name="l01726"></a><span class="lineno"> 1726</span>    MPI_Allreduce(&amp;local_min_max[1], &amp;global_min_max[1], 1, MPI_DOUBLE, MPI_MAX, PETSC_COMM_WORLD);</div>
-<div class="line"><a id="l01727" name="l01727"></a><span class="lineno"> 1727</span> </div>
-<div class="line"><a id="l01728" name="l01728"></a><span class="lineno"> 1728</span>    <span class="keywordflow">return</span> global_min_max;</div>
-<div class="line"><a id="l01729" name="l01729"></a><span class="lineno"> 1729</span>}</div>
+<div class="line"><a id="l01717" name="l01717"></a><span class="lineno"> 1717</span> </div>
+<div class="line"><a id="l01718" name="l01718"></a><span class="lineno"> 1718</span><span class="keyword">template</span> &lt;<span class="keywordtype">unsigned</span> ELEMENT_DIM, <span class="keywordtype">unsigned</span> SPACE_DIM&gt;</div>
+<div class="foldopen" id="foldopen01719" data-start="{" data-end="}">
+<div class="line"><a id="l01719" name="l01719"></a><span class="lineno"><a class="line" href="classDistributedTetrahedralMesh.html#a5a85b013bd5512a0b9aa1455d7874b4b"> 1719</a></span>c_vector&lt;double, 2&gt; <a class="code hl_function" href="classDistributedTetrahedralMesh.html#a5a85b013bd5512a0b9aa1455d7874b4b">DistributedTetrahedralMesh&lt;ELEMENT_DIM, SPACE_DIM&gt;::CalculateMinMaxEdgeLengths</a>()</div>
+<div class="line"><a id="l01720" name="l01720"></a><span class="lineno"> 1720</span>{</div>
+<div class="line"><a id="l01721" name="l01721"></a><span class="lineno"> 1721</span>    c_vector&lt;double, 2&gt; local_min_max =  <a class="code hl_function" href="classAbstractTetrahedralMesh.html#a915badea8c69373c2ad54099a0d69f3e">AbstractTetrahedralMesh&lt;ELEMENT_DIM, SPACE_DIM&gt;::CalculateMinMaxEdgeLengths</a>();</div>
+<div class="line"><a id="l01722" name="l01722"></a><span class="lineno"> 1722</span>    c_vector&lt;double, 2&gt; global_min_max;</div>
+<div class="line"><a id="l01723" name="l01723"></a><span class="lineno"> 1723</span> </div>
+<div class="line"><a id="l01724" name="l01724"></a><span class="lineno"> 1724</span>    MPI_Allreduce(&amp;local_min_max[0], &amp;global_min_max[0], 1, MPI_DOUBLE, MPI_MIN, PETSC_COMM_WORLD);</div>
+<div class="line"><a id="l01725" name="l01725"></a><span class="lineno"> 1725</span>    MPI_Allreduce(&amp;local_min_max[1], &amp;global_min_max[1], 1, MPI_DOUBLE, MPI_MAX, PETSC_COMM_WORLD);</div>
+<div class="line"><a id="l01726" name="l01726"></a><span class="lineno"> 1726</span> </div>
+<div class="line"><a id="l01727" name="l01727"></a><span class="lineno"> 1727</span>    <span class="keywordflow">return</span> global_min_max;</div>
+<div class="line"><a id="l01728" name="l01728"></a><span class="lineno"> 1728</span>}</div>
 </div>
-<div class="line"><a id="l01730" name="l01730"></a><span class="lineno"> 1730</span> </div>
-<div class="line"><a id="l01731" name="l01731"></a><span class="lineno"> 1731</span><span class="keyword">template</span> &lt;<span class="keywordtype">unsigned</span> ELEMENT_DIM, <span class="keywordtype">unsigned</span> SPACE_DIM&gt;</div>
-<div class="foldopen" id="foldopen01732" data-start="{" data-end="}">
-<div class="line"><a id="l01732" name="l01732"></a><span class="lineno"><a class="line" href="classDistributedTetrahedralMesh.html#a94f5362f2b2efa3a5bece2e320ef94a2"> 1732</a></span><span class="keyword">typename</span> <a class="code hl_typedef" href="classDistributedTetrahedralMesh.html#ad1a9f5182d0d2b26d6c846de284a04cc">DistributedTetrahedralMesh&lt;ELEMENT_DIM, SPACE_DIM&gt;::HaloNodeIterator</a> <a class="code hl_function" href="classDistributedTetrahedralMesh.html#a94f5362f2b2efa3a5bece2e320ef94a2">DistributedTetrahedralMesh&lt;ELEMENT_DIM, SPACE_DIM&gt;::GetHaloNodeIteratorBegin</a>()<span class="keyword"> const</span></div>
-<div class="line"><a id="l01733" name="l01733"></a><span class="lineno"> 1733</span><span class="keyword"></span>{</div>
-<div class="line"><a id="l01734" name="l01734"></a><span class="lineno"> 1734</span>    <span class="keywordflow">return</span> mHaloNodes.begin();</div>
-<div class="line"><a id="l01735" name="l01735"></a><span class="lineno"> 1735</span>}</div>
+<div class="line"><a id="l01729" name="l01729"></a><span class="lineno"> 1729</span> </div>
+<div class="line"><a id="l01730" name="l01730"></a><span class="lineno"> 1730</span><span class="keyword">template</span> &lt;<span class="keywordtype">unsigned</span> ELEMENT_DIM, <span class="keywordtype">unsigned</span> SPACE_DIM&gt;</div>
+<div class="foldopen" id="foldopen01731" data-start="{" data-end="}">
+<div class="line"><a id="l01731" name="l01731"></a><span class="lineno"><a class="line" href="classDistributedTetrahedralMesh.html#a94f5362f2b2efa3a5bece2e320ef94a2"> 1731</a></span><span class="keyword">typename</span> <a class="code hl_typedef" href="classDistributedTetrahedralMesh.html#ad1a9f5182d0d2b26d6c846de284a04cc">DistributedTetrahedralMesh&lt;ELEMENT_DIM, SPACE_DIM&gt;::HaloNodeIterator</a> <a class="code hl_function" href="classDistributedTetrahedralMesh.html#a94f5362f2b2efa3a5bece2e320ef94a2">DistributedTetrahedralMesh&lt;ELEMENT_DIM, SPACE_DIM&gt;::GetHaloNodeIteratorBegin</a>()<span class="keyword"> const</span></div>
+<div class="line"><a id="l01732" name="l01732"></a><span class="lineno"> 1732</span><span class="keyword"></span>{</div>
+<div class="line"><a id="l01733" name="l01733"></a><span class="lineno"> 1733</span>    <span class="keywordflow">return</span> mHaloNodes.begin();</div>
+<div class="line"><a id="l01734" name="l01734"></a><span class="lineno"> 1734</span>}</div>
 </div>
-<div class="line"><a id="l01736" name="l01736"></a><span class="lineno"> 1736</span> </div>
-<div class="line"><a id="l01737" name="l01737"></a><span class="lineno"> 1737</span><span class="keyword">template</span>&lt;<span class="keywordtype">unsigned</span> ELEMENT_DIM, <span class="keywordtype">unsigned</span> SPACE_DIM&gt;</div>
-<div class="foldopen" id="foldopen01738" data-start="{" data-end="}">
-<div class="line"><a id="l01738" name="l01738"></a><span class="lineno"><a class="line" href="classDistributedTetrahedralMesh.html#acbd7abab72f67aed92cbd666ad29771e"> 1738</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classDistributedTetrahedralMesh.html#acbd7abab72f67aed92cbd666ad29771e">DistributedTetrahedralMesh&lt;ELEMENT_DIM, SPACE_DIM&gt;::Rotate</a>(c_matrix&lt;double, SPACE_DIM, SPACE_DIM&gt; rotationMatrix)</div>
-<div class="line"><a id="l01739" name="l01739"></a><span class="lineno"> 1739</span>{</div>
-<div class="line"><a id="l01740" name="l01740"></a><span class="lineno"> 1740</span>    <span class="comment">// First do the extras</span></div>
-<div class="line"><a id="l01741" name="l01741"></a><span class="lineno"> 1741</span>    <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> i=0; i&lt;this-&gt;mHaloNodes.size(); i++)</div>
-<div class="line"><a id="l01742" name="l01742"></a><span class="lineno"> 1742</span>    {</div>
-<div class="line"><a id="l01743" name="l01743"></a><span class="lineno"> 1743</span>        c_vector&lt;double, SPACE_DIM&gt;&amp; r_location = this-&gt;mHaloNodes[i]-&gt;rGetModifiableLocation();</div>
-<div class="line"><a id="l01744" name="l01744"></a><span class="lineno"> 1744</span>        r_location = prod(rotationMatrix, r_location);</div>
-<div class="line"><a id="l01745" name="l01745"></a><span class="lineno"> 1745</span>    }</div>
-<div class="line"><a id="l01746" name="l01746"></a><span class="lineno"> 1746</span>    <span class="comment">// Now a copy of the base class implementation</span></div>
-<div class="line"><a id="l01747" name="l01747"></a><span class="lineno"> 1747</span>    <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> i=0; i&lt;this-&gt;mNodes.size(); i++)</div>
-<div class="line"><a id="l01748" name="l01748"></a><span class="lineno"> 1748</span>    {</div>
-<div class="line"><a id="l01749" name="l01749"></a><span class="lineno"> 1749</span>        c_vector&lt;double, SPACE_DIM&gt;&amp; r_location = this-&gt;mNodes[i]-&gt;rGetModifiableLocation();</div>
-<div class="line"><a id="l01750" name="l01750"></a><span class="lineno"> 1750</span>        r_location = prod(rotationMatrix, r_location);</div>
-<div class="line"><a id="l01751" name="l01751"></a><span class="lineno"> 1751</span>    }</div>
-<div class="line"><a id="l01752" name="l01752"></a><span class="lineno"> 1752</span>}</div>
+<div class="line"><a id="l01735" name="l01735"></a><span class="lineno"> 1735</span> </div>
+<div class="line"><a id="l01736" name="l01736"></a><span class="lineno"> 1736</span><span class="keyword">template</span>&lt;<span class="keywordtype">unsigned</span> ELEMENT_DIM, <span class="keywordtype">unsigned</span> SPACE_DIM&gt;</div>
+<div class="foldopen" id="foldopen01737" data-start="{" data-end="}">
+<div class="line"><a id="l01737" name="l01737"></a><span class="lineno"><a class="line" href="classDistributedTetrahedralMesh.html#acbd7abab72f67aed92cbd666ad29771e"> 1737</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classDistributedTetrahedralMesh.html#acbd7abab72f67aed92cbd666ad29771e">DistributedTetrahedralMesh&lt;ELEMENT_DIM, SPACE_DIM&gt;::Rotate</a>(c_matrix&lt;double, SPACE_DIM, SPACE_DIM&gt; rotationMatrix)</div>
+<div class="line"><a id="l01738" name="l01738"></a><span class="lineno"> 1738</span>{</div>
+<div class="line"><a id="l01739" name="l01739"></a><span class="lineno"> 1739</span>    <span class="comment">// First do the extras</span></div>
+<div class="line"><a id="l01740" name="l01740"></a><span class="lineno"> 1740</span>    <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> i=0; i&lt;this-&gt;mHaloNodes.size(); i++)</div>
+<div class="line"><a id="l01741" name="l01741"></a><span class="lineno"> 1741</span>    {</div>
+<div class="line"><a id="l01742" name="l01742"></a><span class="lineno"> 1742</span>        c_vector&lt;double, SPACE_DIM&gt;&amp; r_location = this-&gt;mHaloNodes[i]-&gt;rGetModifiableLocation();</div>
+<div class="line"><a id="l01743" name="l01743"></a><span class="lineno"> 1743</span>        r_location = prod(rotationMatrix, r_location);</div>
+<div class="line"><a id="l01744" name="l01744"></a><span class="lineno"> 1744</span>    }</div>
+<div class="line"><a id="l01745" name="l01745"></a><span class="lineno"> 1745</span>    <span class="comment">// Now a copy of the base class implementation</span></div>
+<div class="line"><a id="l01746" name="l01746"></a><span class="lineno"> 1746</span>    <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> i=0; i&lt;this-&gt;mNodes.size(); i++)</div>
+<div class="line"><a id="l01747" name="l01747"></a><span class="lineno"> 1747</span>    {</div>
+<div class="line"><a id="l01748" name="l01748"></a><span class="lineno"> 1748</span>        c_vector&lt;double, SPACE_DIM&gt;&amp; r_location = this-&gt;mNodes[i]-&gt;rGetModifiableLocation();</div>
+<div class="line"><a id="l01749" name="l01749"></a><span class="lineno"> 1749</span>        r_location = prod(rotationMatrix, r_location);</div>
+<div class="line"><a id="l01750" name="l01750"></a><span class="lineno"> 1750</span>    }</div>
+<div class="line"><a id="l01751" name="l01751"></a><span class="lineno"> 1751</span>}</div>
 </div>
-<div class="line"><a id="l01753" name="l01753"></a><span class="lineno"> 1753</span> </div>
-<div class="line"><a id="l01754" name="l01754"></a><span class="lineno"> 1754</span><span class="keyword">template</span>&lt;<span class="keywordtype">unsigned</span> ELEMENT_DIM, <span class="keywordtype">unsigned</span> SPACE_DIM&gt;</div>
-<div class="foldopen" id="foldopen01755" data-start="{" data-end="}">
-<div class="line"><a id="l01755" name="l01755"></a><span class="lineno"><a class="line" href="classDistributedTetrahedralMesh.html#a841cb8e8457212fe5304f65e7875d034"> 1755</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classDistributedTetrahedralMesh.html#a841cb8e8457212fe5304f65e7875d034">DistributedTetrahedralMesh&lt;ELEMENT_DIM, SPACE_DIM&gt;::Translate</a>(<span class="keyword">const</span> c_vector&lt;double, SPACE_DIM&gt;&amp; rDisplacement)</div>
-<div class="line"><a id="l01756" name="l01756"></a><span class="lineno"> 1756</span>{</div>
-<div class="line"><a id="l01757" name="l01757"></a><span class="lineno"> 1757</span>    <span class="comment">// First do the extras</span></div>
-<div class="line"><a id="l01758" name="l01758"></a><span class="lineno"> 1758</span>    <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> i=0; i&lt;this-&gt;mHaloNodes.size(); i++)</div>
-<div class="line"><a id="l01759" name="l01759"></a><span class="lineno"> 1759</span>    {</div>
-<div class="line"><a id="l01760" name="l01760"></a><span class="lineno"> 1760</span>        c_vector&lt;double, SPACE_DIM&gt;&amp; r_location = this-&gt;mHaloNodes[i]-&gt;rGetModifiableLocation();</div>
-<div class="line"><a id="l01761" name="l01761"></a><span class="lineno"> 1761</span>        r_location += rDisplacement;</div>
-<div class="line"><a id="l01762" name="l01762"></a><span class="lineno"> 1762</span>    }</div>
-<div class="line"><a id="l01763" name="l01763"></a><span class="lineno"> 1763</span>    <span class="comment">// Now a copy of the base class implementation</span></div>
-<div class="line"><a id="l01764" name="l01764"></a><span class="lineno"> 1764</span>    <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> i=0; i&lt;this-&gt;mNodes.size(); i++)</div>
-<div class="line"><a id="l01765" name="l01765"></a><span class="lineno"> 1765</span>    {</div>
-<div class="line"><a id="l01766" name="l01766"></a><span class="lineno"> 1766</span>        c_vector&lt;double, SPACE_DIM&gt;&amp; r_location = this-&gt;mNodes[i]-&gt;rGetModifiableLocation();</div>
-<div class="line"><a id="l01767" name="l01767"></a><span class="lineno"> 1767</span>        r_location += rDisplacement;</div>
-<div class="line"><a id="l01768" name="l01768"></a><span class="lineno"> 1768</span>    }</div>
-<div class="line"><a id="l01769" name="l01769"></a><span class="lineno"> 1769</span>}</div>
+<div class="line"><a id="l01752" name="l01752"></a><span class="lineno"> 1752</span> </div>
+<div class="line"><a id="l01753" name="l01753"></a><span class="lineno"> 1753</span><span class="keyword">template</span>&lt;<span class="keywordtype">unsigned</span> ELEMENT_DIM, <span class="keywordtype">unsigned</span> SPACE_DIM&gt;</div>
+<div class="foldopen" id="foldopen01754" data-start="{" data-end="}">
+<div class="line"><a id="l01754" name="l01754"></a><span class="lineno"><a class="line" href="classDistributedTetrahedralMesh.html#a841cb8e8457212fe5304f65e7875d034"> 1754</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classDistributedTetrahedralMesh.html#a841cb8e8457212fe5304f65e7875d034">DistributedTetrahedralMesh&lt;ELEMENT_DIM, SPACE_DIM&gt;::Translate</a>(<span class="keyword">const</span> c_vector&lt;double, SPACE_DIM&gt;&amp; rDisplacement)</div>
+<div class="line"><a id="l01755" name="l01755"></a><span class="lineno"> 1755</span>{</div>
+<div class="line"><a id="l01756" name="l01756"></a><span class="lineno"> 1756</span>    <span class="comment">// First do the extras</span></div>
+<div class="line"><a id="l01757" name="l01757"></a><span class="lineno"> 1757</span>    <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> i=0; i&lt;this-&gt;mHaloNodes.size(); i++)</div>
+<div class="line"><a id="l01758" name="l01758"></a><span class="lineno"> 1758</span>    {</div>
+<div class="line"><a id="l01759" name="l01759"></a><span class="lineno"> 1759</span>        c_vector&lt;double, SPACE_DIM&gt;&amp; r_location = this-&gt;mHaloNodes[i]-&gt;rGetModifiableLocation();</div>
+<div class="line"><a id="l01760" name="l01760"></a><span class="lineno"> 1760</span>        r_location += rDisplacement;</div>
+<div class="line"><a id="l01761" name="l01761"></a><span class="lineno"> 1761</span>    }</div>
+<div class="line"><a id="l01762" name="l01762"></a><span class="lineno"> 1762</span>    <span class="comment">// Now a copy of the base class implementation</span></div>
+<div class="line"><a id="l01763" name="l01763"></a><span class="lineno"> 1763</span>    <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> i=0; i&lt;this-&gt;mNodes.size(); i++)</div>
+<div class="line"><a id="l01764" name="l01764"></a><span class="lineno"> 1764</span>    {</div>
+<div class="line"><a id="l01765" name="l01765"></a><span class="lineno"> 1765</span>        c_vector&lt;double, SPACE_DIM&gt;&amp; r_location = this-&gt;mNodes[i]-&gt;rGetModifiableLocation();</div>
+<div class="line"><a id="l01766" name="l01766"></a><span class="lineno"> 1766</span>        r_location += rDisplacement;</div>
+<div class="line"><a id="l01767" name="l01767"></a><span class="lineno"> 1767</span>    }</div>
+<div class="line"><a id="l01768" name="l01768"></a><span class="lineno"> 1768</span>}</div>
 </div>
-<div class="line"><a id="l01770" name="l01770"></a><span class="lineno"> 1770</span> </div>
-<div class="line"><a id="l01771" name="l01771"></a><span class="lineno"> 1771</span><span class="keyword">template</span> &lt;<span class="keywordtype">unsigned</span> ELEMENT_DIM, <span class="keywordtype">unsigned</span> SPACE_DIM&gt;</div>
-<div class="foldopen" id="foldopen01772" data-start="{" data-end="}">
-<div class="line"><a id="l01772" name="l01772"></a><span class="lineno"><a class="line" href="classDistributedTetrahedralMesh.html#a6e9a472ba88d909daee7086480062cec"> 1772</a></span><span class="keyword">typename</span> <a class="code hl_typedef" href="classDistributedTetrahedralMesh.html#ad1a9f5182d0d2b26d6c846de284a04cc">DistributedTetrahedralMesh&lt;ELEMENT_DIM, SPACE_DIM&gt;::HaloNodeIterator</a> <a class="code hl_function" href="classDistributedTetrahedralMesh.html#a6e9a472ba88d909daee7086480062cec">DistributedTetrahedralMesh&lt;ELEMENT_DIM, SPACE_DIM&gt;::GetHaloNodeIteratorEnd</a>()<span class="keyword"> const</span></div>
-<div class="line"><a id="l01773" name="l01773"></a><span class="lineno"> 1773</span><span class="keyword"></span>{</div>
-<div class="line"><a id="l01774" name="l01774"></a><span class="lineno"> 1774</span>    <span class="keywordflow">return</span> mHaloNodes.end();</div>
-<div class="line"><a id="l01775" name="l01775"></a><span class="lineno"> 1775</span>}</div>
+<div class="line"><a id="l01769" name="l01769"></a><span class="lineno"> 1769</span> </div>
+<div class="line"><a id="l01770" name="l01770"></a><span class="lineno"> 1770</span><span class="keyword">template</span> &lt;<span class="keywordtype">unsigned</span> ELEMENT_DIM, <span class="keywordtype">unsigned</span> SPACE_DIM&gt;</div>
+<div class="foldopen" id="foldopen01771" data-start="{" data-end="}">
+<div class="line"><a id="l01771" name="l01771"></a><span class="lineno"><a class="line" href="classDistributedTetrahedralMesh.html#a6e9a472ba88d909daee7086480062cec"> 1771</a></span><span class="keyword">typename</span> <a class="code hl_typedef" href="classDistributedTetrahedralMesh.html#ad1a9f5182d0d2b26d6c846de284a04cc">DistributedTetrahedralMesh&lt;ELEMENT_DIM, SPACE_DIM&gt;::HaloNodeIterator</a> <a class="code hl_function" href="classDistributedTetrahedralMesh.html#a6e9a472ba88d909daee7086480062cec">DistributedTetrahedralMesh&lt;ELEMENT_DIM, SPACE_DIM&gt;::GetHaloNodeIteratorEnd</a>()<span class="keyword"> const</span></div>
+<div class="line"><a id="l01772" name="l01772"></a><span class="lineno"> 1772</span><span class="keyword"></span>{</div>
+<div class="line"><a id="l01773" name="l01773"></a><span class="lineno"> 1773</span>    <span class="keywordflow">return</span> mHaloNodes.end();</div>
+<div class="line"><a id="l01774" name="l01774"></a><span class="lineno"> 1774</span>}</div>
 </div>
 </div>
-<div class="line"><a id="l01776" name="l01776"></a><span class="lineno"> 1776</span> </div>
-<div class="line"><a id="l01777" name="l01777"></a><span class="lineno"> 1777</span><span class="comment">// Explicit instantiation</span></div>
-<div class="line"><a id="l01778" name="l01778"></a><span class="lineno"> 1778</span><span class="keyword">template</span> <span class="keyword">class </span><a class="code hl_class" href="classDistributedTetrahedralMesh.html">DistributedTetrahedralMesh&lt;1,1&gt;</a>;</div>
-<div class="line"><a id="l01779" name="l01779"></a><span class="lineno"> 1779</span><span class="keyword">template</span> <span class="keyword">class </span><a class="code hl_class" href="classDistributedTetrahedralMesh.html">DistributedTetrahedralMesh&lt;1,2&gt;</a>;</div>
-<div class="line"><a id="l01780" name="l01780"></a><span class="lineno"> 1780</span><span class="keyword">template</span> <span class="keyword">class </span><a class="code hl_class" href="classDistributedTetrahedralMesh.html">DistributedTetrahedralMesh&lt;1,3&gt;</a>;</div>
-<div class="line"><a id="l01781" name="l01781"></a><span class="lineno"> 1781</span><span class="keyword">template</span> <span class="keyword">class </span><a class="code hl_class" href="classDistributedTetrahedralMesh.html">DistributedTetrahedralMesh&lt;2,2&gt;</a>;</div>
-<div class="line"><a id="l01782" name="l01782"></a><span class="lineno"> 1782</span><span class="keyword">template</span> <span class="keyword">class </span><a class="code hl_class" href="classDistributedTetrahedralMesh.html">DistributedTetrahedralMesh&lt;2,3&gt;</a>;</div>
-<div class="line"><a id="l01783" name="l01783"></a><span class="lineno"> 1783</span><span class="keyword">template</span> <span class="keyword">class </span><a class="code hl_class" href="classDistributedTetrahedralMesh.html">DistributedTetrahedralMesh&lt;3,3&gt;</a>;</div>
-<div class="line"><a id="l01784" name="l01784"></a><span class="lineno"> 1784</span> </div>
-<div class="line"><a id="l01785" name="l01785"></a><span class="lineno"> 1785</span><span class="comment">// Serialization for Boost &gt;= 1.36</span></div>
-<div class="line"><a id="l01786" name="l01786"></a><span class="lineno"> 1786</span><span class="preprocessor">#include &quot;<a class="code" href="SerializationExportWrapperForCpp_8hpp.html">SerializationExportWrapperForCpp.hpp</a>&quot;</span></div>
-<div class="line"><a id="l01787" name="l01787"></a><span class="lineno"> 1787</span><a class="code hl_define" href="SerializationExportWrapper_8hpp.html#a06bf2790effa58816b6fd58a7ccd2d53">EXPORT_TEMPLATE_CLASS_ALL_DIMS</a>(<a class="code hl_class" href="classDistributedTetrahedralMesh.html">DistributedTetrahedralMesh</a>)</div>
+<div class="line"><a id="l01775" name="l01775"></a><span class="lineno"> 1775</span> </div>
+<div class="line"><a id="l01776" name="l01776"></a><span class="lineno"> 1776</span><span class="comment">// Explicit instantiation</span></div>
+<div class="line"><a id="l01777" name="l01777"></a><span class="lineno"> 1777</span><span class="keyword">template</span> <span class="keyword">class </span><a class="code hl_class" href="classDistributedTetrahedralMesh.html">DistributedTetrahedralMesh&lt;1,1&gt;</a>;</div>
+<div class="line"><a id="l01778" name="l01778"></a><span class="lineno"> 1778</span><span class="keyword">template</span> <span class="keyword">class </span><a class="code hl_class" href="classDistributedTetrahedralMesh.html">DistributedTetrahedralMesh&lt;1,2&gt;</a>;</div>
+<div class="line"><a id="l01779" name="l01779"></a><span class="lineno"> 1779</span><span class="keyword">template</span> <span class="keyword">class </span><a class="code hl_class" href="classDistributedTetrahedralMesh.html">DistributedTetrahedralMesh&lt;1,3&gt;</a>;</div>
+<div class="line"><a id="l01780" name="l01780"></a><span class="lineno"> 1780</span><span class="keyword">template</span> <span class="keyword">class </span><a class="code hl_class" href="classDistributedTetrahedralMesh.html">DistributedTetrahedralMesh&lt;2,2&gt;</a>;</div>
+<div class="line"><a id="l01781" name="l01781"></a><span class="lineno"> 1781</span><span class="keyword">template</span> <span class="keyword">class </span><a class="code hl_class" href="classDistributedTetrahedralMesh.html">DistributedTetrahedralMesh&lt;2,3&gt;</a>;</div>
+<div class="line"><a id="l01782" name="l01782"></a><span class="lineno"> 1782</span><span class="keyword">template</span> <span class="keyword">class </span><a class="code hl_class" href="classDistributedTetrahedralMesh.html">DistributedTetrahedralMesh&lt;3,3&gt;</a>;</div>
+<div class="line"><a id="l01783" name="l01783"></a><span class="lineno"> 1783</span> </div>
+<div class="line"><a id="l01784" name="l01784"></a><span class="lineno"> 1784</span><span class="comment">// Serialization for Boost &gt;= 1.36</span></div>
+<div class="line"><a id="l01785" name="l01785"></a><span class="lineno"> 1785</span><span class="preprocessor">#include &quot;<a class="code" href="SerializationExportWrapperForCpp_8hpp.html">SerializationExportWrapperForCpp.hpp</a>&quot;</span></div>
+<div class="line"><a id="l01786" name="l01786"></a><span class="lineno"> 1786</span><a class="code hl_define" href="SerializationExportWrapper_8hpp.html#a06bf2790effa58816b6fd58a7ccd2d53">EXPORT_TEMPLATE_CLASS_ALL_DIMS</a>(<a class="code hl_class" href="classDistributedTetrahedralMesh.html">DistributedTetrahedralMesh</a>)</div>
 </div>
 </div>
 </div>
@@ -2042,7 +2041,7 @@ $(document).ready(function(){initNavTree('DistributedTetrahedralMesh_8cpp_source
 <div class="ttc" id="aclassAbstractMesh_html_a4ff6da11e13b6bea1fbb5e0446c56b7b"><div class="ttname"><a href="classAbstractMesh.html#a4ff6da11e13b6bea1fbb5e0446c56b7b">AbstractMesh::CalculateBoundingBox</a></div><div class="ttdeci">virtual ChasteCuboid&lt; SPACE_DIM &gt; CalculateBoundingBox() const</div><div class="ttdef"><b>Definition</b> <a href="AbstractMesh_8cpp_source.html#l00277">AbstractMesh.cpp:277</a></div></div>
 <div class="ttc" id="aclassAbstractMesh_html_aa3a11a545813ee86e96779d44c1b4714"><div class="ttname"><a href="classAbstractMesh.html#aa3a11a545813ee86e96779d44c1b4714">AbstractMesh::GetNearestNodeIndex</a></div><div class="ttdeci">virtual unsigned GetNearestNodeIndex(const ChastePoint&lt; SPACE_DIM &gt; &amp;rTestPoint)</div><div class="ttdef"><b>Definition</b> <a href="AbstractMesh_8cpp_source.html#l00285">AbstractMesh.cpp:285</a></div></div>
 <div class="ttc" id="aclassAbstractMesh_html_ab83bfc66a16fd89cfa8d67a705e69630"><div class="ttname"><a href="classAbstractMesh.html#ab83bfc66a16fd89cfa8d67a705e69630">AbstractMesh::Scale</a></div><div class="ttdeci">virtual void Scale(const double xFactor=1.0, const double yFactor=1.0, const double zFactor=1.0)</div><div class="ttdef"><b>Definition</b> <a href="AbstractMesh_8cpp_source.html#l00322">AbstractMesh.cpp:322</a></div></div>
-<div class="ttc" id="aclassAbstractTetrahedralMeshWriter_html_ad732d0dae28b0efd5b528f060d77b4d9"><div class="ttname"><a href="classAbstractTetrahedralMeshWriter.html#ad732d0dae28b0efd5b528f060d77b4d9">AbstractTetrahedralMeshWriter::WriteFilesUsingMesh</a></div><div class="ttdeci">virtual void WriteFilesUsingMesh(AbstractTetrahedralMesh&lt; ELEMENT_DIM, SPACE_DIM &gt; &amp;rMesh, bool keepOriginalElementIndexing=true)</div><div class="ttdef"><b>Definition</b> <a href="AbstractTetrahedralMeshWriter_8cpp_source.html#l00441">AbstractTetrahedralMeshWriter.cpp:441</a></div></div>
+<div class="ttc" id="aclassAbstractTetrahedralMeshWriter_html_ad732d0dae28b0efd5b528f060d77b4d9"><div class="ttname"><a href="classAbstractTetrahedralMeshWriter.html#ad732d0dae28b0efd5b528f060d77b4d9">AbstractTetrahedralMeshWriter::WriteFilesUsingMesh</a></div><div class="ttdeci">virtual void WriteFilesUsingMesh(AbstractTetrahedralMesh&lt; ELEMENT_DIM, SPACE_DIM &gt; &amp;rMesh, bool keepOriginalElementIndexing=true)</div><div class="ttdef"><b>Definition</b> <a href="AbstractTetrahedralMeshWriter_8cpp_source.html#l00439">AbstractTetrahedralMeshWriter.cpp:439</a></div></div>
 <div class="ttc" id="aclassAbstractTetrahedralMesh_html"><div class="ttname"><a href="classAbstractTetrahedralMesh.html">AbstractTetrahedralMesh</a></div><div class="ttdef"><b>Definition</b> <a href="AbstractTetrahedralMesh_8hpp_source.html#l00070">AbstractTetrahedralMesh.hpp:71</a></div></div>
 <div class="ttc" id="aclassAbstractTetrahedralMesh_html_a915badea8c69373c2ad54099a0d69f3e"><div class="ttname"><a href="classAbstractTetrahedralMesh.html#a915badea8c69373c2ad54099a0d69f3e">AbstractTetrahedralMesh::CalculateMinMaxEdgeLengths</a></div><div class="ttdeci">virtual c_vector&lt; double, 2 &gt; CalculateMinMaxEdgeLengths()</div><div class="ttdef"><b>Definition</b> <a href="AbstractTetrahedralMesh_8cpp_source.html#l00969">AbstractTetrahedralMesh.cpp:969</a></div></div>
 <div class="ttc" id="aclassAbstractTetrahedralMesh_html_aba2123e7207733df01141d1821e5033c"><div class="ttname"><a href="classAbstractTetrahedralMesh.html#aba2123e7207733df01141d1821e5033c">AbstractTetrahedralMesh::ConstructRectangularMesh</a></div><div class="ttdeci">virtual void ConstructRectangularMesh(unsigned width, unsigned height, bool stagger=true)</div><div class="ttdef"><b>Definition</b> <a href="AbstractTetrahedralMesh_8cpp_source.html#l00278">AbstractTetrahedralMesh.cpp:278</a></div></div>
@@ -2062,24 +2061,24 @@ $(document).ready(function(){initNavTree('DistributedTetrahedralMesh_8cpp_source
 <div class="ttc" id="aclassDistributedTetrahedralMesh_html_a32a12e026b6fd1c040e865fdaaf5f545"><div class="ttname"><a href="classDistributedTetrahedralMesh.html#a32a12e026b6fd1c040e865fdaaf5f545">DistributedTetrahedralMesh::ConstructFromMeshReader</a></div><div class="ttdeci">virtual void ConstructFromMeshReader(AbstractMeshReader&lt; ELEMENT_DIM, SPACE_DIM &gt; &amp;rMeshReader)</div><div class="ttdef"><b>Definition</b> <a href="DistributedTetrahedralMesh_8cpp_source.html#l00224">DistributedTetrahedralMesh.cpp:224</a></div></div>
 <div class="ttc" id="aclassDistributedTetrahedralMesh_html_a3fbc1efdef2ccf1c493430e2d016c0ff"><div class="ttname"><a href="classDistributedTetrahedralMesh.html#a3fbc1efdef2ccf1c493430e2d016c0ff">DistributedTetrahedralMesh::GetNumHaloNodes</a></div><div class="ttdeci">unsigned GetNumHaloNodes() const</div><div class="ttdef"><b>Definition</b> <a href="DistributedTetrahedralMesh_8cpp_source.html#l00456">DistributedTetrahedralMesh.cpp:456</a></div></div>
 <div class="ttc" id="aclassDistributedTetrahedralMesh_html_a43cbc128fdb221740e0660f880a95ce1"><div class="ttname"><a href="classDistributedTetrahedralMesh.html#a43cbc128fdb221740e0660f880a95ce1">DistributedTetrahedralMesh::GetProcessRegion</a></div><div class="ttdeci">ChasteCuboid&lt; SPACE_DIM &gt; * GetProcessRegion()</div><div class="ttdef"><b>Definition</b> <a href="DistributedTetrahedralMesh_8cpp_source.html#l00515">DistributedTetrahedralMesh.cpp:515</a></div></div>
-<div class="ttc" id="aclassDistributedTetrahedralMesh_html_a5a85b013bd5512a0b9aa1455d7874b4b"><div class="ttname"><a href="classDistributedTetrahedralMesh.html#a5a85b013bd5512a0b9aa1455d7874b4b">DistributedTetrahedralMesh::CalculateMinMaxEdgeLengths</a></div><div class="ttdeci">virtual c_vector&lt; double, 2 &gt; CalculateMinMaxEdgeLengths()</div><div class="ttdef"><b>Definition</b> <a href="DistributedTetrahedralMesh_8cpp_source.html#l01720">DistributedTetrahedralMesh.cpp:1720</a></div></div>
+<div class="ttc" id="aclassDistributedTetrahedralMesh_html_a5a85b013bd5512a0b9aa1455d7874b4b"><div class="ttname"><a href="classDistributedTetrahedralMesh.html#a5a85b013bd5512a0b9aa1455d7874b4b">DistributedTetrahedralMesh::CalculateMinMaxEdgeLengths</a></div><div class="ttdeci">virtual c_vector&lt; double, 2 &gt; CalculateMinMaxEdgeLengths()</div><div class="ttdef"><b>Definition</b> <a href="DistributedTetrahedralMesh_8cpp_source.html#l01719">DistributedTetrahedralMesh.cpp:1719</a></div></div>
 <div class="ttc" id="aclassDistributedTetrahedralMesh_html_a5e459dcd775c48b988648b2f025879e1"><div class="ttname"><a href="classDistributedTetrahedralMesh.html#a5e459dcd775c48b988648b2f025879e1">DistributedTetrahedralMesh::GetNodeOrHaloNode</a></div><div class="ttdeci">Node&lt; SPACE_DIM &gt; * GetNodeOrHaloNode(unsigned index) const</div><div class="ttdef"><b>Definition</b> <a href="DistributedTetrahedralMesh_8cpp_source.html#l00633">DistributedTetrahedralMesh.cpp:633</a></div></div>
 <div class="ttc" id="aclassDistributedTetrahedralMesh_html_a5fbe519798e48c8543f14e1d369e40ca"><div class="ttname"><a href="classDistributedTetrahedralMesh.html#a5fbe519798e48c8543f14e1d369e40ca">DistributedTetrahedralMesh::~DistributedTetrahedralMesh</a></div><div class="ttdeci">virtual ~DistributedTetrahedralMesh()</div><div class="ttdef"><b>Definition</b> <a href="DistributedTetrahedralMesh_8cpp_source.html#l00084">DistributedTetrahedralMesh.cpp:84</a></div></div>
 <div class="ttc" id="aclassDistributedTetrahedralMesh_html_a605ae53c176351d862a3ce2bdd6acb0c"><div class="ttname"><a href="classDistributedTetrahedralMesh.html#a605ae53c176351d862a3ce2bdd6acb0c">DistributedTetrahedralMesh::ComputeMeshPartitioning</a></div><div class="ttdeci">void ComputeMeshPartitioning(AbstractMeshReader&lt; ELEMENT_DIM, SPACE_DIM &gt; &amp;rMeshReader, std::set&lt; unsigned &gt; &amp;rNodesOwned, std::set&lt; unsigned &gt; &amp;rHaloNodesOwned, std::set&lt; unsigned &gt; &amp;rElementsOwned, std::vector&lt; unsigned &gt; &amp;rProcessorsOffset)</div><div class="ttdef"><b>Definition</b> <a href="DistributedTetrahedralMesh_8cpp_source.html#l00100">DistributedTetrahedralMesh.cpp:100</a></div></div>
 <div class="ttc" id="aclassDistributedTetrahedralMesh_html_a62fe60a6fcdda8f982402fe1d86c0150"><div class="ttname"><a href="classDistributedTetrahedralMesh.html#a62fe60a6fcdda8f982402fe1d86c0150">DistributedTetrahedralMesh::RegisterElement</a></div><div class="ttdeci">void RegisterElement(unsigned index)</div><div class="ttdef"><b>Definition</b> <a href="DistributedTetrahedralMesh_8cpp_source.html#l00576">DistributedTetrahedralMesh.cpp:576</a></div></div>
-<div class="ttc" id="aclassDistributedTetrahedralMesh_html_a631a3bb4d768b29b3cccba5550e0439a"><div class="ttname"><a href="classDistributedTetrahedralMesh.html#a631a3bb4d768b29b3cccba5550e0439a">DistributedTetrahedralMesh::GetNearestNodeIndex</a></div><div class="ttdeci">virtual unsigned GetNearestNodeIndex(const ChastePoint&lt; SPACE_DIM &gt; &amp;rTestPoint)</div><div class="ttdef"><b>Definition</b> <a href="DistributedTetrahedralMesh_8cpp_source.html#l01690">DistributedTetrahedralMesh.cpp:1690</a></div></div>
+<div class="ttc" id="aclassDistributedTetrahedralMesh_html_a631a3bb4d768b29b3cccba5550e0439a"><div class="ttname"><a href="classDistributedTetrahedralMesh.html#a631a3bb4d768b29b3cccba5550e0439a">DistributedTetrahedralMesh::GetNearestNodeIndex</a></div><div class="ttdeci">virtual unsigned GetNearestNodeIndex(const ChastePoint&lt; SPACE_DIM &gt; &amp;rTestPoint)</div><div class="ttdef"><b>Definition</b> <a href="DistributedTetrahedralMesh_8cpp_source.html#l01689">DistributedTetrahedralMesh.cpp:1689</a></div></div>
 <div class="ttc" id="aclassDistributedTetrahedralMesh_html_a679053369fc04061d0b54e8aed987887"><div class="ttname"><a href="classDistributedTetrahedralMesh.html#a679053369fc04061d0b54e8aed987887">DistributedTetrahedralMesh::GetNumNodes</a></div><div class="ttdeci">unsigned GetNumNodes() const</div><div class="ttdef"><b>Definition</b> <a href="DistributedTetrahedralMesh_8cpp_source.html#l00474">DistributedTetrahedralMesh.cpp:474</a></div></div>
-<div class="ttc" id="aclassDistributedTetrahedralMesh_html_a6e9a472ba88d909daee7086480062cec"><div class="ttname"><a href="classDistributedTetrahedralMesh.html#a6e9a472ba88d909daee7086480062cec">DistributedTetrahedralMesh::GetHaloNodeIteratorEnd</a></div><div class="ttdeci">HaloNodeIterator GetHaloNodeIteratorEnd() const</div><div class="ttdef"><b>Definition</b> <a href="DistributedTetrahedralMesh_8cpp_source.html#l01772">DistributedTetrahedralMesh.cpp:1772</a></div></div>
+<div class="ttc" id="aclassDistributedTetrahedralMesh_html_a6e9a472ba88d909daee7086480062cec"><div class="ttname"><a href="classDistributedTetrahedralMesh.html#a6e9a472ba88d909daee7086480062cec">DistributedTetrahedralMesh::GetHaloNodeIteratorEnd</a></div><div class="ttdeci">HaloNodeIterator GetHaloNodeIteratorEnd() const</div><div class="ttdef"><b>Definition</b> <a href="DistributedTetrahedralMesh_8cpp_source.html#l01771">DistributedTetrahedralMesh.cpp:1771</a></div></div>
 <div class="ttc" id="aclassDistributedTetrahedralMesh_html_a7157336ab08f0f9246db63a7eb32061a"><div class="ttname"><a href="classDistributedTetrahedralMesh.html#a7157336ab08f0f9246db63a7eb32061a">DistributedTetrahedralMesh::SolveElementMapping</a></div><div class="ttdeci">unsigned SolveElementMapping(unsigned index) const</div><div class="ttdef"><b>Definition</b> <a href="DistributedTetrahedralMesh_8cpp_source.html#l00607">DistributedTetrahedralMesh.cpp:607</a></div></div>
 <div class="ttc" id="aclassDistributedTetrahedralMesh_html_a72e2e4186bb5de7ef42e6774cf57be9b"><div class="ttname"><a href="classDistributedTetrahedralMesh.html#a72e2e4186bb5de7ef42e6774cf57be9b">DistributedTetrahedralMesh::ConstructRectangularMesh</a></div><div class="ttdeci">void ConstructRectangularMesh(unsigned width, unsigned height, bool stagger=true)</div><div class="ttdef"><b>Definition</b> <a href="DistributedTetrahedralMesh_8cpp_source.html#l00799">DistributedTetrahedralMesh.cpp:799</a></div></div>
 <div class="ttc" id="aclassDistributedTetrahedralMesh_html_a7a200f55d20228345fe5147980341249"><div class="ttname"><a href="classDistributedTetrahedralMesh.html#a7a200f55d20228345fe5147980341249">DistributedTetrahedralMesh::RegisterNode</a></div><div class="ttdeci">void RegisterNode(unsigned index)</div><div class="ttdef"><b>Definition</b> <a href="DistributedTetrahedralMesh_8cpp_source.html#l00564">DistributedTetrahedralMesh.cpp:564</a></div></div>
 <div class="ttc" id="aclassDistributedTetrahedralMesh_html_a7a4997d3895153da95c72b9491f182df"><div class="ttname"><a href="classDistributedTetrahedralMesh.html#a7a4997d3895153da95c72b9491f182df">DistributedTetrahedralMesh::GetNumBoundaryElements</a></div><div class="ttdeci">unsigned GetNumBoundaryElements() const</div><div class="ttdef"><b>Definition</b> <a href="DistributedTetrahedralMesh_8cpp_source.html#l00498">DistributedTetrahedralMesh.cpp:498</a></div></div>
-<div class="ttc" id="aclassDistributedTetrahedralMesh_html_a841cb8e8457212fe5304f65e7875d034"><div class="ttname"><a href="classDistributedTetrahedralMesh.html#a841cb8e8457212fe5304f65e7875d034">DistributedTetrahedralMesh::Translate</a></div><div class="ttdeci">void Translate(const c_vector&lt; double, SPACE_DIM &gt; &amp;rDisplacement)</div><div class="ttdef"><b>Definition</b> <a href="DistributedTetrahedralMesh_8cpp_source.html#l01755">DistributedTetrahedralMesh.cpp:1755</a></div></div>
+<div class="ttc" id="aclassDistributedTetrahedralMesh_html_a841cb8e8457212fe5304f65e7875d034"><div class="ttname"><a href="classDistributedTetrahedralMesh.html#a841cb8e8457212fe5304f65e7875d034">DistributedTetrahedralMesh::Translate</a></div><div class="ttdeci">void Translate(const c_vector&lt; double, SPACE_DIM &gt; &amp;rDisplacement)</div><div class="ttdef"><b>Definition</b> <a href="DistributedTetrahedralMesh_8cpp_source.html#l01754">DistributedTetrahedralMesh.cpp:1754</a></div></div>
 <div class="ttc" id="aclassDistributedTetrahedralMesh_html_a86cf3455fa3acb1dbe6fdb833ae9c34b"><div class="ttname"><a href="classDistributedTetrahedralMesh.html#a86cf3455fa3acb1dbe6fdb833ae9c34b">DistributedTetrahedralMesh::GetPartitionType</a></div><div class="ttdeci">DistributedTetrahedralMeshPartitionType::type GetPartitionType() const</div><div class="ttdef"><b>Definition</b> <a href="DistributedTetrahedralMesh_8cpp_source.html#l00492">DistributedTetrahedralMesh.cpp:492</a></div></div>
 <div class="ttc" id="aclassDistributedTetrahedralMesh_html_a8a68d1b6f67635d3ba6261879be0583d"><div class="ttname"><a href="classDistributedTetrahedralMesh.html#a8a68d1b6f67635d3ba6261879be0583d">DistributedTetrahedralMesh::SolveBoundaryElementMapping</a></div><div class="ttdeci">unsigned SolveBoundaryElementMapping(unsigned index) const</div><div class="ttdef"><b>Definition</b> <a href="DistributedTetrahedralMesh_8cpp_source.html#l00620">DistributedTetrahedralMesh.cpp:620</a></div></div>
 <div class="ttc" id="aclassDistributedTetrahedralMesh_html_a8bc294abad7a46c4357c0c7cd25d8ff6"><div class="ttname"><a href="classDistributedTetrahedralMesh.html#a8bc294abad7a46c4357c0c7cd25d8ff6">DistributedTetrahedralMesh::SetDistributedVectorFactory</a></div><div class="ttdeci">void SetDistributedVectorFactory(DistributedVectorFactory *pFactory)</div><div class="ttdef"><b>Definition</b> <a href="DistributedTetrahedralMesh_8cpp_source.html#l00093">DistributedTetrahedralMesh.cpp:93</a></div></div>
 <div class="ttc" id="aclassDistributedTetrahedralMesh_html_a8f5b9bcd92384f34f1dec58a0c178ac8"><div class="ttname"><a href="classDistributedTetrahedralMesh.html#a8f5b9bcd92384f34f1dec58a0c178ac8">DistributedTetrahedralMesh::CalculateDesignatedOwnershipOfBoundaryElement</a></div><div class="ttdeci">bool CalculateDesignatedOwnershipOfBoundaryElement(unsigned faceIndex)</div><div class="ttdef"><b>Definition</b> <a href="DistributedTetrahedralMesh_8cpp_source.html#l00551">DistributedTetrahedralMesh.cpp:551</a></div></div>
-<div class="ttc" id="aclassDistributedTetrahedralMesh_html_a94f5362f2b2efa3a5bece2e320ef94a2"><div class="ttname"><a href="classDistributedTetrahedralMesh.html#a94f5362f2b2efa3a5bece2e320ef94a2">DistributedTetrahedralMesh::GetHaloNodeIteratorBegin</a></div><div class="ttdeci">HaloNodeIterator GetHaloNodeIteratorBegin() const</div><div class="ttdef"><b>Definition</b> <a href="DistributedTetrahedralMesh_8cpp_source.html#l01732">DistributedTetrahedralMesh.cpp:1732</a></div></div>
+<div class="ttc" id="aclassDistributedTetrahedralMesh_html_a94f5362f2b2efa3a5bece2e320ef94a2"><div class="ttname"><a href="classDistributedTetrahedralMesh.html#a94f5362f2b2efa3a5bece2e320ef94a2">DistributedTetrahedralMesh::GetHaloNodeIteratorBegin</a></div><div class="ttdeci">HaloNodeIterator GetHaloNodeIteratorBegin() const</div><div class="ttdef"><b>Definition</b> <a href="DistributedTetrahedralMesh_8cpp_source.html#l01731">DistributedTetrahedralMesh.cpp:1731</a></div></div>
 <div class="ttc" id="aclassDistributedTetrahedralMesh_html_a954c25c7845dbc32c106b911501b7677"><div class="ttname"><a href="classDistributedTetrahedralMesh.html#a954c25c7845dbc32c106b911501b7677">DistributedTetrahedralMesh::GetNumLocalElements</a></div><div class="ttdeci">unsigned GetNumLocalElements() const</div><div class="ttdef"><b>Definition</b> <a href="DistributedTetrahedralMesh_8cpp_source.html#l00462">DistributedTetrahedralMesh.cpp:462</a></div></div>
 <div class="ttc" id="aclassDistributedTetrahedralMesh_html_a95b5279a725657d56e325bbaaeabe2eb"><div class="ttname"><a href="classDistributedTetrahedralMesh.html#a95b5279a725657d56e325bbaaeabe2eb">DistributedTetrahedralMesh::RegisterHaloNode</a></div><div class="ttdeci">void RegisterHaloNode(unsigned index)</div><div class="ttdef"><b>Definition</b> <a href="DistributedTetrahedralMesh_8cpp_source.html#l00570">DistributedTetrahedralMesh.cpp:570</a></div></div>
 <div class="ttc" id="aclassDistributedTetrahedralMesh_html_aa8ba264fe0658e04e53d9b68485cc405"><div class="ttname"><a href="classDistributedTetrahedralMesh.html#aa8ba264fe0658e04e53d9b68485cc405">DistributedTetrahedralMesh::DistributedTetrahedralMesh</a></div><div class="ttdeci">DistributedTetrahedralMesh(DistributedTetrahedralMeshPartitionType::type partitioningMethod=DistributedTetrahedralMeshPartitionType::PARMETIS_LIBRARY)</div><div class="ttdef"><b>Definition</b> <a href="DistributedTetrahedralMesh_8cpp_source.html#l00068">DistributedTetrahedralMesh.cpp:68</a></div></div>
@@ -2087,7 +2086,7 @@ $(document).ready(function(){initNavTree('DistributedTetrahedralMesh_8cpp_source
 <div class="ttc" id="aclassDistributedTetrahedralMesh_html_ab5f2a3d2ec58f19d45885c4bbfc86b7b"><div class="ttname"><a href="classDistributedTetrahedralMesh.html#ab5f2a3d2ec58f19d45885c4bbfc86b7b">DistributedTetrahedralMesh::ParMetisLibraryNodeAndElementPartitioning</a></div><div class="ttdeci">void ParMetisLibraryNodeAndElementPartitioning(AbstractMeshReader&lt; ELEMENT_DIM, SPACE_DIM &gt; &amp;rMeshReader, std::set&lt; unsigned &gt; &amp;rElementsOwned, std::set&lt; unsigned &gt; &amp;rNodesOwned, std::set&lt; unsigned &gt; &amp;rHaloNodesOwned, std::vector&lt; unsigned &gt; &amp;rProcessorsOffset)</div><div class="ttdef"><b>Definition</b> <a href="DistributedTetrahedralMesh_8cpp_source.html#l01292">DistributedTetrahedralMesh.cpp:1292</a></div></div>
 <div class="ttc" id="aclassDistributedTetrahedralMesh_html_abc84d1918de79ea64fb8cc0f7861be45"><div class="ttname"><a href="classDistributedTetrahedralMesh.html#abc84d1918de79ea64fb8cc0f7861be45">DistributedTetrahedralMesh::Scale</a></div><div class="ttdeci">virtual void Scale(const double xFactor=1.0, const double yFactor=1.0, const double zFactor=1.0)</div><div class="ttdef"><b>Definition</b> <a href="DistributedTetrahedralMesh_8cpp_source.html#l01269">DistributedTetrahedralMesh.cpp:1269</a></div></div>
 <div class="ttc" id="aclassDistributedTetrahedralMesh_html_ac40e45b3286c308bc281d7705c02acad"><div class="ttname"><a href="classDistributedTetrahedralMesh.html#ac40e45b3286c308bc281d7705c02acad">DistributedTetrahedralMesh::ConstructCuboid</a></div><div class="ttdeci">void ConstructCuboid(unsigned width, unsigned height, unsigned depth)</div><div class="ttdef"><b>Definition</b> <a href="DistributedTetrahedralMesh_8cpp_source.html#l01002">DistributedTetrahedralMesh.cpp:1002</a></div></div>
-<div class="ttc" id="aclassDistributedTetrahedralMesh_html_acbd7abab72f67aed92cbd666ad29771e"><div class="ttname"><a href="classDistributedTetrahedralMesh.html#acbd7abab72f67aed92cbd666ad29771e">DistributedTetrahedralMesh::Rotate</a></div><div class="ttdeci">void Rotate(c_matrix&lt; double, SPACE_DIM, SPACE_DIM &gt; rotationMatrix)</div><div class="ttdef"><b>Definition</b> <a href="DistributedTetrahedralMesh_8cpp_source.html#l01738">DistributedTetrahedralMesh.cpp:1738</a></div></div>
+<div class="ttc" id="aclassDistributedTetrahedralMesh_html_acbd7abab72f67aed92cbd666ad29771e"><div class="ttname"><a href="classDistributedTetrahedralMesh.html#acbd7abab72f67aed92cbd666ad29771e">DistributedTetrahedralMesh::Rotate</a></div><div class="ttdeci">void Rotate(c_matrix&lt; double, SPACE_DIM, SPACE_DIM &gt; rotationMatrix)</div><div class="ttdef"><b>Definition</b> <a href="DistributedTetrahedralMesh_8cpp_source.html#l01737">DistributedTetrahedralMesh.cpp:1737</a></div></div>
 <div class="ttc" id="aclassDistributedTetrahedralMesh_html_ad0a907f6c2801588fd946b307abe40c0"><div class="ttname"><a href="classDistributedTetrahedralMesh.html#ad0a907f6c2801588fd946b307abe40c0">DistributedTetrahedralMesh::ConstructLinearMesh</a></div><div class="ttdeci">void ConstructLinearMesh(unsigned width)</div><div class="ttdef"><b>Definition</b> <a href="DistributedTetrahedralMesh_8cpp_source.html#l00681">DistributedTetrahedralMesh.cpp:681</a></div></div>
 <div class="ttc" id="aclassDistributedTetrahedralMesh_html_ad1a9f5182d0d2b26d6c846de284a04cc"><div class="ttname"><a href="classDistributedTetrahedralMesh.html#ad1a9f5182d0d2b26d6c846de284a04cc">DistributedTetrahedralMesh::HaloNodeIterator</a></div><div class="ttdeci">std::vector&lt; Node&lt; SPACE_DIM &gt; * &gt;::const_iterator HaloNodeIterator</div><div class="ttdef"><b>Definition</b> <a href="DistributedTetrahedralMesh_8hpp_source.html#l00465">DistributedTetrahedralMesh.hpp:465</a></div></div>
 <div class="ttc" id="aclassDistributedTetrahedralMesh_html_ad7e3c8f97bad1200f6c1c23e2cf409a7"><div class="ttname"><a href="classDistributedTetrahedralMesh.html#ad7e3c8f97bad1200f6c1c23e2cf409a7">DistributedTetrahedralMesh::SetElementOwnerships</a></div><div class="ttdeci">void SetElementOwnerships()</div><div class="ttdef"><b>Definition</b> <a href="DistributedTetrahedralMesh_8cpp_source.html#l00525">DistributedTetrahedralMesh.cpp:525</a></div></div>
@@ -2095,7 +2094,7 @@ $(document).ready(function(){initNavTree('DistributedTetrahedralMesh_8cpp_source
 <div class="ttc" id="aclassDistributedTetrahedralMesh_html_adf0eb4567c83ed0fbf4ee965f1610176"><div class="ttname"><a href="classDistributedTetrahedralMesh.html#adf0eb4567c83ed0fbf4ee965f1610176">DistributedTetrahedralMesh::GetHaloNodeIndices</a></div><div class="ttdeci">void GetHaloNodeIndices(std::vector&lt; unsigned &gt; &amp;rHaloIndices) const</div><div class="ttdef"><b>Definition</b> <a href="DistributedTetrahedralMesh_8cpp_source.html#l00504">DistributedTetrahedralMesh.cpp:504</a></div></div>
 <div class="ttc" id="aclassDistributedTetrahedralMesh_html_ae6df245e11d689db606f706dd1c02bbe"><div class="ttname"><a href="classDistributedTetrahedralMesh.html#ae6df245e11d689db606f706dd1c02bbe">DistributedTetrahedralMesh::GetNumElements</a></div><div class="ttdeci">unsigned GetNumElements() const</div><div class="ttdef"><b>Definition</b> <a href="DistributedTetrahedralMesh_8cpp_source.html#l00486">DistributedTetrahedralMesh.cpp:486</a></div></div>
 <div class="ttc" id="aclassDistributedTetrahedralMesh_html_ae81e709ea0f33b2e89bc61d2b1775800"><div class="ttname"><a href="classDistributedTetrahedralMesh.html#ae81e709ea0f33b2e89bc61d2b1775800">DistributedTetrahedralMesh::RegisterBoundaryElement</a></div><div class="ttdeci">void RegisterBoundaryElement(unsigned index)</div><div class="ttdef"><b>Definition</b> <a href="DistributedTetrahedralMesh_8cpp_source.html#l00582">DistributedTetrahedralMesh.cpp:582</a></div></div>
-<div class="ttc" id="aclassDistributedTetrahedralMesh_html_aed408a1e534aedb51ec869a25cc49ec7"><div class="ttname"><a href="classDistributedTetrahedralMesh.html#aed408a1e534aedb51ec869a25cc49ec7">DistributedTetrahedralMesh::CalculateBoundingBox</a></div><div class="ttdeci">virtual ChasteCuboid&lt; SPACE_DIM &gt; CalculateBoundingBox() const</div><div class="ttdef"><b>Definition</b> <a href="DistributedTetrahedralMesh_8cpp_source.html#l01656">DistributedTetrahedralMesh.cpp:1656</a></div></div>
+<div class="ttc" id="aclassDistributedTetrahedralMesh_html_aed408a1e534aedb51ec869a25cc49ec7"><div class="ttname"><a href="classDistributedTetrahedralMesh.html#aed408a1e534aedb51ec869a25cc49ec7">DistributedTetrahedralMesh::CalculateBoundingBox</a></div><div class="ttdeci">virtual ChasteCuboid&lt; SPACE_DIM &gt; CalculateBoundingBox() const</div><div class="ttdef"><b>Definition</b> <a href="DistributedTetrahedralMesh_8cpp_source.html#l01655">DistributedTetrahedralMesh.cpp:1655</a></div></div>
 <div class="ttc" id="aclassDistributedTetrahedralMesh_html_aedf7fac229c871c1416c2762a40a85f7"><div class="ttname"><a href="classDistributedTetrahedralMesh.html#aedf7fac229c871c1416c2762a40a85f7">DistributedTetrahedralMesh::mPartitioning</a></div><div class="ttdeci">DistributedTetrahedralMeshPartitionType::type mPartitioning</div><div class="ttdef"><b>Definition</b> <a href="DistributedTetrahedralMesh_8hpp_source.html#l00113">DistributedTetrahedralMesh.hpp:113</a></div></div>
 <div class="ttc" id="aclassDistributedTetrahedralMesh_html_afa3dd05407029cc9d7b0c6a2da6d349e"><div class="ttname"><a href="classDistributedTetrahedralMesh.html#afa3dd05407029cc9d7b0c6a2da6d349e">DistributedTetrahedralMesh::GetNumLocalBoundaryElements</a></div><div class="ttdeci">unsigned GetNumLocalBoundaryElements() const</div><div class="ttdef"><b>Definition</b> <a href="DistributedTetrahedralMesh_8cpp_source.html#l00468">DistributedTetrahedralMesh.cpp:468</a></div></div>
 <div class="ttc" id="aclassDistributedVectorFactory_html"><div class="ttname"><a href="classDistributedVectorFactory.html">DistributedVectorFactory</a></div><div class="ttdef"><b>Definition</b> <a href="DistributedVectorFactory_8hpp_source.html#l00057">DistributedVectorFactory.hpp:58</a></div></div>
@@ -2105,11 +2104,11 @@ $(document).ready(function(){initNavTree('DistributedTetrahedralMesh_8cpp_source
 <div class="ttc" id="aclassElement_html"><div class="ttname"><a href="classElement.html">Element</a></div><div class="ttdef"><b>Definition</b> <a href="Element_8hpp_source.html#l00053">Element.hpp:54</a></div></div>
 <div class="ttc" id="aclassException_html"><div class="ttname"><a href="classException.html">Exception</a></div><div class="ttdef"><b>Definition</b> <a href="Exception_8hpp_source.html#l00064">Exception.hpp:65</a></div></div>
 <div class="ttc" id="aclassMat_html"><div class="ttname"><a href="classMat.html">Mat</a></div></div>
-<div class="ttc" id="aclassNodePartitioner_html_a69299b56a22b88db5613a44a17520a50"><div class="ttname"><a href="classNodePartitioner.html#a69299b56a22b88db5613a44a17520a50">NodePartitioner::DumbPartitioning</a></div><div class="ttdeci">static void DumbPartitioning(AbstractMesh&lt; ELEMENT_DIM, SPACE_DIM &gt; &amp;rMesh, std::set&lt; unsigned &gt; &amp;rNodesOwned)</div><div class="ttdef"><b>Definition</b> <a href="NodePartitioner_8cpp_source.html#l00051">NodePartitioner.cpp:51</a></div></div>
-<div class="ttc" id="aclassNodePartitioner_html_a98d5b18d486ff5e3786082c0d6e4b385"><div class="ttname"><a href="classNodePartitioner.html#a98d5b18d486ff5e3786082c0d6e4b385">NodePartitioner::PetscMatrixPartitioning</a></div><div class="ttdeci">static void PetscMatrixPartitioning(AbstractMeshReader&lt; ELEMENT_DIM, SPACE_DIM &gt; &amp;rMeshReader, std::vector&lt; unsigned &gt; &amp;rNodePermutation, std::set&lt; unsigned &gt; &amp;rNodesOwned, std::vector&lt; unsigned &gt; &amp;rProcessorsOffset)</div><div class="ttdef"><b>Definition</b> <a href="NodePartitioner_8cpp_source.html#l00071">NodePartitioner.cpp:71</a></div></div>
-<div class="ttc" id="aclassNodePartitioner_html_aa92dedeaf829b4790e94be0766722573"><div class="ttname"><a href="classNodePartitioner.html#aa92dedeaf829b4790e94be0766722573">NodePartitioner::GeometricPartitioning</a></div><div class="ttdeci">static void GeometricPartitioning(AbstractMeshReader&lt; ELEMENT_DIM, SPACE_DIM &gt; &amp;rMeshReader, std::vector&lt; unsigned &gt; &amp;rNodePermutation, std::set&lt; unsigned &gt; &amp;rNodesOwned, std::vector&lt; unsigned &gt; &amp;rProcessorsOffset, ChasteCuboid&lt; SPACE_DIM &gt; *pRegion)</div><div class="ttdef"><b>Definition</b> <a href="NodePartitioner_8cpp_source.html#l00299">NodePartitioner.cpp:299</a></div></div>
+<div class="ttc" id="aclassNodePartitioner_html_a69299b56a22b88db5613a44a17520a50"><div class="ttname"><a href="classNodePartitioner.html#a69299b56a22b88db5613a44a17520a50">NodePartitioner::DumbPartitioning</a></div><div class="ttdeci">static void DumbPartitioning(AbstractMesh&lt; ELEMENT_DIM, SPACE_DIM &gt; &amp;rMesh, std::set&lt; unsigned &gt; &amp;rNodesOwned)</div><div class="ttdef"><b>Definition</b> <a href="NodePartitioner_8cpp_source.html#l00053">NodePartitioner.cpp:53</a></div></div>
+<div class="ttc" id="aclassNodePartitioner_html_a98d5b18d486ff5e3786082c0d6e4b385"><div class="ttname"><a href="classNodePartitioner.html#a98d5b18d486ff5e3786082c0d6e4b385">NodePartitioner::PetscMatrixPartitioning</a></div><div class="ttdeci">static void PetscMatrixPartitioning(AbstractMeshReader&lt; ELEMENT_DIM, SPACE_DIM &gt; &amp;rMeshReader, std::vector&lt; unsigned &gt; &amp;rNodePermutation, std::set&lt; unsigned &gt; &amp;rNodesOwned, std::vector&lt; unsigned &gt; &amp;rProcessorsOffset)</div><div class="ttdef"><b>Definition</b> <a href="NodePartitioner_8cpp_source.html#l00073">NodePartitioner.cpp:73</a></div></div>
+<div class="ttc" id="aclassNodePartitioner_html_aa92dedeaf829b4790e94be0766722573"><div class="ttname"><a href="classNodePartitioner.html#aa92dedeaf829b4790e94be0766722573">NodePartitioner::GeometricPartitioning</a></div><div class="ttdeci">static void GeometricPartitioning(AbstractMeshReader&lt; ELEMENT_DIM, SPACE_DIM &gt; &amp;rMeshReader, std::vector&lt; unsigned &gt; &amp;rNodePermutation, std::set&lt; unsigned &gt; &amp;rNodesOwned, std::vector&lt; unsigned &gt; &amp;rProcessorsOffset, ChasteCuboid&lt; SPACE_DIM &gt; *pRegion)</div><div class="ttdef"><b>Definition</b> <a href="NodePartitioner_8cpp_source.html#l00298">NodePartitioner.cpp:298</a></div></div>
 <div class="ttc" id="aclassNode_html"><div class="ttname"><a href="classNode.html">Node</a></div><div class="ttdef"><b>Definition</b> <a href="Node_8hpp_source.html#l00058">Node.hpp:59</a></div></div>
-<div class="ttc" id="aclassNode_html_a107ec3441a36b513c33ac20c8a10f806"><div class="ttname"><a href="classNode.html#a107ec3441a36b513c33ac20c8a10f806">Node::AddNodeAttribute</a></div><div class="ttdeci">void AddNodeAttribute(double attribute)</div><div class="ttdef"><b>Definition</b> <a href="Node_8cpp_source.html#l00170">Node.cpp:170</a></div></div>
+<div class="ttc" id="aclassNode_html_a107ec3441a36b513c33ac20c8a10f806"><div class="ttname"><a href="classNode.html#a107ec3441a36b513c33ac20c8a10f806">Node::AddNodeAttribute</a></div><div class="ttdeci">void AddNodeAttribute(double attribute)</div><div class="ttdef"><b>Definition</b> <a href="Node_8cpp_source.html#l00168">Node.cpp:168</a></div></div>
 <div class="ttc" id="aclassOutputFileHandler_html"><div class="ttname"><a href="classOutputFileHandler.html">OutputFileHandler</a></div><div class="ttdef"><b>Definition</b> <a href="OutputFileHandler_8hpp_source.html#l00054">OutputFileHandler.hpp:55</a></div></div>
 <div class="ttc" id="aclassOutputFileHandler_html_a299b92b074ba257f86a863502694c00f"><div class="ttname"><a href="classOutputFileHandler.html#a299b92b074ba257f86a863502694c00f">OutputFileHandler::GetOutputDirectoryFullPath</a></div><div class="ttdeci">std::string GetOutputDirectoryFullPath() const</div><div class="ttdef"><b>Definition</b> <a href="OutputFileHandler_8cpp_source.html#l00242">OutputFileHandler.cpp:242</a></div></div>
 <div class="ttc" id="aclassPetscInt_html"><div class="ttname"><a href="classPetscInt.html">PetscInt</a></div></div>

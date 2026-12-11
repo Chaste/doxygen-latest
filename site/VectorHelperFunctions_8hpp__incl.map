@@ -1,9 +1,11 @@
 <map id="global/src/VectorHelperFunctions.hpp" name="global/src/VectorHelperFunctions.hpp">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,268,33"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="13,81,81,109"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="123,33,76,73,73,69,118,34"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="105,81,168,109"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="138,32,139,66,134,64,135,36"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="191,81,370,109"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="163,31,244,73,239,74,162,36"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="60,5,323,33"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,81,90,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="168,35,88,76,85,71,163,33"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="113,81,182,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="186,32,165,70,161,66,181,35"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="206,81,268,109"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="201,31,223,68,218,67,198,36"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="292,81,470,109"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="226,31,336,75,331,76,225,36"/>
 </map>

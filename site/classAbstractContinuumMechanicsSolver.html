@@ -23,7 +23,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="chaste-logo-60x60.jpg"/></td>
   <td id="projectalign">
-   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::cc7bd9cca48d93c9b506b47af1eafddbb11effc1</span>
+   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::1754ac96e9f992a48c39c02086b3712aa391dc19</span>
    </div>
   </td>
  </tr>
@@ -171,7 +171,7 @@ Friends</h2></td></tr>
 class AbstractContinuumMechanicsSolver&lt; DIM &gt;</div><p>General base class for continuum mechanics solvers. Deals with memory allocation, writing to file, applying boundary conditions, and adding an identity block (see below)</p>
 <p>Note: the PROBLEM DIMENSION depends on DIM and whether a compressible or incompressible problem is being solved. (i) Compressible: mProblemDimension is set to DIM, and the ordering of the unknowns is, for 2D say: [U1 V1 U2 V2 .. Un Vn] (ii) Incompressible: Here we have spatial unknowns (at all nodes of the <a class="el" href="classQuadraticMesh.html">QuadraticMesh</a>) and pressure unknowns (only at the vertices, as linear bases are). We choose mProblemDim = DIM+1, use (for parallelisation reasons) the ordering [U1 V1 P1 , .. , Un Vn, Pn], introducing dummy variables for pressure unknowns at internal hences, with the equation Pi=0 at these nodes, hence the need for an identity block to be added the corresponding parts of the matrix. </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00087">87</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00089">89</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
 </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a597d440cf022a2718722105d92db290e" name="a597d440cf022a2718722105d92db290e"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a597d440cf022a2718722105d92db290e">&#9670;&#160;</a></span>AbstractContinuumMechanicsSolver()</h2>
@@ -222,9 +222,9 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00376">376</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00378">378</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
 
-<p class="reference">References <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00829">AbstractContinuumMechanicsSolver&lt; DIM &gt;::AllocateMatrixMemory()</a>, <a class="el" href="Exception_8hpp_source.html#l00156">EXCEPTION</a>, <a class="el" href="AbstractMesh_8cpp_source.html#l00068">AbstractMesh&lt; ELEMENT_DIM, SPACE_DIM &gt;::GetNumNodes()</a>, <a class="el" href="CommandLineArguments_8cpp_source.html#l00054">CommandLineArguments::Instance()</a>, <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00138">AbstractContinuumMechanicsSolver&lt; DIM &gt;::mCompressibilityType</a>, <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00126">AbstractContinuumMechanicsSolver&lt; DIM &gt;::mCurrentSolution</a>, <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00153">AbstractContinuumMechanicsSolver&lt; DIM &gt;::mNumDofs</a>, <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00106">AbstractContinuumMechanicsSolver&lt; DIM &gt;::mOutputDirectory</a>, <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00132">AbstractContinuumMechanicsSolver&lt; DIM &gt;::mpBoundaryQuadratureRule</a>, <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00109">AbstractContinuumMechanicsSolver&lt; DIM &gt;::mpOutputFileHandler</a>, <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00129">AbstractContinuumMechanicsSolver&lt; DIM &gt;::mpQuadratureRule</a>, <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00148">AbstractContinuumMechanicsSolver&lt; DIM &gt;::mProblemDimension</a>, <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00100">AbstractContinuumMechanicsSolver&lt; DIM &gt;::mrProblemDefinition</a>, <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00097">AbstractContinuumMechanicsSolver&lt; DIM &gt;::mrQuadMesh</a>, <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00160">AbstractContinuumMechanicsSolver&lt; DIM &gt;::mVerbose</a>, <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00103">AbstractContinuumMechanicsSolver&lt; DIM &gt;::mWriteOutput</a>, and <a class="el" href="CommandLineArguments_8cpp_source.html#l00065">CommandLineArguments::OptionExists()</a>.</p>
+<p class="reference">References <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00831">AbstractContinuumMechanicsSolver&lt; DIM &gt;::AllocateMatrixMemory()</a>, <a class="el" href="Exception_8hpp_source.html#l00156">EXCEPTION</a>, <a class="el" href="AbstractMesh_8cpp_source.html#l00068">AbstractMesh&lt; ELEMENT_DIM, SPACE_DIM &gt;::GetNumNodes()</a>, <a class="el" href="CommandLineArguments_8cpp_source.html#l00054">CommandLineArguments::Instance()</a>, <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00140">AbstractContinuumMechanicsSolver&lt; DIM &gt;::mCompressibilityType</a>, <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00128">AbstractContinuumMechanicsSolver&lt; DIM &gt;::mCurrentSolution</a>, <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00155">AbstractContinuumMechanicsSolver&lt; DIM &gt;::mNumDofs</a>, <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00108">AbstractContinuumMechanicsSolver&lt; DIM &gt;::mOutputDirectory</a>, <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00134">AbstractContinuumMechanicsSolver&lt; DIM &gt;::mpBoundaryQuadratureRule</a>, <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00111">AbstractContinuumMechanicsSolver&lt; DIM &gt;::mpOutputFileHandler</a>, <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00131">AbstractContinuumMechanicsSolver&lt; DIM &gt;::mpQuadratureRule</a>, <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00150">AbstractContinuumMechanicsSolver&lt; DIM &gt;::mProblemDimension</a>, <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00102">AbstractContinuumMechanicsSolver&lt; DIM &gt;::mrProblemDefinition</a>, <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00099">AbstractContinuumMechanicsSolver&lt; DIM &gt;::mrQuadMesh</a>, <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00162">AbstractContinuumMechanicsSolver&lt; DIM &gt;::mVerbose</a>, <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00105">AbstractContinuumMechanicsSolver&lt; DIM &gt;::mWriteOutput</a>, and <a class="el" href="CommandLineArguments_8cpp_source.html#l00065">CommandLineArguments::OptionExists()</a>.</p>
 
 </div>
 </div>
@@ -254,7 +254,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <p>Destructor </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00430">430</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00432">432</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
 
 <p class="reference">References <a class="el" href="PetscTools_8hpp_source.html#l00366">PetscTools::Destroy()</a>.</p>
 
@@ -299,7 +299,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00797">797</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00799">799</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
 
 <p class="reference">References <a class="el" href="PetscMatTools_8cpp_source.html#l00045">PetscMatTools::SetElement()</a>, and <a class="el" href="PetscVecTools_8cpp_source.html#l00054">PetscVecTools::SetElement()</a>.</p>
 
@@ -333,11 +333,11 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 <p>We want to allocate different numbers of non-zeros per row, which means <a class="el" href="classPetscTools.html#ad6d7a60499c5a6bd9c64eb35fffd3b06">PetscTools::SetupMat</a> isn't that useful. We could call</p>
 <p>but we would get warnings due to the lack allocation </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00829">829</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00831">831</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
 
 <p class="reference">References <a class="el" href="PetscTools_8hpp_source.html#l00366">PetscTools::Destroy()</a>, <a class="el" href="PetscTools_8cpp_source.html#l00091">PetscTools::IsSequential()</a>, and <a class="el" href="PetscTools_8cpp_source.html#l00272">PetscTools::SetupMat()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00376">AbstractContinuumMechanicsSolver&lt; DIM &gt;::AbstractContinuumMechanicsSolver()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00378">AbstractContinuumMechanicsSolver&lt; DIM &gt;::AbstractContinuumMechanicsSolver()</a>.</p>
 
 </div>
 </div>
@@ -389,9 +389,9 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00670">670</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00672">672</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
 
-<p class="reference">References <a class="el" href="PetscVecTools_8cpp_source.html#l00127">PetscVecTools::AddScaledVector()</a>, <a class="el" href="PetscTools_8hpp_source.html#l00366">PetscTools::Destroy()</a>, <a class="el" href="PetscMatTools_8cpp_source.html#l00067">PetscMatTools::Finalise()</a>, <a class="el" href="PetscVecTools_8cpp_source.html#l00048">PetscVecTools::Finalise()</a>, <a class="el" href="PetscMatTools_8cpp_source.html#l00337">PetscMatTools::GetMatrixRowDistributed()</a>, <a class="el" href="PetscVecTools_8cpp_source.html#l00054">PetscVecTools::SetElement()</a>, <a class="el" href="PetscVecTools_8cpp_source.html#l00090">PetscVecTools::Zero()</a>, <a class="el" href="PetscMatTools_8cpp_source.html#l00191">PetscMatTools::ZeroRowsAndColumnsWithValueOnDiagonal()</a>, and <a class="el" href="PetscMatTools_8cpp_source.html#l00109">PetscMatTools::ZeroRowsWithValueOnDiagonal()</a>.</p>
+<p class="reference">References <a class="el" href="PetscVecTools_8cpp_source.html#l00127">PetscVecTools::AddScaledVector()</a>, <a class="el" href="PetscTools_8hpp_source.html#l00366">PetscTools::Destroy()</a>, <a class="el" href="PetscMatTools_8cpp_source.html#l00067">PetscMatTools::Finalise()</a>, <a class="el" href="PetscVecTools_8cpp_source.html#l00048">PetscVecTools::Finalise()</a>, <a class="el" href="PetscMatTools_8cpp_source.html#l00334">PetscMatTools::GetMatrixRowDistributed()</a>, <a class="el" href="PetscVecTools_8cpp_source.html#l00054">PetscVecTools::SetElement()</a>, <a class="el" href="PetscVecTools_8cpp_source.html#l00090">PetscVecTools::Zero()</a>, <a class="el" href="PetscMatTools_8cpp_source.html#l00188">PetscMatTools::ZeroRowsAndColumnsWithValueOnDiagonal()</a>, and <a class="el" href="PetscMatTools_8cpp_source.html#l00109">PetscMatTools::ZeroRowsWithValueOnDiagonal()</a>.</p>
 
 </div>
 </div>
@@ -420,7 +420,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </dl>
 <p>** TO BE DEPRECATED - see #2321 ** </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00547">547</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00549">549</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
 
 <p class="reference">References <a class="el" href="VtkMeshWriter_8cpp_source.html#l00215">VtkMeshWriter&lt; ELEMENT_DIM, SPACE_DIM &gt;::AddCellData()</a>, <a class="el" href="VtkMeshWriter_8cpp_source.html#l00360">VtkMeshWriter&lt; ELEMENT_DIM, SPACE_DIM &gt;::AddPointData()</a>, <a class="el" href="Exception_8hpp_source.html#l00156">EXCEPTION</a>, and <a class="el" href="VtkMeshWriter_8cpp_source.html#l00604">VtkMeshWriter&lt; ELEMENT_DIM, SPACE_DIM &gt;::WriteFilesUsingMesh()</a>.</p>
 
@@ -455,7 +455,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 <p>AFTER the solve, this method can be used to remove the dummy values, but looping over all edges, and linearly interpolating the pressure at the two vertices onto the internal node.</p>
 <p>This method assumes each internal node is midway between the two vertices. </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00591">591</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00593">593</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
 
 </div>
 </div>
@@ -485,9 +485,9 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <dl class="section return"><dt>Returns</dt><dd>the current solution vector (advanced use only - for getting the deformed position use rGetDeformedPosition()). </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00353">353</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00355">355</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
 
-<p class="reference">References <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00126">AbstractContinuumMechanicsSolver&lt; DIM &gt;::mCurrentSolution</a>.</p>
+<p class="reference">References <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00128">AbstractContinuumMechanicsSolver&lt; DIM &gt;::mCurrentSolution</a>.</p>
 
 </div>
 </div>
@@ -510,7 +510,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 <dl class="section return"><dt>Returns</dt><dd>the pressure, for each NODE in the mesh. If the node is an internal node of the quadratic mesh the pressure is not computed at this node (as linear basis functions are used for the pressure, so pressures unknowns are only present at vertices), so a dummy pressure value of 0 is returned in this vector.</dd></dl>
 <p>Only valid if mCompressibilityType==INCOMPRESSIBLE </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00576">576</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00578">578</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
 
 </div>
 </div>
@@ -569,7 +569,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00536">536</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00538">538</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
 
 <p class="reference">References <a class="el" href="Exception_8hpp_source.html#l00156">EXCEPTION</a>.</p>
 
@@ -601,7 +601,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </dl>
 <p><a class="el" href="classAbstractContinuumMechanicsSolver.html#a5bd73daf24062075d89121a79c0e7a67">WriteCurrentPressureSolution()</a> &ndash;&gt; file called "pressure.txt" WriteCurrentPressureSolution(3) &ndash;&gt; file called "pressure_3.txt" </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00500">500</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00502">502</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
 
 <p class="reference">References <a class="el" href="PetscTools_8cpp_source.html#l00120">PetscTools::AmMaster()</a>, and <a class="el" href="PetscTools_8cpp_source.html#l00134">PetscTools::Barrier()</a>.</p>
 
@@ -651,7 +651,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </dl>
 <p>For example: WriteCurrentSpatialSolution("solution","nodes") &ndash;&gt; file called "solution.nodes" WriteCurrentSpatialSolution("solution","nodes",3) &ndash;&gt; file called "solution_3.nodes" </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00458">458</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00460">460</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
 
 <p class="reference">References <a class="el" href="PetscTools_8cpp_source.html#l00120">PetscTools::AmMaster()</a>, and <a class="el" href="PetscTools_8cpp_source.html#l00134">PetscTools::Barrier()</a>.</p>
 
@@ -680,7 +680,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00829">829</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00831">831</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
 
 </div>
 </div>
@@ -706,7 +706,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00829">829</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00831">831</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
 
 </div>
 </div>
@@ -734,9 +734,9 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <p>This is equal to either COMPRESSIBLE or INCOMPRESSIBLE (see enumeration class) and is only used in computing mNumDofs and allocating matrix memory. </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00138">138</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00140">140</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00376">AbstractContinuumMechanicsSolver&lt; DIM &gt;::AbstractContinuumMechanicsSolver()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00378">AbstractContinuumMechanicsSolver&lt; DIM &gt;::AbstractContinuumMechanicsSolver()</a>.</p>
 
 </div>
 </div>
@@ -763,9 +763,9 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <p>The current solution, in the form (assuming 2d): Incompressible problem: [u1 v1 u2 v2 ... uN vN p1 p2 .. pM] Compressible problem: [u1 v1 u2 v2 ... uN vN] where there are N total nodes and M vertices. </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00126">126</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00128">128</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00376">AbstractContinuumMechanicsSolver&lt; DIM &gt;::AbstractContinuumMechanicsSolver()</a>, and <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00353">AbstractContinuumMechanicsSolver&lt; DIM &gt;::rGetCurrentSolution()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00378">AbstractContinuumMechanicsSolver&lt; DIM &gt;::AbstractContinuumMechanicsSolver()</a>, and <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00355">AbstractContinuumMechanicsSolver&lt; DIM &gt;::rGetCurrentSolution()</a>.</p>
 
 </div>
 </div>
@@ -792,7 +792,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <p>Helper vector (see ApplyDirichletBoundaryConditions code). </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00197">197</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00199">199</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
 
 </div>
 </div>
@@ -819,7 +819,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <p>The RHS side in the linear system that is solved each Newton iteration. </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00187">187</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00189">189</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
 
 </div>
 </div>
@@ -846,9 +846,9 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <p>Number of degrees of freedom (equal to mProblemDim*num_nodes) </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00153">153</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00155">155</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00376">AbstractContinuumMechanicsSolver&lt; DIM &gt;::AbstractContinuumMechanicsSolver()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00378">AbstractContinuumMechanicsSolver&lt; DIM &gt;::AbstractContinuumMechanicsSolver()</a>.</p>
 
 </div>
 </div>
@@ -875,9 +875,9 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <p>Where to write output, relative to CHASTE_TEST_OUTPUT. </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00106">106</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00108">108</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00376">AbstractContinuumMechanicsSolver&lt; DIM &gt;::AbstractContinuumMechanicsSolver()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00378">AbstractContinuumMechanicsSolver&lt; DIM &gt;::AbstractContinuumMechanicsSolver()</a>.</p>
 
 </div>
 </div>
@@ -904,9 +904,9 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <p>Boundary Gaussian quadrature rule. </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00132">132</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00134">134</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00376">AbstractContinuumMechanicsSolver&lt; DIM &gt;::AbstractContinuumMechanicsSolver()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00378">AbstractContinuumMechanicsSolver&lt; DIM &gt;::AbstractContinuumMechanicsSolver()</a>.</p>
 
 </div>
 </div>
@@ -933,9 +933,9 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <p>Output file handler. </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00109">109</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00111">111</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00376">AbstractContinuumMechanicsSolver&lt; DIM &gt;::AbstractContinuumMechanicsSolver()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00378">AbstractContinuumMechanicsSolver&lt; DIM &gt;::AbstractContinuumMechanicsSolver()</a>.</p>
 
 </div>
 </div>
@@ -962,9 +962,9 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <p>Gaussian quadrature rule. </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00129">129</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00131">131</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00376">AbstractContinuumMechanicsSolver&lt; DIM &gt;::AbstractContinuumMechanicsSolver()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00378">AbstractContinuumMechanicsSolver&lt; DIM &gt;::AbstractContinuumMechanicsSolver()</a>.</p>
 
 </div>
 </div>
@@ -991,7 +991,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <p>Precondition matrix for the linear system. </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00202">202</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00204">204</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
 
 </div>
 </div>
@@ -1018,7 +1018,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <p>Pressures solution at each vertex of the mesh. Only valid if mCompressibilityType==INCOMPRESSIBLE. </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00117">117</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00119">119</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
 
 </div>
 </div>
@@ -1045,9 +1045,9 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <p>The problem dimension - the number of unknowns at each node. For compressible problems, where only the deformation/flow is computed at each node, this is equal to DIM For incompressible problems, where pressure is computed as well, this is equal to DIM+1 (there is a pressure variable defined even for internal nodes at which pressure is not computed, this is a dummy pressure variable &ndash; done like this for parallelisation reasons. See above). </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00148">148</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00150">150</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00376">AbstractContinuumMechanicsSolver&lt; DIM &gt;::AbstractContinuumMechanicsSolver()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00378">AbstractContinuumMechanicsSolver&lt; DIM &gt;::AbstractContinuumMechanicsSolver()</a>.</p>
 
 </div>
 </div>
@@ -1083,7 +1083,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </ul>
 <p>mLinearSystemRhsVector below represents f*. </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00182">182</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00184">184</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
 
 </div>
 </div>
@@ -1110,9 +1110,9 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <p>Problem definition class - contains info on boundary conditions, etc </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00100">100</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00102">102</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00376">AbstractContinuumMechanicsSolver&lt; DIM &gt;::AbstractContinuumMechanicsSolver()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00378">AbstractContinuumMechanicsSolver&lt; DIM &gt;::AbstractContinuumMechanicsSolver()</a>.</p>
 
 </div>
 </div>
@@ -1139,9 +1139,9 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <p>The mesh to be solved on. Requires 6 nodes per triangle (or 10 per tetrahedron) as quadratic bases are used. </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00097">97</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00099">99</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00376">AbstractContinuumMechanicsSolver&lt; DIM &gt;::AbstractContinuumMechanicsSolver()</a>, and <a class="el" href="StokesFlowSolver_8hpp_source.html#l00141">StokesFlowSolver&lt; DIM &gt;::StokesFlowSolver()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00378">AbstractContinuumMechanicsSolver&lt; DIM &gt;::AbstractContinuumMechanicsSolver()</a>, and <a class="el" href="StokesFlowSolver_8hpp_source.html#l00141">StokesFlowSolver&lt; DIM &gt;::StokesFlowSolver()</a>.</p>
 
 </div>
 </div>
@@ -1168,7 +1168,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <p>Spatial solution: For solids problems, mSpatialSolution[i](j) = x_j (new position) for node i. For fluids problems, mSpatialSolution[i](j) = u_j (flow) for node i. </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00114">114</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00116">116</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
 
 </div>
 </div>
@@ -1195,7 +1195,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <p>Jacobian matrix of the nonlinear system, LHS matrix for the linear system. </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00192">192</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00194">194</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
 
 </div>
 </div>
@@ -1222,9 +1222,9 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <p>If SetVerboseDuringSolve() is called on the problem definition class, or the command line argument "-mech_verbose" or "-mech_very_verbose" is given, than this bool will be set to true and lots of details about each nonlinear solve (including timing breakdowns) will be printed out </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00160">160</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00162">162</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00376">AbstractContinuumMechanicsSolver&lt; DIM &gt;::AbstractContinuumMechanicsSolver()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00378">AbstractContinuumMechanicsSolver&lt; DIM &gt;::AbstractContinuumMechanicsSolver()</a>.</p>
 
 </div>
 </div>
@@ -1251,9 +1251,9 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <p>Whether to write any output. </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00103">103</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00105">105</a> of file <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html">AbstractContinuumMechanicsSolver.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00376">AbstractContinuumMechanicsSolver&lt; DIM &gt;::AbstractContinuumMechanicsSolver()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00378">AbstractContinuumMechanicsSolver&lt; DIM &gt;::AbstractContinuumMechanicsSolver()</a>.</p>
 
 </div>
 </div>
