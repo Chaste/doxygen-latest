@@ -23,7 +23,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="chaste-logo-60x60.jpg"/></td>
   <td id="projectalign">
-   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::1754ac96e9f992a48c39c02086b3712aa391dc19</span>
+   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::8ec4a74771701e3a5f262ebe6e9c6c094ce2a8a7</span>
    </div>
   </td>
  </tr>
@@ -309,107 +309,104 @@ $(document).ready(function(){initNavTree('RungeKuttaFehlbergIvpOdeSolver_8cpp_so
 <div class="line"><a id="l00234" name="l00234"></a><span class="lineno">  234</span>        rCurrentStepSize *= delta;</div>
 <div class="line"><a id="l00235" name="l00235"></a><span class="lineno">  235</span>    }</div>
 <div class="line"><a id="l00236" name="l00236"></a><span class="lineno">  236</span> </div>
-<div class="line"><a id="l00237" name="l00237"></a><span class="lineno">  237</span>    <span class="keywordflow">if</span> (rCurrentStepSize &gt; rMaxTimeStep)</div>
-<div class="line"><a id="l00238" name="l00238"></a><span class="lineno">  238</span>    {</div>
-<div class="line"><a id="l00239" name="l00239"></a><span class="lineno">  239</span>        rCurrentStepSize = rMaxTimeStep;</div>
-<div class="line"><a id="l00240" name="l00240"></a><span class="lineno">  240</span>    }</div>
-<div class="line"><a id="l00241" name="l00241"></a><span class="lineno">  241</span> </div>
-<div class="line"><a id="l00242" name="l00242"></a><span class="lineno">  242</span>    <span class="keywordflow">if</span> (rCurrentStepSize &lt; rMinTimeStep)</div>
-<div class="line"><a id="l00243" name="l00243"></a><span class="lineno">  243</span>    {</div>
-<div class="line"><a id="l00244" name="l00244"></a><span class="lineno">  244</span>        std::cout &lt;&lt; <span class="stringliteral">&quot;rCurrentStepSize = &quot;</span> &lt;&lt; rCurrentStepSize &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span> &lt;&lt; std::flush;</div>
-<div class="line"><a id="l00245" name="l00245"></a><span class="lineno">  245</span>        std::cout &lt;&lt; <span class="stringliteral">&quot;rMinTimeStep = &quot;</span> &lt;&lt; rMinTimeStep &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span> &lt;&lt; std::flush;</div>
+<div class="line"><a id="l00237" name="l00237"></a><span class="lineno">  237</span>    rCurrentStepSize = std::min(rCurrentStepSize, rMaxTimeStep);</div>
+<div class="line"><a id="l00238" name="l00238"></a><span class="lineno">  238</span> </div>
+<div class="line"><a id="l00239" name="l00239"></a><span class="lineno">  239</span>    <span class="keywordflow">if</span> (rCurrentStepSize &lt; rMinTimeStep)</div>
+<div class="line"><a id="l00240" name="l00240"></a><span class="lineno">  240</span>    {</div>
+<div class="line"><a id="l00241" name="l00241"></a><span class="lineno">  241</span>        std::cout &lt;&lt; <span class="stringliteral">&quot;rCurrentStepSize = &quot;</span> &lt;&lt; rCurrentStepSize &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span> &lt;&lt; std::flush;</div>
+<div class="line"><a id="l00242" name="l00242"></a><span class="lineno">  242</span>        std::cout &lt;&lt; <span class="stringliteral">&quot;rMinTimeStep = &quot;</span> &lt;&lt; rMinTimeStep &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span> &lt;&lt; std::flush;</div>
+<div class="line"><a id="l00243" name="l00243"></a><span class="lineno">  243</span> </div>
+<div class="line"><a id="l00244" name="l00244"></a><span class="lineno">  244</span>        <a class="code hl_define" href="Exception_8hpp.html#aa49c727f91093a79c46ee6ecd83548bb">EXCEPTION</a>(<span class="stringliteral">&quot;RKF45 Solver: Ode needs a smaller timestep than the set minimum\n&quot;</span>);</div>
+<div class="line"><a id="l00245" name="l00245"></a><span class="lineno">  245</span>    }</div>
 <div class="line"><a id="l00246" name="l00246"></a><span class="lineno">  246</span> </div>
-<div class="line"><a id="l00247" name="l00247"></a><span class="lineno">  247</span>        <a class="code hl_define" href="Exception_8hpp.html#aa49c727f91093a79c46ee6ecd83548bb">EXCEPTION</a>(<span class="stringliteral">&quot;RKF45 Solver: Ode needs a smaller timestep than the set minimum\n&quot;</span>);</div>
-<div class="line"><a id="l00248" name="l00248"></a><span class="lineno">  248</span>    }</div>
+<div class="line"><a id="l00247" name="l00247"></a><span class="lineno">  247</span>}</div>
+</div>
+<div class="line"><a id="l00248" name="l00248"></a><span class="lineno">  248</span> </div>
 <div class="line"><a id="l00249" name="l00249"></a><span class="lineno">  249</span> </div>
-<div class="line"><a id="l00250" name="l00250"></a><span class="lineno">  250</span>}</div>
+<div class="line"><a id="l00250" name="l00250"></a><span class="lineno">  250</span><span class="comment">/*</span></div>
+<div class="line"><a id="l00251" name="l00251"></a><span class="lineno">  251</span><span class="comment"> * PUBLIC FUNCTIONS=============================================================</span></div>
+<div class="line"><a id="l00252" name="l00252"></a><span class="lineno">  252</span><span class="comment"> */</span></div>
+<div class="line"><a id="l00253" name="l00253"></a><span class="lineno">  253</span> </div>
+<div class="foldopen" id="foldopen00254" data-start="{" data-end="}">
+<div class="line"><a id="l00254" name="l00254"></a><span class="lineno"><a class="line" href="classRungeKuttaFehlbergIvpOdeSolver.html#abb5d56f31e445202d79e94eee941cbc9">  254</a></span><a class="code hl_function" href="classRungeKuttaFehlbergIvpOdeSolver.html#abb5d56f31e445202d79e94eee941cbc9">RungeKuttaFehlbergIvpOdeSolver::RungeKuttaFehlbergIvpOdeSolver</a>()</div>
+<div class="line"><a id="l00255" name="l00255"></a><span class="lineno">  255</span>    : m1932o2197(1932.0/2197.0), <span class="comment">// you need the .0 s - caused me no end of trouble.</span></div>
+<div class="line"><a id="l00256" name="l00256"></a><span class="lineno">  256</span>      m7200o2197(7200.0/2197.0),</div>
+<div class="line"><a id="l00257" name="l00257"></a><span class="lineno">  257</span>      m7296o2197(7296.0/2197.0),</div>
+<div class="line"><a id="l00258" name="l00258"></a><span class="lineno">  258</span>      m12o13(12.0/13.0),</div>
+<div class="line"><a id="l00259" name="l00259"></a><span class="lineno">  259</span>      m439o216(439.0/216.0),</div>
+<div class="line"><a id="l00260" name="l00260"></a><span class="lineno">  260</span>      m3680o513(3680.0/513.0),</div>
+<div class="line"><a id="l00261" name="l00261"></a><span class="lineno">  261</span>      m845o4104(845.0/4104.0),</div>
+<div class="line"><a id="l00262" name="l00262"></a><span class="lineno">  262</span>      m8o27(8.0/27.0),</div>
+<div class="line"><a id="l00263" name="l00263"></a><span class="lineno">  263</span>      m3544o2565(3544.0/2565.0),</div>
+<div class="line"><a id="l00264" name="l00264"></a><span class="lineno">  264</span>      m1859o4104(1859.0/4104.0),</div>
+<div class="line"><a id="l00265" name="l00265"></a><span class="lineno">  265</span>      m1o360(1.0/360.0),</div>
+<div class="line"><a id="l00266" name="l00266"></a><span class="lineno">  266</span>      m128o4275(128.0/4275.0),</div>
+<div class="line"><a id="l00267" name="l00267"></a><span class="lineno">  267</span>      m2197o75240(2197.0/75240.0),</div>
+<div class="line"><a id="l00268" name="l00268"></a><span class="lineno">  268</span>      m2o55(2.0/55.0),</div>
+<div class="line"><a id="l00269" name="l00269"></a><span class="lineno">  269</span>      m25o216(25.0/216.0),</div>
+<div class="line"><a id="l00270" name="l00270"></a><span class="lineno">  270</span>      m1408o2565(1408.0/2565.0),</div>
+<div class="line"><a id="l00271" name="l00271"></a><span class="lineno">  271</span>      m2197o4104(2197.0/4104.0)</div>
+<div class="line"><a id="l00272" name="l00272"></a><span class="lineno">  272</span>{</div>
+<div class="line"><a id="l00273" name="l00273"></a><span class="lineno">  273</span>}</div>
 </div>
-<div class="line"><a id="l00251" name="l00251"></a><span class="lineno">  251</span> </div>
-<div class="line"><a id="l00252" name="l00252"></a><span class="lineno">  252</span> </div>
-<div class="line"><a id="l00253" name="l00253"></a><span class="lineno">  253</span><span class="comment">/*</span></div>
-<div class="line"><a id="l00254" name="l00254"></a><span class="lineno">  254</span><span class="comment"> * PUBLIC FUNCTIONS=============================================================</span></div>
-<div class="line"><a id="l00255" name="l00255"></a><span class="lineno">  255</span><span class="comment"> */</span></div>
-<div class="line"><a id="l00256" name="l00256"></a><span class="lineno">  256</span> </div>
-<div class="foldopen" id="foldopen00257" data-start="{" data-end="}">
-<div class="line"><a id="l00257" name="l00257"></a><span class="lineno"><a class="line" href="classRungeKuttaFehlbergIvpOdeSolver.html#abb5d56f31e445202d79e94eee941cbc9">  257</a></span><a class="code hl_function" href="classRungeKuttaFehlbergIvpOdeSolver.html#abb5d56f31e445202d79e94eee941cbc9">RungeKuttaFehlbergIvpOdeSolver::RungeKuttaFehlbergIvpOdeSolver</a>()</div>
-<div class="line"><a id="l00258" name="l00258"></a><span class="lineno">  258</span>    : m1932o2197(1932.0/2197.0), <span class="comment">// you need the .0 s - caused me no end of trouble.</span></div>
-<div class="line"><a id="l00259" name="l00259"></a><span class="lineno">  259</span>      m7200o2197(7200.0/2197.0),</div>
-<div class="line"><a id="l00260" name="l00260"></a><span class="lineno">  260</span>      m7296o2197(7296.0/2197.0),</div>
-<div class="line"><a id="l00261" name="l00261"></a><span class="lineno">  261</span>      m12o13(12.0/13.0),</div>
-<div class="line"><a id="l00262" name="l00262"></a><span class="lineno">  262</span>      m439o216(439.0/216.0),</div>
-<div class="line"><a id="l00263" name="l00263"></a><span class="lineno">  263</span>      m3680o513(3680.0/513.0),</div>
-<div class="line"><a id="l00264" name="l00264"></a><span class="lineno">  264</span>      m845o4104(845.0/4104.0),</div>
-<div class="line"><a id="l00265" name="l00265"></a><span class="lineno">  265</span>      m8o27(8.0/27.0),</div>
-<div class="line"><a id="l00266" name="l00266"></a><span class="lineno">  266</span>      m3544o2565(3544.0/2565.0),</div>
-<div class="line"><a id="l00267" name="l00267"></a><span class="lineno">  267</span>      m1859o4104(1859.0/4104.0),</div>
-<div class="line"><a id="l00268" name="l00268"></a><span class="lineno">  268</span>      m1o360(1.0/360.0),</div>
-<div class="line"><a id="l00269" name="l00269"></a><span class="lineno">  269</span>      m128o4275(128.0/4275.0),</div>
-<div class="line"><a id="l00270" name="l00270"></a><span class="lineno">  270</span>      m2197o75240(2197.0/75240.0),</div>
-<div class="line"><a id="l00271" name="l00271"></a><span class="lineno">  271</span>      m2o55(2.0/55.0),</div>
-<div class="line"><a id="l00272" name="l00272"></a><span class="lineno">  272</span>      m25o216(25.0/216.0),</div>
-<div class="line"><a id="l00273" name="l00273"></a><span class="lineno">  273</span>      m1408o2565(1408.0/2565.0),</div>
-<div class="line"><a id="l00274" name="l00274"></a><span class="lineno">  274</span>      m2197o4104(2197.0/4104.0)</div>
-<div class="line"><a id="l00275" name="l00275"></a><span class="lineno">  275</span>{</div>
-<div class="line"><a id="l00276" name="l00276"></a><span class="lineno">  276</span>}</div>
+<div class="line"><a id="l00274" name="l00274"></a><span class="lineno">  274</span> </div>
+<div class="foldopen" id="foldopen00275" data-start="{" data-end="}">
+<div class="line"><a id="l00275" name="l00275"></a><span class="lineno"><a class="line" href="classRungeKuttaFehlbergIvpOdeSolver.html#a8fea3909d160d282acd78207b18fd5dc">  275</a></span><a class="code hl_class" href="classOdeSolution.html">OdeSolution</a> <a class="code hl_function" href="classRungeKuttaFehlbergIvpOdeSolver.html#a8fea3909d160d282acd78207b18fd5dc">RungeKuttaFehlbergIvpOdeSolver::Solve</a>(<a class="code hl_class" href="classAbstractOdeSystem.html">AbstractOdeSystem</a>* pOdeSystem,</div>
+<div class="line"><a id="l00276" name="l00276"></a><span class="lineno">  276</span>                                                  std::vector&lt;double&gt;&amp; rYValues,</div>
+<div class="line"><a id="l00277" name="l00277"></a><span class="lineno">  277</span>                                                  <span class="keywordtype">double</span> startTime,</div>
+<div class="line"><a id="l00278" name="l00278"></a><span class="lineno">  278</span>                                                  <span class="keywordtype">double</span> endTime,</div>
+<div class="line"><a id="l00279" name="l00279"></a><span class="lineno">  279</span>                                                  <span class="keywordtype">double</span> timeStep,</div>
+<div class="line"><a id="l00280" name="l00280"></a><span class="lineno">  280</span>                                                  <span class="keywordtype">double</span> tolerance)</div>
+<div class="line"><a id="l00281" name="l00281"></a><span class="lineno">  281</span>{</div>
+<div class="line"><a id="l00282" name="l00282"></a><span class="lineno">  282</span>    assert(rYValues.size()==pOdeSystem-&gt;<a class="code hl_function" href="classAbstractUntemplatedParameterisedSystem.html#ae25c8aba0810b57641c02da47e86f654">GetNumberOfStateVariables</a>());</div>
+<div class="line"><a id="l00283" name="l00283"></a><span class="lineno">  283</span>    assert(endTime &gt; startTime);</div>
+<div class="line"><a id="l00284" name="l00284"></a><span class="lineno">  284</span>    assert(timeStep &gt; 0.0);</div>
+<div class="line"><a id="l00285" name="l00285"></a><span class="lineno">  285</span> </div>
+<div class="line"><a id="l00286" name="l00286"></a><span class="lineno">  286</span>    <a class="code hl_variable" href="classAbstractIvpOdeSolver.html#a8605a2e4be1c83bcd232b056e25294bd">mStoppingEventOccurred</a> = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00287" name="l00287"></a><span class="lineno">  287</span>    <span class="keywordflow">if</span> (pOdeSystem-&gt;<a class="code hl_function" href="classAbstractOdeSystem.html#acc78cdac4ab87db6944a7ff2b75d04bc">CalculateStoppingEvent</a>(startTime, rYValues) == <span class="keyword">true</span>)</div>
+<div class="line"><a id="l00288" name="l00288"></a><span class="lineno">  288</span>    {</div>
+<div class="line"><a id="l00289" name="l00289"></a><span class="lineno">  289</span>        <a class="code hl_define" href="Exception_8hpp.html#aa49c727f91093a79c46ee6ecd83548bb">EXCEPTION</a>(<span class="stringliteral">&quot;(Solve with sampling) Stopping event is true for initial condition&quot;</span>);</div>
+<div class="line"><a id="l00290" name="l00290"></a><span class="lineno">  290</span>    }</div>
+<div class="line"><a id="l00291" name="l00291"></a><span class="lineno">  291</span>    <span class="comment">// Allocate working memory</span></div>
+<div class="line"><a id="l00292" name="l00292"></a><span class="lineno">  292</span>    std::vector&lt;double&gt; working_memory(rYValues.size());</div>
+<div class="line"><a id="l00293" name="l00293"></a><span class="lineno">  293</span>    <span class="comment">// And solve...</span></div>
+<div class="line"><a id="l00294" name="l00294"></a><span class="lineno">  294</span>    <a class="code hl_class" href="classOdeSolution.html">OdeSolution</a> solutions;</div>
+<div class="line"><a id="l00295" name="l00295"></a><span class="lineno">  295</span>    <span class="comment">//solutions.SetNumberOfTimeSteps((unsigned)(10.0*(startTime-endTime)/timeStep));</span></div>
+<div class="line"><a id="l00296" name="l00296"></a><span class="lineno">  296</span>    <span class="keywordtype">bool</span> return_solution = <span class="keyword">true</span>;</div>
+<div class="line"><a id="l00297" name="l00297"></a><span class="lineno">  297</span>    <a class="code hl_function" href="classRungeKuttaFehlbergIvpOdeSolver.html#a4bd7fc95c148cdc9d5aeb8dd0395b38e">InternalSolve</a>(solutions, pOdeSystem, rYValues, working_memory, startTime, endTime, timeStep, 1e-5, tolerance, return_solution);</div>
+<div class="line"><a id="l00298" name="l00298"></a><span class="lineno">  298</span>    <span class="keywordflow">return</span> solutions;</div>
+<div class="line"><a id="l00299" name="l00299"></a><span class="lineno">  299</span>}</div>
 </div>
-<div class="line"><a id="l00277" name="l00277"></a><span class="lineno">  277</span> </div>
-<div class="foldopen" id="foldopen00278" data-start="{" data-end="}">
-<div class="line"><a id="l00278" name="l00278"></a><span class="lineno"><a class="line" href="classRungeKuttaFehlbergIvpOdeSolver.html#a8fea3909d160d282acd78207b18fd5dc">  278</a></span><a class="code hl_class" href="classOdeSolution.html">OdeSolution</a> <a class="code hl_function" href="classRungeKuttaFehlbergIvpOdeSolver.html#a8fea3909d160d282acd78207b18fd5dc">RungeKuttaFehlbergIvpOdeSolver::Solve</a>(<a class="code hl_class" href="classAbstractOdeSystem.html">AbstractOdeSystem</a>* pOdeSystem,</div>
-<div class="line"><a id="l00279" name="l00279"></a><span class="lineno">  279</span>                                                  std::vector&lt;double&gt;&amp; rYValues,</div>
-<div class="line"><a id="l00280" name="l00280"></a><span class="lineno">  280</span>                                                  <span class="keywordtype">double</span> startTime,</div>
-<div class="line"><a id="l00281" name="l00281"></a><span class="lineno">  281</span>                                                  <span class="keywordtype">double</span> endTime,</div>
-<div class="line"><a id="l00282" name="l00282"></a><span class="lineno">  282</span>                                                  <span class="keywordtype">double</span> timeStep,</div>
-<div class="line"><a id="l00283" name="l00283"></a><span class="lineno">  283</span>                                                  <span class="keywordtype">double</span> tolerance)</div>
-<div class="line"><a id="l00284" name="l00284"></a><span class="lineno">  284</span>{</div>
-<div class="line"><a id="l00285" name="l00285"></a><span class="lineno">  285</span>    assert(rYValues.size()==pOdeSystem-&gt;<a class="code hl_function" href="classAbstractUntemplatedParameterisedSystem.html#ae25c8aba0810b57641c02da47e86f654">GetNumberOfStateVariables</a>());</div>
-<div class="line"><a id="l00286" name="l00286"></a><span class="lineno">  286</span>    assert(endTime &gt; startTime);</div>
-<div class="line"><a id="l00287" name="l00287"></a><span class="lineno">  287</span>    assert(timeStep &gt; 0.0);</div>
-<div class="line"><a id="l00288" name="l00288"></a><span class="lineno">  288</span> </div>
-<div class="line"><a id="l00289" name="l00289"></a><span class="lineno">  289</span>    <a class="code hl_variable" href="classAbstractIvpOdeSolver.html#a8605a2e4be1c83bcd232b056e25294bd">mStoppingEventOccurred</a> = <span class="keyword">false</span>;</div>
-<div class="line"><a id="l00290" name="l00290"></a><span class="lineno">  290</span>    <span class="keywordflow">if</span> (pOdeSystem-&gt;<a class="code hl_function" href="classAbstractOdeSystem.html#acc78cdac4ab87db6944a7ff2b75d04bc">CalculateStoppingEvent</a>(startTime, rYValues) == <span class="keyword">true</span>)</div>
-<div class="line"><a id="l00291" name="l00291"></a><span class="lineno">  291</span>    {</div>
-<div class="line"><a id="l00292" name="l00292"></a><span class="lineno">  292</span>        <a class="code hl_define" href="Exception_8hpp.html#aa49c727f91093a79c46ee6ecd83548bb">EXCEPTION</a>(<span class="stringliteral">&quot;(Solve with sampling) Stopping event is true for initial condition&quot;</span>);</div>
-<div class="line"><a id="l00293" name="l00293"></a><span class="lineno">  293</span>    }</div>
-<div class="line"><a id="l00294" name="l00294"></a><span class="lineno">  294</span>    <span class="comment">// Allocate working memory</span></div>
-<div class="line"><a id="l00295" name="l00295"></a><span class="lineno">  295</span>    std::vector&lt;double&gt; working_memory(rYValues.size());</div>
-<div class="line"><a id="l00296" name="l00296"></a><span class="lineno">  296</span>    <span class="comment">// And solve...</span></div>
-<div class="line"><a id="l00297" name="l00297"></a><span class="lineno">  297</span>    <a class="code hl_class" href="classOdeSolution.html">OdeSolution</a> solutions;</div>
-<div class="line"><a id="l00298" name="l00298"></a><span class="lineno">  298</span>    <span class="comment">//solutions.SetNumberOfTimeSteps((unsigned)(10.0*(startTime-endTime)/timeStep));</span></div>
-<div class="line"><a id="l00299" name="l00299"></a><span class="lineno">  299</span>    <span class="keywordtype">bool</span> return_solution = <span class="keyword">true</span>;</div>
-<div class="line"><a id="l00300" name="l00300"></a><span class="lineno">  300</span>    <a class="code hl_function" href="classRungeKuttaFehlbergIvpOdeSolver.html#a4bd7fc95c148cdc9d5aeb8dd0395b38e">InternalSolve</a>(solutions, pOdeSystem, rYValues, working_memory, startTime, endTime, timeStep, 1e-5, tolerance, return_solution);</div>
-<div class="line"><a id="l00301" name="l00301"></a><span class="lineno">  301</span>    <span class="keywordflow">return</span> solutions;</div>
-<div class="line"><a id="l00302" name="l00302"></a><span class="lineno">  302</span>}</div>
+<div class="line"><a id="l00300" name="l00300"></a><span class="lineno">  300</span> </div>
+<div class="foldopen" id="foldopen00301" data-start="{" data-end="}">
+<div class="line"><a id="l00301" name="l00301"></a><span class="lineno"><a class="line" href="classRungeKuttaFehlbergIvpOdeSolver.html#aa5541fe07c0da5cb2e5b2be78cd73944">  301</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classRungeKuttaFehlbergIvpOdeSolver.html#a8fea3909d160d282acd78207b18fd5dc">RungeKuttaFehlbergIvpOdeSolver::Solve</a>(<a class="code hl_class" href="classAbstractOdeSystem.html">AbstractOdeSystem</a>* pOdeSystem,</div>
+<div class="line"><a id="l00302" name="l00302"></a><span class="lineno">  302</span>                                           std::vector&lt;double&gt;&amp; rYValues,</div>
+<div class="line"><a id="l00303" name="l00303"></a><span class="lineno">  303</span>                                           <span class="keywordtype">double</span> startTime,</div>
+<div class="line"><a id="l00304" name="l00304"></a><span class="lineno">  304</span>                                           <span class="keywordtype">double</span> endTime,</div>
+<div class="line"><a id="l00305" name="l00305"></a><span class="lineno">  305</span>                                           <span class="keywordtype">double</span> timeStep)</div>
+<div class="line"><a id="l00306" name="l00306"></a><span class="lineno">  306</span>{</div>
+<div class="line"><a id="l00307" name="l00307"></a><span class="lineno">  307</span>    assert(rYValues.size()==pOdeSystem-&gt;<a class="code hl_function" href="classAbstractUntemplatedParameterisedSystem.html#ae25c8aba0810b57641c02da47e86f654">GetNumberOfStateVariables</a>());</div>
+<div class="line"><a id="l00308" name="l00308"></a><span class="lineno">  308</span>    assert(endTime &gt; startTime);</div>
+<div class="line"><a id="l00309" name="l00309"></a><span class="lineno">  309</span>    assert(timeStep &gt; 0.0);</div>
+<div class="line"><a id="l00310" name="l00310"></a><span class="lineno">  310</span> </div>
+<div class="line"><a id="l00311" name="l00311"></a><span class="lineno">  311</span>    <a class="code hl_variable" href="classAbstractIvpOdeSolver.html#a8605a2e4be1c83bcd232b056e25294bd">mStoppingEventOccurred</a> = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00312" name="l00312"></a><span class="lineno">  312</span>    <span class="keywordflow">if</span> (pOdeSystem-&gt;<a class="code hl_function" href="classAbstractOdeSystem.html#acc78cdac4ab87db6944a7ff2b75d04bc">CalculateStoppingEvent</a>(startTime, rYValues) == <span class="keyword">true</span>)</div>
+<div class="line"><a id="l00313" name="l00313"></a><span class="lineno">  313</span>    {</div>
+<div class="line"><a id="l00314" name="l00314"></a><span class="lineno">  314</span>        <a class="code hl_define" href="Exception_8hpp.html#aa49c727f91093a79c46ee6ecd83548bb">EXCEPTION</a>(<span class="stringliteral">&quot;(Solve without sampling) Stopping event is true for initial condition&quot;</span>);</div>
+<div class="line"><a id="l00315" name="l00315"></a><span class="lineno">  315</span>    }</div>
+<div class="line"><a id="l00316" name="l00316"></a><span class="lineno">  316</span>    <span class="comment">// Allocate working memory</span></div>
+<div class="line"><a id="l00317" name="l00317"></a><span class="lineno">  317</span>    std::vector&lt;double&gt; working_memory(rYValues.size());</div>
+<div class="line"><a id="l00318" name="l00318"></a><span class="lineno">  318</span>    <span class="comment">// And solve...</span></div>
+<div class="line"><a id="l00319" name="l00319"></a><span class="lineno">  319</span>    <a class="code hl_class" href="classOdeSolution.html">OdeSolution</a> not_required_solution;</div>
+<div class="line"><a id="l00320" name="l00320"></a><span class="lineno">  320</span>    <span class="keywordtype">bool</span> return_solution = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00321" name="l00321"></a><span class="lineno">  321</span>    <a class="code hl_function" href="classRungeKuttaFehlbergIvpOdeSolver.html#a4bd7fc95c148cdc9d5aeb8dd0395b38e">InternalSolve</a>(not_required_solution, pOdeSystem, rYValues, working_memory, startTime, endTime, timeStep, 1e-4, 1e-5, return_solution);</div>
+<div class="line"><a id="l00322" name="l00322"></a><span class="lineno">  322</span>}</div>
 </div>
-<div class="line"><a id="l00303" name="l00303"></a><span class="lineno">  303</span> </div>
-<div class="foldopen" id="foldopen00304" data-start="{" data-end="}">
-<div class="line"><a id="l00304" name="l00304"></a><span class="lineno"><a class="line" href="classRungeKuttaFehlbergIvpOdeSolver.html#aa5541fe07c0da5cb2e5b2be78cd73944">  304</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classRungeKuttaFehlbergIvpOdeSolver.html#a8fea3909d160d282acd78207b18fd5dc">RungeKuttaFehlbergIvpOdeSolver::Solve</a>(<a class="code hl_class" href="classAbstractOdeSystem.html">AbstractOdeSystem</a>* pOdeSystem,</div>
-<div class="line"><a id="l00305" name="l00305"></a><span class="lineno">  305</span>                                           std::vector&lt;double&gt;&amp; rYValues,</div>
-<div class="line"><a id="l00306" name="l00306"></a><span class="lineno">  306</span>                                           <span class="keywordtype">double</span> startTime,</div>
-<div class="line"><a id="l00307" name="l00307"></a><span class="lineno">  307</span>                                           <span class="keywordtype">double</span> endTime,</div>
-<div class="line"><a id="l00308" name="l00308"></a><span class="lineno">  308</span>                                           <span class="keywordtype">double</span> timeStep)</div>
-<div class="line"><a id="l00309" name="l00309"></a><span class="lineno">  309</span>{</div>
-<div class="line"><a id="l00310" name="l00310"></a><span class="lineno">  310</span>    assert(rYValues.size()==pOdeSystem-&gt;<a class="code hl_function" href="classAbstractUntemplatedParameterisedSystem.html#ae25c8aba0810b57641c02da47e86f654">GetNumberOfStateVariables</a>());</div>
-<div class="line"><a id="l00311" name="l00311"></a><span class="lineno">  311</span>    assert(endTime &gt; startTime);</div>
-<div class="line"><a id="l00312" name="l00312"></a><span class="lineno">  312</span>    assert(timeStep &gt; 0.0);</div>
-<div class="line"><a id="l00313" name="l00313"></a><span class="lineno">  313</span> </div>
-<div class="line"><a id="l00314" name="l00314"></a><span class="lineno">  314</span>    <a class="code hl_variable" href="classAbstractIvpOdeSolver.html#a8605a2e4be1c83bcd232b056e25294bd">mStoppingEventOccurred</a> = <span class="keyword">false</span>;</div>
-<div class="line"><a id="l00315" name="l00315"></a><span class="lineno">  315</span>    <span class="keywordflow">if</span> (pOdeSystem-&gt;<a class="code hl_function" href="classAbstractOdeSystem.html#acc78cdac4ab87db6944a7ff2b75d04bc">CalculateStoppingEvent</a>(startTime, rYValues) == <span class="keyword">true</span>)</div>
-<div class="line"><a id="l00316" name="l00316"></a><span class="lineno">  316</span>    {</div>
-<div class="line"><a id="l00317" name="l00317"></a><span class="lineno">  317</span>        <a class="code hl_define" href="Exception_8hpp.html#aa49c727f91093a79c46ee6ecd83548bb">EXCEPTION</a>(<span class="stringliteral">&quot;(Solve without sampling) Stopping event is true for initial condition&quot;</span>);</div>
-<div class="line"><a id="l00318" name="l00318"></a><span class="lineno">  318</span>    }</div>
-<div class="line"><a id="l00319" name="l00319"></a><span class="lineno">  319</span>    <span class="comment">// Allocate working memory</span></div>
-<div class="line"><a id="l00320" name="l00320"></a><span class="lineno">  320</span>    std::vector&lt;double&gt; working_memory(rYValues.size());</div>
-<div class="line"><a id="l00321" name="l00321"></a><span class="lineno">  321</span>    <span class="comment">// And solve...</span></div>
-<div class="line"><a id="l00322" name="l00322"></a><span class="lineno">  322</span>    <a class="code hl_class" href="classOdeSolution.html">OdeSolution</a> not_required_solution;</div>
-<div class="line"><a id="l00323" name="l00323"></a><span class="lineno">  323</span>    <span class="keywordtype">bool</span> return_solution = <span class="keyword">false</span>;</div>
-<div class="line"><a id="l00324" name="l00324"></a><span class="lineno">  324</span>    <a class="code hl_function" href="classRungeKuttaFehlbergIvpOdeSolver.html#a4bd7fc95c148cdc9d5aeb8dd0395b38e">InternalSolve</a>(not_required_solution, pOdeSystem, rYValues, working_memory, startTime, endTime, timeStep, 1e-4, 1e-5, return_solution);</div>
-<div class="line"><a id="l00325" name="l00325"></a><span class="lineno">  325</span>}</div>
-</div>
-<div class="line"><a id="l00326" name="l00326"></a><span class="lineno">  326</span> </div>
-<div class="line"><a id="l00327" name="l00327"></a><span class="lineno">  327</span> </div>
-<div class="line"><a id="l00328" name="l00328"></a><span class="lineno">  328</span><span class="comment">// Serialization for Boost &gt;= 1.36</span></div>
-<div class="line"><a id="l00329" name="l00329"></a><span class="lineno">  329</span><span class="preprocessor">#include &quot;<a class="code" href="SerializationExportWrapperForCpp_8hpp.html">SerializationExportWrapperForCpp.hpp</a>&quot;</span></div>
-<div class="line"><a id="l00330" name="l00330"></a><span class="lineno">  330</span><a class="code hl_define" href="SerializationExportWrapper_8hpp.html#ace086cfef82d692752842bea698f6e7c">CHASTE_CLASS_EXPORT</a>(<a class="code hl_class" href="classRungeKuttaFehlbergIvpOdeSolver.html">RungeKuttaFehlbergIvpOdeSolver</a>)</div>
+<div class="line"><a id="l00323" name="l00323"></a><span class="lineno">  323</span> </div>
+<div class="line"><a id="l00324" name="l00324"></a><span class="lineno">  324</span> </div>
+<div class="line"><a id="l00325" name="l00325"></a><span class="lineno">  325</span><span class="comment">// Serialization for Boost &gt;= 1.36</span></div>
+<div class="line"><a id="l00326" name="l00326"></a><span class="lineno">  326</span><span class="preprocessor">#include &quot;<a class="code" href="SerializationExportWrapperForCpp_8hpp.html">SerializationExportWrapperForCpp.hpp</a>&quot;</span></div>
+<div class="line"><a id="l00327" name="l00327"></a><span class="lineno">  327</span><a class="code hl_define" href="SerializationExportWrapper_8hpp.html#ace086cfef82d692752842bea698f6e7c">CHASTE_CLASS_EXPORT</a>(<a class="code hl_class" href="classRungeKuttaFehlbergIvpOdeSolver.html">RungeKuttaFehlbergIvpOdeSolver</a>)</div>
 <div class="ttc" id="aException_8hpp_html"><div class="ttname"><a href="Exception_8hpp.html">Exception.hpp</a></div></div>
 <div class="ttc" id="aException_8hpp_html_aa49c727f91093a79c46ee6ecd83548bb"><div class="ttname"><a href="Exception_8hpp.html#aa49c727f91093a79c46ee6ecd83548bb">EXCEPTION</a></div><div class="ttdeci">#define EXCEPTION(message)</div><div class="ttdef"><b>Definition</b> <a href="Exception_8hpp_source.html#l00156">Exception.hpp:156</a></div></div>
 <div class="ttc" id="aSerializationExportWrapperForCpp_8hpp_html"><div class="ttname"><a href="SerializationExportWrapperForCpp_8hpp.html">SerializationExportWrapperForCpp.hpp</a></div></div>
@@ -448,14 +445,14 @@ $(document).ready(function(){initNavTree('RungeKuttaFehlbergIvpOdeSolver_8cpp_so
 <div class="ttc" id="aclassRungeKuttaFehlbergIvpOdeSolver_html_a7e66325f1918d1672a8b01f0b3b0ef6f"><div class="ttname"><a href="classRungeKuttaFehlbergIvpOdeSolver.html#a7e66325f1918d1672a8b01f0b3b0ef6f">RungeKuttaFehlbergIvpOdeSolver::mk6</a></div><div class="ttdeci">std::vector&lt; double &gt; mk6</div><div class="ttdef"><b>Definition</b> <a href="RungeKuttaFehlbergIvpOdeSolver_8hpp_source.html#l00106">RungeKuttaFehlbergIvpOdeSolver.hpp:106</a></div></div>
 <div class="ttc" id="aclassRungeKuttaFehlbergIvpOdeSolver_html_a84ce7031be495b1a58c669a5645506f3"><div class="ttname"><a href="classRungeKuttaFehlbergIvpOdeSolver.html#a84ce7031be495b1a58c669a5645506f3">RungeKuttaFehlbergIvpOdeSolver::m845o4104</a></div><div class="ttdeci">double m845o4104</div><div class="ttdef"><b>Definition</b> <a href="RungeKuttaFehlbergIvpOdeSolver_8hpp_source.html#l00087">RungeKuttaFehlbergIvpOdeSolver.hpp:87</a></div></div>
 <div class="ttc" id="aclassRungeKuttaFehlbergIvpOdeSolver_html_a8aeb21d3bbe5962ac7d399b04c8fff10"><div class="ttname"><a href="classRungeKuttaFehlbergIvpOdeSolver.html#a8aeb21d3bbe5962ac7d399b04c8fff10">RungeKuttaFehlbergIvpOdeSolver::m8o27</a></div><div class="ttdeci">double m8o27</div><div class="ttdef"><b>Definition</b> <a href="RungeKuttaFehlbergIvpOdeSolver_8hpp_source.html#l00088">RungeKuttaFehlbergIvpOdeSolver.hpp:88</a></div></div>
-<div class="ttc" id="aclassRungeKuttaFehlbergIvpOdeSolver_html_a8fea3909d160d282acd78207b18fd5dc"><div class="ttname"><a href="classRungeKuttaFehlbergIvpOdeSolver.html#a8fea3909d160d282acd78207b18fd5dc">RungeKuttaFehlbergIvpOdeSolver::Solve</a></div><div class="ttdeci">OdeSolution Solve(AbstractOdeSystem *pAbstractOdeSystem, std::vector&lt; double &gt; &amp;rYValues, double startTime, double endTime, double timeStep, double ignoredSamplingTime)</div><div class="ttdef"><b>Definition</b> <a href="RungeKuttaFehlbergIvpOdeSolver_8cpp_source.html#l00278">RungeKuttaFehlbergIvpOdeSolver.cpp:278</a></div></div>
+<div class="ttc" id="aclassRungeKuttaFehlbergIvpOdeSolver_html_a8fea3909d160d282acd78207b18fd5dc"><div class="ttname"><a href="classRungeKuttaFehlbergIvpOdeSolver.html#a8fea3909d160d282acd78207b18fd5dc">RungeKuttaFehlbergIvpOdeSolver::Solve</a></div><div class="ttdeci">OdeSolution Solve(AbstractOdeSystem *pAbstractOdeSystem, std::vector&lt; double &gt; &amp;rYValues, double startTime, double endTime, double timeStep, double ignoredSamplingTime)</div><div class="ttdef"><b>Definition</b> <a href="RungeKuttaFehlbergIvpOdeSolver_8cpp_source.html#l00275">RungeKuttaFehlbergIvpOdeSolver.cpp:275</a></div></div>
 <div class="ttc" id="aclassRungeKuttaFehlbergIvpOdeSolver_html_aa50515c903935ae13d2a14c654328aa9"><div class="ttname"><a href="classRungeKuttaFehlbergIvpOdeSolver.html#aa50515c903935ae13d2a14c654328aa9">RungeKuttaFehlbergIvpOdeSolver::myk5</a></div><div class="ttdeci">std::vector&lt; double &gt; myk5</div><div class="ttdef"><b>Definition</b> <a href="RungeKuttaFehlbergIvpOdeSolver_8hpp_source.html#l00110">RungeKuttaFehlbergIvpOdeSolver.hpp:110</a></div></div>
 <div class="ttc" id="aclassRungeKuttaFehlbergIvpOdeSolver_html_aa583aaf9753e30a20ccb73e079f1790c"><div class="ttname"><a href="classRungeKuttaFehlbergIvpOdeSolver.html#aa583aaf9753e30a20ccb73e079f1790c">RungeKuttaFehlbergIvpOdeSolver::mk3</a></div><div class="ttdeci">std::vector&lt; double &gt; mk3</div><div class="ttdef"><b>Definition</b> <a href="RungeKuttaFehlbergIvpOdeSolver_8hpp_source.html#l00103">RungeKuttaFehlbergIvpOdeSolver.hpp:103</a></div></div>
 <div class="ttc" id="aclassRungeKuttaFehlbergIvpOdeSolver_html_aa90968c3999b6ce29c542a5d8fb663c7"><div class="ttname"><a href="classRungeKuttaFehlbergIvpOdeSolver.html#aa90968c3999b6ce29c542a5d8fb663c7">RungeKuttaFehlbergIvpOdeSolver::myk2</a></div><div class="ttdeci">std::vector&lt; double &gt; myk2</div><div class="ttdef"><b>Definition</b> <a href="RungeKuttaFehlbergIvpOdeSolver_8hpp_source.html#l00107">RungeKuttaFehlbergIvpOdeSolver.hpp:107</a></div></div>
 <div class="ttc" id="aclassRungeKuttaFehlbergIvpOdeSolver_html_aabeeb2ad2c8148d10be408c23e0d582f"><div class="ttname"><a href="classRungeKuttaFehlbergIvpOdeSolver.html#aabeeb2ad2c8148d10be408c23e0d582f">RungeKuttaFehlbergIvpOdeSolver::mk4</a></div><div class="ttdeci">std::vector&lt; double &gt; mk4</div><div class="ttdef"><b>Definition</b> <a href="RungeKuttaFehlbergIvpOdeSolver_8hpp_source.html#l00104">RungeKuttaFehlbergIvpOdeSolver.hpp:104</a></div></div>
 <div class="ttc" id="aclassRungeKuttaFehlbergIvpOdeSolver_html_aad219ebe59b8efd2afdf974dc059ac2b"><div class="ttname"><a href="classRungeKuttaFehlbergIvpOdeSolver.html#aad219ebe59b8efd2afdf974dc059ac2b">RungeKuttaFehlbergIvpOdeSolver::m1408o2565</a></div><div class="ttdeci">double m1408o2565</div><div class="ttdef"><b>Definition</b> <a href="RungeKuttaFehlbergIvpOdeSolver_8hpp_source.html#l00096">RungeKuttaFehlbergIvpOdeSolver.hpp:96</a></div></div>
 <div class="ttc" id="aclassRungeKuttaFehlbergIvpOdeSolver_html_aae5746a4a1aeb0fa4cc6373e7aca5264"><div class="ttname"><a href="classRungeKuttaFehlbergIvpOdeSolver.html#aae5746a4a1aeb0fa4cc6373e7aca5264">RungeKuttaFehlbergIvpOdeSolver::m7296o2197</a></div><div class="ttdeci">double m7296o2197</div><div class="ttdef"><b>Definition</b> <a href="RungeKuttaFehlbergIvpOdeSolver_8hpp_source.html#l00083">RungeKuttaFehlbergIvpOdeSolver.hpp:83</a></div></div>
-<div class="ttc" id="aclassRungeKuttaFehlbergIvpOdeSolver_html_abb5d56f31e445202d79e94eee941cbc9"><div class="ttname"><a href="classRungeKuttaFehlbergIvpOdeSolver.html#abb5d56f31e445202d79e94eee941cbc9">RungeKuttaFehlbergIvpOdeSolver::RungeKuttaFehlbergIvpOdeSolver</a></div><div class="ttdeci">RungeKuttaFehlbergIvpOdeSolver()</div><div class="ttdef"><b>Definition</b> <a href="RungeKuttaFehlbergIvpOdeSolver_8cpp_source.html#l00257">RungeKuttaFehlbergIvpOdeSolver.cpp:257</a></div></div>
+<div class="ttc" id="aclassRungeKuttaFehlbergIvpOdeSolver_html_abb5d56f31e445202d79e94eee941cbc9"><div class="ttname"><a href="classRungeKuttaFehlbergIvpOdeSolver.html#abb5d56f31e445202d79e94eee941cbc9">RungeKuttaFehlbergIvpOdeSolver::RungeKuttaFehlbergIvpOdeSolver</a></div><div class="ttdeci">RungeKuttaFehlbergIvpOdeSolver()</div><div class="ttdef"><b>Definition</b> <a href="RungeKuttaFehlbergIvpOdeSolver_8cpp_source.html#l00254">RungeKuttaFehlbergIvpOdeSolver.cpp:254</a></div></div>
 <div class="ttc" id="aclassRungeKuttaFehlbergIvpOdeSolver_html_ada0dd5a87825625c80195839015d8d04"><div class="ttname"><a href="classRungeKuttaFehlbergIvpOdeSolver.html#ada0dd5a87825625c80195839015d8d04">RungeKuttaFehlbergIvpOdeSolver::CalculateNextYValue</a></div><div class="ttdeci">void CalculateNextYValue(AbstractOdeSystem *pAbstractOdeSystem, double timeStep, double time, std::vector&lt; double &gt; &amp;rCurrentYValues, std::vector&lt; double &gt; &amp;rNextYValues)</div><div class="ttdef"><b>Definition</b> <a href="RungeKuttaFehlbergIvpOdeSolver_8cpp_source.html#l00153">RungeKuttaFehlbergIvpOdeSolver.cpp:153</a></div></div>
 <div class="ttc" id="aclassRungeKuttaFehlbergIvpOdeSolver_html_af5c8a225e2e2a40391b41c39941ca0ef"><div class="ttname"><a href="classRungeKuttaFehlbergIvpOdeSolver.html#af5c8a225e2e2a40391b41c39941ca0ef">RungeKuttaFehlbergIvpOdeSolver::m7200o2197</a></div><div class="ttdeci">double m7200o2197</div><div class="ttdef"><b>Definition</b> <a href="RungeKuttaFehlbergIvpOdeSolver_8hpp_source.html#l00082">RungeKuttaFehlbergIvpOdeSolver.hpp:82</a></div></div>
 <div class="ttc" id="aclassRungeKuttaFehlbergIvpOdeSolver_html_af89faee4d042afbbda153b8aaf9ffcb0"><div class="ttname"><a href="classRungeKuttaFehlbergIvpOdeSolver.html#af89faee4d042afbbda153b8aaf9ffcb0">RungeKuttaFehlbergIvpOdeSolver::m439o216</a></div><div class="ttdeci">double m439o216</div><div class="ttdef"><b>Definition</b> <a href="RungeKuttaFehlbergIvpOdeSolver_8hpp_source.html#l00085">RungeKuttaFehlbergIvpOdeSolver.hpp:85</a></div></div>

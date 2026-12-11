@@ -23,7 +23,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="chaste-logo-60x60.jpg"/></td>
   <td id="projectalign">
-   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::1754ac96e9f992a48c39c02086b3712aa391dc19</span>
+   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::8ec4a74771701e3a5f262ebe6e9c6c094ce2a8a7</span>
    </div>
   </td>
  </tr>
@@ -304,7 +304,7 @@ Friends</h2></td></tr>
 class AbstractNonlinearElasticitySolver&lt; DIM &gt;</div><p>Abstract nonlinear elasticity solver. IncompressibleNonlinearElasticityAssembler and CompressibleNonlinearElasticityAssembler inherit from this class.</p>
 <p>The class is both a solver AND a assembler: the AssembleOnElement(), <a class="el" href="classAbstractNonlinearElasticitySolver.html#a072aa5b088eff86b41dcd836bd452f68">AssembleSystem()</a> methods are hardcoded into this class. In principle something like <a class="el" href="classAbstractContinuumMechanicsAssembler.html">AbstractContinuumMechanicsAssembler</a> could have been used as a member variable [that class is used for assembling fluids matrices etc] but nonlinear elasticity is too complex for the that class to be used, as things like stress and stress-derivative need to be computed at the AssembleOnElement level, things like pressure-on-deformed-surface are deformation dependent boundary conditions, etc. * </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00196">196</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00197">197</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a733d95314e910dcb4f05500c1b8a3c1d" name="a733d95314e910dcb4f05500c1b8a3c1d"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a733d95314e910dcb4f05500c1b8a3c1d">&#9670;&#160;</a></span>AbstractNonlinearElasticitySolver()</h2>
@@ -356,9 +356,9 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00812">812</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00813">813</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
-<p class="reference">References <a class="el" href="CommandLineArguments_8cpp_source.html#l00054">CommandLineArguments::Instance()</a>, <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00252">AbstractNonlinearElasticitySolver&lt; DIM &gt;::mChangeOfBasisMatrix</a>, <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00316">AbstractNonlinearElasticitySolver&lt; DIM &gt;::mPetscDirectSolve</a>, <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00238">AbstractNonlinearElasticitySolver&lt; DIM &gt;::mrProblemDefinition</a>, <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00311">AbstractNonlinearElasticitySolver&lt; DIM &gt;::mTakeFullFirstNewtonStep</a>, <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00293">AbstractNonlinearElasticitySolver&lt; DIM &gt;::mUseSnesSolver</a>, and <a class="el" href="CommandLineArguments_8cpp_source.html#l00065">CommandLineArguments::OptionExists()</a>.</p>
+<p class="reference">References <a class="el" href="CommandLineArguments_8cpp_source.html#l00054">CommandLineArguments::Instance()</a>, <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00253">AbstractNonlinearElasticitySolver&lt; DIM &gt;::mChangeOfBasisMatrix</a>, <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00317">AbstractNonlinearElasticitySolver&lt; DIM &gt;::mPetscDirectSolve</a>, <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00239">AbstractNonlinearElasticitySolver&lt; DIM &gt;::mrProblemDefinition</a>, <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00312">AbstractNonlinearElasticitySolver&lt; DIM &gt;::mTakeFullFirstNewtonStep</a>, <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00294">AbstractNonlinearElasticitySolver&lt; DIM &gt;::mUseSnesSolver</a>, and <a class="el" href="CommandLineArguments_8cpp_source.html#l00065">CommandLineArguments::OptionExists()</a>.</p>
 
 </div>
 </div>
@@ -388,7 +388,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <p>Destructor. </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00838">838</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00839">839</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
 </div>
 </div>
@@ -466,7 +466,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00420">420</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00421">421</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
 </div>
 </div>
@@ -514,7 +514,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00991">991</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00992">992</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
 </div>
 </div>
@@ -591,7 +591,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l01164">1164</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l01165">1165</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
 <p class="reference">References <a class="el" href="QuadraticBasisFunction_8cpp_source.html#l00322">QuadraticBasisFunction&lt; ELEMENT_DIM &gt;::ComputeBasisFunctions()</a>, <a class="el" href="AbstractElement_8cpp_source.html#l00141">AbstractElement&lt; ELEMENT_DIM, SPACE_DIM &gt;::GetIndex()</a>, <a class="el" href="AbstractElement_8cpp_source.html#l00109">AbstractElement&lt; ELEMENT_DIM, SPACE_DIM &gt;::GetNodeGlobalIndex()</a>, and <a class="el" href="Exception_8hpp_source.html#l00227">NEVER_REACHED</a>.</p>
 
@@ -670,7 +670,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l01265">1265</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l01266">1266</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
 <p class="reference">References <a class="el" href="Element_8cpp_source.html#l00218">Element&lt; ELEMENT_DIM, SPACE_DIM &gt;::CalculateInterpolationWeights()</a>, <a class="el" href="AbstractTetrahedralElement_8cpp_source.html#l00197">AbstractTetrahedralElement&lt; ELEMENT_DIM, SPACE_DIM &gt;::CalculateNormal()</a>, <a class="el" href="QuadraticBasisFunction_8cpp_source.html#l00322">QuadraticBasisFunction&lt; ELEMENT_DIM &gt;::ComputeBasisFunctions()</a>, <a class="el" href="QuadraticBasisFunction_8cpp_source.html#l00368">QuadraticBasisFunction&lt; ELEMENT_DIM &gt;::ComputeTransformedBasisFunctionDerivatives()</a>, <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00059">Determinant()</a>, <a class="el" href="AbstractElement_8cpp_source.html#l00141">AbstractElement&lt; ELEMENT_DIM, SPACE_DIM &gt;::GetIndex()</a>, <a class="el" href="AbstractElement_8cpp_source.html#l00116">AbstractElement&lt; ELEMENT_DIM, SPACE_DIM &gt;::GetNode()</a>, <a class="el" href="AbstractElement_8cpp_source.html#l00109">AbstractElement&lt; ELEMENT_DIM, SPACE_DIM &gt;::GetNodeGlobalIndex()</a>, <a class="el" href="AbstractElement_8cpp_source.html#l00123">AbstractElement&lt; ELEMENT_DIM, SPACE_DIM &gt;::GetNumNodes()</a>, <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00367">Inverse()</a>, and <a class="el" href="Exception_8hpp_source.html#l00227">NEVER_REACHED</a>.</p>
 
@@ -751,7 +751,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <dl class="section return"><dt>Returns</dt><dd>|r|_2 / length(r), where r is the current residual vector. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l01678">1678</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l01679">1679</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
 </div>
 </div>
@@ -797,7 +797,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l02243">2243</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l02234">2234</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
 <p class="reference">References <a class="el" href="GenericEventHandler_8hpp_source.html#l00133">GenericEventHandler&lt; 7, MechanicsEventHandler &gt;::BeginEvent()</a>, <a class="el" href="GenericEventHandler_8hpp_source.html#l00143">GenericEventHandler&lt; 7, MechanicsEventHandler &gt;::EndEvent()</a>, and <a class="el" href="ReplicatableVector_8cpp_source.html#l00103">ReplicatableVector::GetSize()</a>.</p>
 
@@ -838,7 +838,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l02227">2227</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l02218">2218</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
 <p class="reference">References <a class="el" href="ReplicatableVector_8cpp_source.html#l00103">ReplicatableVector::GetSize()</a>.</p>
 
@@ -878,7 +878,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>residual norm </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l01652">1652</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l01653">1653</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
 </div>
 </div>
@@ -900,7 +900,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <p>Convert the output to Cmgui format (placed in a folder called cmgui in the output directory). Writes the original mesh as solution_0.exnode and the (current) solution as solution_1.exnode. </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00962">962</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00963">963</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
 <p class="reference">References <a class="el" href="Exception_8hpp_source.html#l00156">EXCEPTION</a>, <a class="el" href="CmguiDeformedSolutionsWriter_8cpp_source.html#l00170">CmguiDeformedSolutionsWriter&lt; DIM &gt;::WriteCmguiScript()</a>, <a class="el" href="CmguiDeformedSolutionsWriter_8cpp_source.html#l00139">CmguiDeformedSolutionsWriter&lt; DIM &gt;::WriteDeformationPositions()</a>, and <a class="el" href="CmguiDeformedSolutionsWriter_8cpp_source.html#l00123">CmguiDeformedSolutionsWriter&lt; DIM &gt;::WriteInitialMesh()</a>.</p>
 
@@ -950,7 +950,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00843">843</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00844">844</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
 <p class="reference">References <a class="el" href="PetscMatTools_8cpp_source.html#l00067">PetscMatTools::Finalise()</a>, <a class="el" href="PetscVecTools_8cpp_source.html#l00048">PetscVecTools::Finalise()</a>, and <a class="el" href="PetscMatTools_8cpp_source.html#l00073">PetscMatTools::SwitchWriteMode()</a>.</p>
 
@@ -982,7 +982,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>stress tensor </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l01024">1024</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l01025">1025</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
 <p class="reference">References <a class="el" href="Exception_8hpp_source.html#l00156">EXCEPTION</a>.</p>
 
@@ -1038,7 +1038,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l01066">1066</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l01067">1067</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
 <p class="reference">References <a class="el" href="QuadraticBasisFunction_8cpp_source.html#l00368">QuadraticBasisFunction&lt; ELEMENT_DIM &gt;::ComputeTransformedBasisFunctionDerivatives()</a>, <a class="el" href="AbstractElement_8cpp_source.html#l00141">AbstractElement&lt; ELEMENT_DIM, SPACE_DIM &gt;::GetIndex()</a>, <a class="el" href="AbstractElement_8cpp_source.html#l00109">AbstractElement&lt; ELEMENT_DIM, SPACE_DIM &gt;::GetNodeGlobalIndex()</a>, <a class="el" href="Exception_8hpp_source.html#l00227">NEVER_REACHED</a>, and <a class="el" href="ChastePoint_8cpp_source.html#l00079">ChastePoint&lt; DIM &gt;::rGetLocation()</a>.</p>
 
@@ -1062,7 +1062,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <dl class="section return"><dt>Returns</dt><dd>number of Newton iterations taken in last solve. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l02116">2116</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l02107">2107</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
 </div>
 </div>
@@ -1110,7 +1110,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l02026">2026</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l02024">2024</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
 </div>
 </div>
@@ -1158,7 +1158,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l01878">1878</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l01876">1876</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
 </div>
 </div>
@@ -1180,7 +1180,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <dl class="section return"><dt>Returns</dt><dd>the deformed position. Note: return_value[i](j) = x_j for node i. Just calls <a class="el" href="classAbstractNonlinearElasticitySolver.html#a3384c95aee49de15d5f419c8abe0853a">rGetSpatialSolution()</a>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00893">893</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00894">894</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
 </div>
 </div>
@@ -1212,7 +1212,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 
 <p>Implements <a class="el" href="classAbstractContinuumMechanicsSolver.html#a7193cdb60e0b3c77afdf37e9aa0664c5">AbstractContinuumMechanicsSolver&lt; DIM &gt;</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00878">878</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00879">879</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
 </div>
 </div>
@@ -1241,7 +1241,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00981">981</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00982">982</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
 </div>
 </div>
@@ -1278,9 +1278,9 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00734">734</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00735">735</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
-<p class="reference">References <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00281">AbstractNonlinearElasticitySolver&lt; DIM &gt;::mCurrentTime</a>.</p>
+<p class="reference">References <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00282">AbstractNonlinearElasticitySolver&lt; DIM &gt;::mCurrentTime</a>.</p>
 
 </div>
 </div>
@@ -1318,9 +1318,9 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00656">656</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00657">657</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
-<p class="reference">References <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00325">AbstractNonlinearElasticitySolver&lt; DIM &gt;::mIncludeActiveTension</a>.</p>
+<p class="reference">References <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00326">AbstractNonlinearElasticitySolver&lt; DIM &gt;::mIncludeActiveTension</a>.</p>
 
 </div>
 </div>
@@ -1357,9 +1357,9 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00685">685</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00686">686</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
-<p class="reference">References <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00259">AbstractNonlinearElasticitySolver&lt; DIM &gt;::mKspAbsoluteTol</a>.</p>
+<p class="reference">References <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00260">AbstractNonlinearElasticitySolver&lt; DIM &gt;::mKspAbsoluteTol</a>.</p>
 
 </div>
 </div>
@@ -1396,9 +1396,9 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
   </table>
   </dd>
 </dl>
-<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000223">Todo:</a></b></dt><dd>#2057 Make better choices.. </dd></dl>
+<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000224">Todo:</a></b></dt><dd>#2057 Make better choices.. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l01566">1566</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l01567">1567</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
 <p class="reference">References <a class="el" href="PetscTools_8cpp_source.html#l00091">PetscTools::IsSequential()</a>, and <a class="el" href="PetscTools_8hpp_source.html#l00398">PetscTools::SetOption()</a>.</p>
 
@@ -1439,9 +1439,9 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00704">704</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00705">705</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
-<p class="reference">References <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00311">AbstractNonlinearElasticitySolver&lt; DIM &gt;::mTakeFullFirstNewtonStep</a>.</p>
+<p class="reference">References <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00312">AbstractNonlinearElasticitySolver&lt; DIM &gt;::mTakeFullFirstNewtonStep</a>.</p>
 
 </div>
 </div>
@@ -1489,7 +1489,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00437">437</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00438">438</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
 </div>
 </div>
@@ -1526,9 +1526,9 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00722">722</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00723">723</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
-<p class="reference">References <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00316">AbstractNonlinearElasticitySolver&lt; DIM &gt;::mPetscDirectSolve</a>.</p>
+<p class="reference">References <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00317">AbstractNonlinearElasticitySolver&lt; DIM &gt;::mPetscDirectSolve</a>.</p>
 
 </div>
 </div>
@@ -1565,9 +1565,9 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00674">674</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00675">675</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
-<p class="reference">References <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00266">AbstractNonlinearElasticitySolver&lt; DIM &gt;::mWriteOutputEachNewtonIteration</a>.</p>
+<p class="reference">References <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00267">AbstractNonlinearElasticitySolver&lt; DIM &gt;::mWriteOutputEachNewtonIteration</a>.</p>
 
 </div>
 </div>
@@ -1599,7 +1599,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 <p>For some reason the use of the Jacobian corresponding to the pressure term doesn't help (makes things worse!) if the current guess is not close enough to the solution, and can lead to immediate divergence. It will lead to faster convergence once close enough to the solution. This method contains the logic used to decide whether to include the jacobian for this term or not.</p>
 <p>We only assemble the contribution to the matrix if the last damping value is close enough to 1 (non-snes solver). This will current always return false if the snes solver is being used </p><dl class="section return"><dt>Returns</dt><dd>true if we are assembling pressure-on-deformed-body </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l01243">1243</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l01244">1244</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
 </div>
 </div>
@@ -1628,7 +1628,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l01522">1522</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l01523">1523</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
 </div>
 </div>
@@ -1664,7 +1664,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l02031">2031</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l02029">2029</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
 <p class="reference">References <a class="el" href="Exception_8hpp_source.html#l00156">EXCEPTION</a>.</p>
 
@@ -1696,7 +1696,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <p>Alternative solve method which uses a Petsc SNES solver. Private, user should call <a class="el" href="classAbstractNonlinearElasticitySolver.html#a180e7ca56c39c2fdfd7476b6d549f69b">Solve()</a> </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l02126">2126</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l02117">2117</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
 <p class="reference">References <a class="el" href="PetscTools_8hpp_source.html#l00069">CHASTE_PETSC_NULLPTR</a>, <a class="el" href="PetscTools_8hpp_source.html#l00366">PetscTools::Destroy()</a>, <a class="el" href="Exception_8hpp_source.html#l00156">EXCEPTION</a>, <a class="el" href="PetscVecTools_8cpp_source.html#l00048">PetscVecTools::Finalise()</a>, <a class="el" href="PetscTools_8hpp_source.html#l00084">PETSC_DESTROY_PARAM</a>, and <a class="el" href="PetscTools_8hpp_source.html#l00398">PetscTools::SetOption()</a>.</p>
 
@@ -1729,7 +1729,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 <p>Take one newton step, by solving the linear system -Ju=f, (J the jacobian, f the residual, u the update), and picking s such that a_new = a_old + su (a the current solution) such |f(a)| is the smallest.</p>
 <dl class="section return"><dt>Returns</dt><dd>The current norm of the residual after the newton step. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l01702">1702</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l01703">1703</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
 <p class="reference">References <a class="el" href="GenericEventHandler_8hpp_source.html#l00133">GenericEventHandler&lt; 7, MechanicsEventHandler &gt;::BeginEvent()</a>, <a class="el" href="PetscTools_8hpp_source.html#l00366">PetscTools::Destroy()</a>, <a class="el" href="GenericEventHandler_8hpp_source.html#l00143">GenericEventHandler&lt; 7, MechanicsEventHandler &gt;::EndEvent()</a>, <a class="el" href="Exception_8hpp_source.html#l00156">EXCEPTION</a>, <a class="el" href="PetscTools_8cpp_source.html#l00114">PetscTools::GetMyRank()</a>, <a class="el" href="PetscTools_8hpp_source.html#l00084">PETSC_DESTROY_PARAM</a>, <a class="el" href="Timer_8cpp_source.html#l00070">Timer::PrintAndReset()</a>, and <a class="el" href="Timer_8cpp_source.html#l00044">Timer::Reset()</a>.</p>
 
@@ -1769,7 +1769,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>norm of residual </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l01887">1887</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l01885">1885</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
 <p class="reference">References <a class="el" href="Exception_8hpp_source.html#l00156">EXCEPTION</a>.</p>
 
@@ -1833,7 +1833,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l01688">1688</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l01689">1689</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
 <p class="reference">References <a class="el" href="ReplicatableVector_8cpp_source.html#l00103">ReplicatableVector::GetSize()</a>.</p>
 
@@ -1877,7 +1877,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </dl>
 <p>The final file is [fileName]_[counterToAppend].stress </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00936">936</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00937">937</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
 <p class="reference">References <a class="el" href="Exception_8hpp_source.html#l00156">EXCEPTION</a>, and <a class="el" href="AbstractPerElementWriter_8hpp_source.html#l00149">AbstractPerElementWriter&lt; ELEMENT_DIM, SPACE_DIM, DATA_SIZE &gt;::WriteData()</a>.</p>
 
@@ -1927,7 +1927,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </dl>
 <p>The final file is [fileName]_[counterToAppend].strain </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00899">899</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00900">900</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
 </div>
 </div>
@@ -1954,7 +1954,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00166">166</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00167">167</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
 </div>
 </div>
@@ -1980,7 +1980,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00166">166</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00167">167</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
 </div>
 </div>
@@ -2008,7 +2008,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <p>Boundary stencil size. Note this is just the number of spatial unknowns on the boundary element, because the boundary integral terms (in either compressible or incompressible formulations) (i) do not involve pressure and (ii) do not appear in the pressure equations (the constraint equations). </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00217">217</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00218">218</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
 </div>
 </div>
@@ -2035,7 +2035,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <p>Storage space for a 4th order tensor used in assembling the Jacobian (to avoid repeated memory allocation). </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00271">271</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00272">272</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
 </div>
 </div>
@@ -2062,7 +2062,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <p>If the stresses for each element (averaged over quadrature point stresses) are to be stored, they are stored in this variable. Note to save memory we just don't store the lower half of the stress, as the stress is symmetric, hence this is a vector of 6 (in 3d) variables rather than a 3d matrix. </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00340">340</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00341">341</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
 </div>
 </div>
@@ -2089,7 +2089,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <p>Maximum absolute tolerance for Newton solve. The Newton solver uses the absolute tolerance corresponding to the specified relative tolerance, but has a max and min allowable absolute tolerance. (ie: if max_abs = 1e-7, min_abs = 1e-10, rel=1e-4: then if the norm of the initial_residual (=a) is 1e-2, it will solve with tolerance 1e-7; if a=1e-5, it will solve with tolerance 1e-9; a=1e-9, it will solve with tolerance 1e-10. </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00226">226</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00227">227</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
 </div>
 </div>
@@ -2116,9 +2116,9 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <p>Matrix to be passed to material law, in case the material law is anisotropic and depends on a local coordinate system (eg cardiac problems). Defaults to the identity matrix. The cardiac mechanics solvers override <a class="el" href="classAbstractNonlinearElasticitySolver.html#a532aaa6568b51e77df798db1f010aa87">SetupChangeOfBasisMatrix()</a> which re-sets this for every element and quad point. </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00252">252</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00253">253</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00812">AbstractNonlinearElasticitySolver&lt; DIM &gt;::AbstractNonlinearElasticitySolver()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00813">AbstractNonlinearElasticitySolver&lt; DIM &gt;::AbstractNonlinearElasticitySolver()</a>.</p>
 
 </div>
 </div>
@@ -2145,7 +2145,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <p>Whether the boundary elements of the mesh have been checked for whether the ordering if such that the normals are outward-facing </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00287">287</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00288">288</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
 </div>
 </div>
@@ -2172,9 +2172,9 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <p>This solver is for static problems, however the body force or surface tractions could be a function of time. The user should call <a class="el" href="classAbstractNonlinearElasticitySolver.html#a24d91c3b774e3934b9ce193a18554f00">SetCurrentTime()</a> if this is the case. </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00281">281</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00282">282</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00734">AbstractNonlinearElasticitySolver&lt; DIM &gt;::SetCurrentTime()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00735">AbstractNonlinearElasticitySolver&lt; DIM &gt;::SetCurrentTime()</a>.</p>
 
 </div>
 </div>
@@ -2201,7 +2201,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <p>Whether this is the first Newton iteration or not </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00305">305</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00306">306</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
 </div>
 </div>
@@ -2228,7 +2228,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <p>Minimum absolute tolerance for Newton solve. See documentation for MAX_NEWTON_ABS_TOL. </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00229">229</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00230">230</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
 </div>
 </div>
@@ -2256,9 +2256,9 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 <p>Whether to call <a class="el" href="classAbstractNonlinearElasticitySolver.html#ae0ad6086b45205d3c76978d29854f7ee">AddActiveStressAndStressDerivative()</a> when computing stresses or not.</p>
 <p>Subclasses, such as the cardiac mechanics solvers, may implement the above method to add active contributions to the stress. However, sometimes we might want to switch this off. Defaults to true. </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00325">325</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00326">326</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00656">AbstractNonlinearElasticitySolver&lt; DIM &gt;::SetIncludeActiveTension()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00657">AbstractNonlinearElasticitySolver&lt; DIM &gt;::SetIncludeActiveTension()</a>.</p>
 
 </div>
 </div>
@@ -2285,9 +2285,9 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <p>Absolute tolerance for linear systems. Can be set by calling SetKspAbsoluteTolerances(), but default to -1, in which case a relative tolerance is used. </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00259">259</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00260">260</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00685">AbstractNonlinearElasticitySolver&lt; DIM &gt;::SetKspAbsoluteTolerance()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00686">AbstractNonlinearElasticitySolver&lt; DIM &gt;::SetKspAbsoluteTolerance()</a>.</p>
 
 </div>
 </div>
@@ -2314,7 +2314,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <p>The last damping value used in the current nonlinear (non-snes) solve. If near 1.0, this indicates that the current guess is near the solution. Initialised to 0.0 at the beginning of each nonlinear solve. </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00300">300</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00301">301</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
 </div>
 </div>
@@ -2341,7 +2341,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <p>Number of Newton iterations taken in last solve. </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00274">274</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00275">275</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
 </div>
 </div>
@@ -2368,9 +2368,9 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <p>Get Petsc to do a (almost) direct solve </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00316">316</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00317">317</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00812">AbstractNonlinearElasticitySolver&lt; DIM &gt;::AbstractNonlinearElasticitySolver()</a>, and <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00722">AbstractNonlinearElasticitySolver&lt; DIM &gt;::SetUsePetscDirectSolve()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00813">AbstractNonlinearElasticitySolver&lt; DIM &gt;::AbstractNonlinearElasticitySolver()</a>, and <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00723">AbstractNonlinearElasticitySolver&lt; DIM &gt;::SetUsePetscDirectSolve()</a>.</p>
 
 </div>
 </div>
@@ -2397,7 +2397,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <p>Reference to the matrix 'mLhsSystemMatrix' in the parent class, named as the jacobian, just to make code clearer. </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00244">244</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00245">245</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
 </div>
 </div>
@@ -2424,9 +2424,9 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <p>This class contains all the information about the problem (except the material law): body force, surface tractions, fixed nodes, density </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00238">238</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00239">239</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00812">AbstractNonlinearElasticitySolver&lt; DIM &gt;::AbstractNonlinearElasticitySolver()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00813">AbstractNonlinearElasticitySolver&lt; DIM &gt;::AbstractNonlinearElasticitySolver()</a>.</p>
 
 </div>
 </div>
@@ -2453,7 +2453,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <p>The user may request that the stress for each element (averaged over quadrature point stresses) are saved during the Solve; this bool states this (defaults to false). </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00331">331</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00332">332</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
 </div>
 </div>
@@ -2480,9 +2480,9 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <p>Whether to take a full first Newton step or not - see documentation for <a class="el" href="classAbstractNonlinearElasticitySolver.html#a7a130d208fcc87a0572094ecaf4e2003">SetTakeFullFirstNewtonStep()</a> </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00311">311</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00312">312</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00812">AbstractNonlinearElasticitySolver&lt; DIM &gt;::AbstractNonlinearElasticitySolver()</a>, and <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00704">AbstractNonlinearElasticitySolver&lt; DIM &gt;::SetTakeFullFirstNewtonStep()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00813">AbstractNonlinearElasticitySolver&lt; DIM &gt;::AbstractNonlinearElasticitySolver()</a>, and <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00705">AbstractNonlinearElasticitySolver&lt; DIM &gt;::SetTakeFullFirstNewtonStep()</a>.</p>
 
 </div>
 </div>
@@ -2509,9 +2509,9 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <p>If SetUsingSnesSolver() is called on the problem definition class, or the command line argument "-mech_use_snes" is given the Petsc SNES solver (nonlinear solver) will be used. </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00293">293</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00294">294</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00812">AbstractNonlinearElasticitySolver&lt; DIM &gt;::AbstractNonlinearElasticitySolver()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00813">AbstractNonlinearElasticitySolver&lt; DIM &gt;::AbstractNonlinearElasticitySolver()</a>.</p>
 
 </div>
 </div>
@@ -2538,9 +2538,9 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <p>By default only the initial and final solutions are written. However, we may want to write the solutions after every Newton iteration, in which case the following should be set to true. </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00266">266</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00267">267</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00674">AbstractNonlinearElasticitySolver&lt; DIM &gt;::SetWriteOutputEachNewtonIteration()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00675">AbstractNonlinearElasticitySolver&lt; DIM &gt;::SetWriteOutputEachNewtonIteration()</a>.</p>
 
 </div>
 </div>
@@ -2567,7 +2567,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <p>Relative tolerance for Newton solve. See documentation for MAX_NEWTON_ABS_TOL. </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00232">232</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00233">233</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
 </div>
 </div>
@@ -2594,7 +2594,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <p>Number of nodes per boundary element. </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00211">211</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00212">212</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
 </div>
 </div>
@@ -2621,7 +2621,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <p>Number of nodes per element. </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00208">208</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00209">209</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
 </div>
 </div>
@@ -2648,7 +2648,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 </div><div class="memdoc">
 <p>Number of vertices per element. </p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00205">205</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l00206">206</a> of file <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html">AbstractNonlinearElasticitySolver.hpp</a>.</p>
 
 </div>
 </div>

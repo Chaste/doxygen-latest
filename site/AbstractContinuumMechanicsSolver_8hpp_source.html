@@ -23,7 +23,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="chaste-logo-60x60.jpg"/></td>
   <td id="projectalign">
-   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::1754ac96e9f992a48c39c02086b3712aa391dc19</span>
+   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::8ec4a74771701e3a5f262ebe6e9c6c094ce2a8a7</span>
    </div>
   </td>
  </tr>
@@ -797,40 +797,37 @@ $(document).ready(function(){initNavTree('AbstractContinuumMechanicsSolver_8hpp_
 <div class="line"><a id="l00939" name="l00939"></a><span class="lineno">  939</span>                num_non_zeros_each_row_in_diag[i] = num_non_zeros_each_row[lo+i];</div>
 <div class="line"><a id="l00940" name="l00940"></a><span class="lineno">  940</span>                num_non_zeros_each_row_off_diag[i] = num_non_zeros_each_row[lo+i];</div>
 <div class="line"><a id="l00941" name="l00941"></a><span class="lineno">  941</span>                <span class="comment">// In the on process (&quot;diagonal block&quot;) there cannot be more non-zero columns specified than there are rows</span></div>
-<div class="line"><a id="l00942" name="l00942"></a><span class="lineno">  942</span>                <span class="keywordflow">if</span> (num_non_zeros_each_row_in_diag[i] &gt; local_size)</div>
-<div class="line"><a id="l00943" name="l00943"></a><span class="lineno">  943</span>                {</div>
-<div class="line"><a id="l00944" name="l00944"></a><span class="lineno">  944</span>                    num_non_zeros_each_row_in_diag[i] = local_size;</div>
-<div class="line"><a id="l00945" name="l00945"></a><span class="lineno">  945</span>                }</div>
-<div class="line"><a id="l00946" name="l00946"></a><span class="lineno">  946</span>            }</div>
-<div class="line"><a id="l00947" name="l00947"></a><span class="lineno">  947</span> </div>
-<div class="line"><a id="l00948" name="l00948"></a><span class="lineno">  948</span>            MatSetType(mSystemLhsMatrix, MATMPIAIJ);</div>
-<div class="line"><a id="l00949" name="l00949"></a><span class="lineno">  949</span>            MatSetType(mPreconditionMatrix, MATMPIAIJ);</div>
-<div class="line"><a id="l00950" name="l00950"></a><span class="lineno">  950</span>            MatMPIAIJSetPreallocation(mSystemLhsMatrix,    PETSC_DEFAULT, num_non_zeros_each_row_in_diag, PETSC_DEFAULT, num_non_zeros_each_row_off_diag);</div>
-<div class="line"><a id="l00951" name="l00951"></a><span class="lineno">  951</span>            MatMPIAIJSetPreallocation(mPreconditionMatrix, PETSC_DEFAULT, num_non_zeros_each_row_in_diag, PETSC_DEFAULT, num_non_zeros_each_row_off_diag);</div>
-<div class="line"><a id="l00952" name="l00952"></a><span class="lineno">  952</span>        }</div>
-<div class="line"><a id="l00953" name="l00953"></a><span class="lineno">  953</span> </div>
-<div class="line"><a id="l00954" name="l00954"></a><span class="lineno">  954</span>        MatSetFromOptions(mSystemLhsMatrix);</div>
-<div class="line"><a id="l00955" name="l00955"></a><span class="lineno">  955</span>        MatSetFromOptions(mPreconditionMatrix);</div>
-<div class="line"><a id="l00956" name="l00956"></a><span class="lineno">  956</span><span class="preprocessor">#if (PETSC_VERSION_MAJOR == 3) </span><span class="comment">//PETSc 3.x.x</span></div>
-<div class="line"><a id="l00957" name="l00957"></a><span class="lineno">  957</span>        MatSetOption(mSystemLhsMatrix, MAT_IGNORE_OFF_PROC_ENTRIES, PETSC_TRUE);</div>
-<div class="line"><a id="l00958" name="l00958"></a><span class="lineno">  958</span>        MatSetOption(mPreconditionMatrix, MAT_IGNORE_OFF_PROC_ENTRIES, PETSC_TRUE);</div>
-<div class="line"><a id="l00959" name="l00959"></a><span class="lineno">  959</span><span class="preprocessor">#else</span></div>
-<div class="line"><a id="l00960" name="l00960"></a><span class="lineno">  960</span>        MatSetOption(mSystemLhsMatrix, MAT_IGNORE_OFF_PROC_ENTRIES);</div>
-<div class="line"><a id="l00961" name="l00961"></a><span class="lineno">  961</span>        MatSetOption(mPreconditionMatrix, MAT_IGNORE_OFF_PROC_ENTRIES);</div>
-<div class="line"><a id="l00962" name="l00962"></a><span class="lineno">  962</span><span class="preprocessor">#endif</span></div>
-<div class="line"><a id="l00963" name="l00963"></a><span class="lineno">  963</span> </div>
-<div class="line"><a id="l00964" name="l00964"></a><span class="lineno">  964</span>        <span class="comment">//unsigned total_non_zeros = 0;</span></div>
-<div class="line"><a id="l00965" name="l00965"></a><span class="lineno">  965</span>        <span class="comment">//for (unsigned i=0; i&lt;mNumDofs; i++)</span></div>
-<div class="line"><a id="l00966" name="l00966"></a><span class="lineno">  966</span>        <span class="comment">//{</span></div>
-<div class="line"><a id="l00967" name="l00967"></a><span class="lineno">  967</span>        <span class="comment">//   total_non_zeros += num_non_zeros_each_row[i];</span></div>
-<div class="line"><a id="l00968" name="l00968"></a><span class="lineno">  968</span>        <span class="comment">//}</span></div>
-<div class="line"><a id="l00969" name="l00969"></a><span class="lineno">  969</span>        <span class="comment">//std::cout &lt;&lt; total_non_zeros &lt;&lt; &quot; versus &quot; &lt;&lt; 500*mNumDofs &lt;&lt; &quot;\n&quot; &lt;&lt; std::flush;</span></div>
-<div class="line"><a id="l00970" name="l00970"></a><span class="lineno">  970</span> </div>
-<div class="line"><a id="l00971" name="l00971"></a><span class="lineno">  971</span>        <span class="keyword">delete</span> [] num_non_zeros_each_row;</div>
-<div class="line"><a id="l00972" name="l00972"></a><span class="lineno">  972</span>    }</div>
-<div class="line"><a id="l00973" name="l00973"></a><span class="lineno">  973</span>}</div>
+<div class="line"><a id="l00942" name="l00942"></a><span class="lineno">  942</span>                num_non_zeros_each_row_in_diag[i] = std::min(num_non_zeros_each_row_in_diag[i], <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(local_size));</div>
+<div class="line"><a id="l00943" name="l00943"></a><span class="lineno">  943</span>            }</div>
+<div class="line"><a id="l00944" name="l00944"></a><span class="lineno">  944</span> </div>
+<div class="line"><a id="l00945" name="l00945"></a><span class="lineno">  945</span>            MatSetType(mSystemLhsMatrix, MATMPIAIJ);</div>
+<div class="line"><a id="l00946" name="l00946"></a><span class="lineno">  946</span>            MatSetType(mPreconditionMatrix, MATMPIAIJ);</div>
+<div class="line"><a id="l00947" name="l00947"></a><span class="lineno">  947</span>            MatMPIAIJSetPreallocation(mSystemLhsMatrix,    PETSC_DEFAULT, num_non_zeros_each_row_in_diag, PETSC_DEFAULT, num_non_zeros_each_row_off_diag);</div>
+<div class="line"><a id="l00948" name="l00948"></a><span class="lineno">  948</span>            MatMPIAIJSetPreallocation(mPreconditionMatrix, PETSC_DEFAULT, num_non_zeros_each_row_in_diag, PETSC_DEFAULT, num_non_zeros_each_row_off_diag);</div>
+<div class="line"><a id="l00949" name="l00949"></a><span class="lineno">  949</span>        }</div>
+<div class="line"><a id="l00950" name="l00950"></a><span class="lineno">  950</span> </div>
+<div class="line"><a id="l00951" name="l00951"></a><span class="lineno">  951</span>        MatSetFromOptions(mSystemLhsMatrix);</div>
+<div class="line"><a id="l00952" name="l00952"></a><span class="lineno">  952</span>        MatSetFromOptions(mPreconditionMatrix);</div>
+<div class="line"><a id="l00953" name="l00953"></a><span class="lineno">  953</span><span class="preprocessor">#if (PETSC_VERSION_MAJOR == 3) </span><span class="comment">//PETSc 3.x.x</span></div>
+<div class="line"><a id="l00954" name="l00954"></a><span class="lineno">  954</span>        MatSetOption(mSystemLhsMatrix, MAT_IGNORE_OFF_PROC_ENTRIES, PETSC_TRUE);</div>
+<div class="line"><a id="l00955" name="l00955"></a><span class="lineno">  955</span>        MatSetOption(mPreconditionMatrix, MAT_IGNORE_OFF_PROC_ENTRIES, PETSC_TRUE);</div>
+<div class="line"><a id="l00956" name="l00956"></a><span class="lineno">  956</span><span class="preprocessor">#else</span></div>
+<div class="line"><a id="l00957" name="l00957"></a><span class="lineno">  957</span>        MatSetOption(mSystemLhsMatrix, MAT_IGNORE_OFF_PROC_ENTRIES);</div>
+<div class="line"><a id="l00958" name="l00958"></a><span class="lineno">  958</span>        MatSetOption(mPreconditionMatrix, MAT_IGNORE_OFF_PROC_ENTRIES);</div>
+<div class="line"><a id="l00959" name="l00959"></a><span class="lineno">  959</span><span class="preprocessor">#endif</span></div>
+<div class="line"><a id="l00960" name="l00960"></a><span class="lineno">  960</span> </div>
+<div class="line"><a id="l00961" name="l00961"></a><span class="lineno">  961</span>        <span class="comment">//unsigned total_non_zeros = 0;</span></div>
+<div class="line"><a id="l00962" name="l00962"></a><span class="lineno">  962</span>        <span class="comment">//for (unsigned i=0; i&lt;mNumDofs; i++)</span></div>
+<div class="line"><a id="l00963" name="l00963"></a><span class="lineno">  963</span>        <span class="comment">//{</span></div>
+<div class="line"><a id="l00964" name="l00964"></a><span class="lineno">  964</span>        <span class="comment">//   total_non_zeros += num_non_zeros_each_row[i];</span></div>
+<div class="line"><a id="l00965" name="l00965"></a><span class="lineno">  965</span>        <span class="comment">//}</span></div>
+<div class="line"><a id="l00966" name="l00966"></a><span class="lineno">  966</span>        <span class="comment">//std::cout &lt;&lt; total_non_zeros &lt;&lt; &quot; versus &quot; &lt;&lt; 500*mNumDofs &lt;&lt; &quot;\n&quot; &lt;&lt; std::flush;</span></div>
+<div class="line"><a id="l00967" name="l00967"></a><span class="lineno">  967</span> </div>
+<div class="line"><a id="l00968" name="l00968"></a><span class="lineno">  968</span>        <span class="keyword">delete</span> [] num_non_zeros_each_row;</div>
+<div class="line"><a id="l00969" name="l00969"></a><span class="lineno">  969</span>    }</div>
+<div class="line"><a id="l00970" name="l00970"></a><span class="lineno">  970</span>}</div>
 </div>
-<div class="line"><a id="l00974" name="l00974"></a><span class="lineno">  974</span><span class="preprocessor">#endif </span><span class="comment">// ABSTRACTCONTINUUMMECHANICSSOLVER_HPP_</span></div>
+<div class="line"><a id="l00971" name="l00971"></a><span class="lineno">  971</span><span class="preprocessor">#endif </span><span class="comment">// ABSTRACTCONTINUUMMECHANICSSOLVER_HPP_</span></div>
 <div class="ttc" id="aException_8hpp_html_aa49c727f91093a79c46ee6ecd83548bb"><div class="ttname"><a href="Exception_8hpp.html#aa49c727f91093a79c46ee6ecd83548bb">EXCEPTION</a></div><div class="ttdeci">#define EXCEPTION(message)</div><div class="ttdef"><b>Definition</b> <a href="Exception_8hpp_source.html#l00156">Exception.hpp:156</a></div></div>
 <div class="ttc" id="aPetscTools_8hpp_html"><div class="ttname"><a href="PetscTools_8hpp.html">PetscTools.hpp</a></div></div>
 <div class="ttc" id="aclassAbstractContinuumMechanicsSolver_html"><div class="ttname"><a href="classAbstractContinuumMechanicsSolver.html">AbstractContinuumMechanicsSolver</a></div><div class="ttdef"><b>Definition</b> <a href="AbstractContinuumMechanicsSolver_8hpp_source.html#l00089">AbstractContinuumMechanicsSolver.hpp:90</a></div></div>

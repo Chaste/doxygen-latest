@@ -23,7 +23,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="chaste-logo-60x60.jpg"/></td>
   <td id="projectalign">
-   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::1754ac96e9f992a48c39c02086b3712aa391dc19</span>
+   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::8ec4a74771701e3a5f262ebe6e9c6c094ce2a8a7</span>
    </div>
   </td>
  </tr>
@@ -104,45 +104,45 @@ $(document).ready(function(){initNavTree('TargetAreaLinearGrowthModifier_8cpp_so
 <div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span><span class="comment">*/</span></div>
 <div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span> </div>
 <div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span><span class="preprocessor">#include &quot;TargetAreaLinearGrowthModifier.hpp&quot;</span></div>
-<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span><span class="preprocessor">#include &quot;ApoptoticCellProperty.hpp&quot;</span></div>
-<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span><span class="preprocessor">#include &quot;DifferentiatedCellProliferativeType.hpp&quot;</span></div>
-<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span><span class="preprocessor">#include &quot;AbstractPhaseBasedCellCycleModel.hpp&quot;</span></div>
-<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span> </div>
-<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span><span class="keyword">template</span>&lt;<span class="keywordtype">unsigned</span> DIM&gt;</div>
-<div class="foldopen" id="foldopen00042" data-start="{" data-end="}">
-<div class="line"><a id="l00042" name="l00042"></a><span class="lineno"><a class="line" href="classTargetAreaLinearGrowthModifier.html#a0ba290e992fe15c254183ee03d30ab0f">   42</a></span><a class="code hl_function" href="classTargetAreaLinearGrowthModifier.html#a0ba290e992fe15c254183ee03d30ab0f">TargetAreaLinearGrowthModifier&lt;DIM&gt;::TargetAreaLinearGrowthModifier</a>()</div>
-<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>    : <a class="code hl_class" href="classAbstractTargetAreaModifier.html">AbstractTargetAreaModifier</a>&lt;DIM&gt;(),</div>
-<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>      mAgeToStartGrowing(<a class="code hl_variable" href="Exception_8hpp.html#a1cf6508cb7890768fd71b5b8ce870be9">DOUBLE_UNSET</a>),</div>
-<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>      mGrowthRate(<a class="code hl_variable" href="Exception_8hpp.html#a1cf6508cb7890768fd71b5b8ce870be9">DOUBLE_UNSET</a>)</div>
-<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>{</div>
-<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>}</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span> </div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span><span class="preprocessor">#include &lt;algorithm&gt;</span></div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span> </div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span><span class="preprocessor">#include &quot;AbstractPhaseBasedCellCycleModel.hpp&quot;</span></div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span><span class="preprocessor">#include &quot;ApoptoticCellProperty.hpp&quot;</span></div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span><span class="preprocessor">#include &quot;DifferentiatedCellProliferativeType.hpp&quot;</span></div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span> </div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span><span class="keyword">template</span>&lt;<span class="keywordtype">unsigned</span> DIM&gt;</div>
+<div class="foldopen" id="foldopen00045" data-start="{" data-end="}">
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno"><a class="line" href="classTargetAreaLinearGrowthModifier.html#a0ba290e992fe15c254183ee03d30ab0f">   45</a></span><a class="code hl_function" href="classTargetAreaLinearGrowthModifier.html#a0ba290e992fe15c254183ee03d30ab0f">TargetAreaLinearGrowthModifier&lt;DIM&gt;::TargetAreaLinearGrowthModifier</a>()</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>    : <a class="code hl_class" href="classAbstractTargetAreaModifier.html">AbstractTargetAreaModifier</a>&lt;DIM&gt;(),</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>      mAgeToStartGrowing(<a class="code hl_variable" href="Exception_8hpp.html#a1cf6508cb7890768fd71b5b8ce870be9">DOUBLE_UNSET</a>),</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>      mGrowthRate(<a class="code hl_variable" href="Exception_8hpp.html#a1cf6508cb7890768fd71b5b8ce870be9">DOUBLE_UNSET</a>)</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>{</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>}</div>
 </div>
-<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span> </div>
-<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span><span class="keyword">template</span>&lt;<span class="keywordtype">unsigned</span> DIM&gt;</div>
-<div class="foldopen" id="foldopen00050" data-start="{" data-end="}">
-<div class="line"><a id="l00050" name="l00050"></a><span class="lineno"><a class="line" href="classTargetAreaLinearGrowthModifier.html#a03663d4e717c150688f882a2558bdf3b">   50</a></span><a class="code hl_function" href="classTargetAreaLinearGrowthModifier.html#a03663d4e717c150688f882a2558bdf3b">TargetAreaLinearGrowthModifier&lt;DIM&gt;::~TargetAreaLinearGrowthModifier</a>()</div>
-<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>{</div>
-<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>}</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span> </div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span><span class="keyword">template</span>&lt;<span class="keywordtype">unsigned</span> DIM&gt;</div>
+<div class="foldopen" id="foldopen00053" data-start="{" data-end="}">
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno"><a class="line" href="classTargetAreaLinearGrowthModifier.html#a03663d4e717c150688f882a2558bdf3b">   53</a></span><a class="code hl_function" href="classTargetAreaLinearGrowthModifier.html#a03663d4e717c150688f882a2558bdf3b">TargetAreaLinearGrowthModifier&lt;DIM&gt;::~TargetAreaLinearGrowthModifier</a>()</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>{</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>}</div>
 </div>
-<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span> </div>
-<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span><span class="keyword">template</span>&lt;<span class="keywordtype">unsigned</span> DIM&gt;</div>
-<div class="foldopen" id="foldopen00055" data-start="{" data-end="}">
-<div class="line"><a id="l00055" name="l00055"></a><span class="lineno"><a class="line" href="classTargetAreaLinearGrowthModifier.html#a31715cc793bfe73d19a4e7b4bdd1ece6">   55</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classTargetAreaLinearGrowthModifier.html#a31715cc793bfe73d19a4e7b4bdd1ece6">TargetAreaLinearGrowthModifier&lt;DIM&gt;::UpdateTargetAreaOfCell</a>(CellPtr pCell)</div>
-<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>{</div>
-<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>    <span class="comment">// Get target area A of a healthy cell in S, G2 or M phase</span></div>
-<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>    <span class="keywordtype">double</span> cell_target_area = this-&gt;mReferenceTargetArea;</div>
-<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span> </div>
-<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>    <span class="comment">// The target area of an apoptotic cell decreases linearly to zero</span></div>
-<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>    <span class="keywordflow">if</span> (pCell-&gt;HasCellProperty&lt;<a class="code hl_class" href="classApoptoticCellProperty.html">ApoptoticCellProperty</a>&gt;())</div>
-<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>    {</div>
-<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>        <span class="keywordtype">double</span> time_spent_apoptotic = <a class="code hl_function" href="classSimulationTime.html#ad98b0e76af7583ac1bd8935512aed8f6">SimulationTime::Instance</a>()-&gt;<a class="code hl_function" href="classSimulationTime.html#a4261f2fa497493318b9101a82f7d7fd6">GetTime</a>() - pCell-&gt;GetStartOfApoptosisTime();</div>
-<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>        cell_target_area = cell_target_area - 0.5*cell_target_area/(pCell-&gt;GetApoptosisTime())*time_spent_apoptotic;</div>
-<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span> </div>
-<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>        <span class="comment">// Don&#39;t allow a negative target area</span></div>
-<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>        <span class="keywordflow">if</span> (cell_target_area &lt; 0)</div>
-<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>        {</div>
-<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>            cell_target_area = 0;</div>
-<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>        }</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span> </div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span><span class="keyword">template</span>&lt;<span class="keywordtype">unsigned</span> DIM&gt;</div>
+<div class="foldopen" id="foldopen00058" data-start="{" data-end="}">
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno"><a class="line" href="classTargetAreaLinearGrowthModifier.html#a31715cc793bfe73d19a4e7b4bdd1ece6">   58</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classTargetAreaLinearGrowthModifier.html#a31715cc793bfe73d19a4e7b4bdd1ece6">TargetAreaLinearGrowthModifier&lt;DIM&gt;::UpdateTargetAreaOfCell</a>(CellPtr pCell)</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>{</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>    <span class="comment">// Get target area A of a healthy cell in S, G2 or M phase</span></div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>    <span class="keywordtype">double</span> cell_target_area = this-&gt;mReferenceTargetArea;</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span> </div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>    <span class="comment">// The target area of an apoptotic cell decreases linearly to zero</span></div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>    <span class="keywordflow">if</span> (pCell-&gt;HasCellProperty&lt;<a class="code hl_class" href="classApoptoticCellProperty.html">ApoptoticCellProperty</a>&gt;())</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>    {</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>        <span class="keywordtype">double</span> time_spent_apoptotic = <a class="code hl_function" href="classSimulationTime.html#ad98b0e76af7583ac1bd8935512aed8f6">SimulationTime::Instance</a>()-&gt;<a class="code hl_function" href="classSimulationTime.html#a4261f2fa497493318b9101a82f7d7fd6">GetTime</a>() - pCell-&gt;GetStartOfApoptosisTime();</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>        cell_target_area = cell_target_area - 0.5*cell_target_area/(pCell-&gt;GetApoptosisTime())*time_spent_apoptotic;</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span> </div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>        <span class="comment">// Don&#39;t allow a negative target area</span></div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>        cell_target_area = std::max(cell_target_area, 0.0);</div>
 <div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>    }</div>
 <div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>    <span class="keywordflow">else</span></div>
 <div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>    {</div>
@@ -269,11 +269,11 @@ $(document).ready(function(){initNavTree('TargetAreaLinearGrowthModifier_8cpp_so
 <div class="ttc" id="aclassSimulationTime_html_ad98b0e76af7583ac1bd8935512aed8f6"><div class="ttname"><a href="classSimulationTime.html#ad98b0e76af7583ac1bd8935512aed8f6">SimulationTime::Instance</a></div><div class="ttdeci">static SimulationTime * Instance()</div><div class="ttdef"><b>Definition</b> <a href="SimulationTime_8cpp_source.html#l00046">SimulationTime.cpp:46</a></div></div>
 <div class="ttc" id="aclassTargetAreaLinearGrowthModifier_html"><div class="ttname"><a href="classTargetAreaLinearGrowthModifier.html">TargetAreaLinearGrowthModifier</a></div><div class="ttdef"><b>Definition</b> <a href="TargetAreaLinearGrowthModifier_8hpp_source.html#l00068">TargetAreaLinearGrowthModifier.hpp:69</a></div></div>
 <div class="ttc" id="aclassTargetAreaLinearGrowthModifier_html_a0023c261a1cdad70c7e41430f8e88561"><div class="ttname"><a href="classTargetAreaLinearGrowthModifier.html#a0023c261a1cdad70c7e41430f8e88561">TargetAreaLinearGrowthModifier::GetAgeToStartGrowing</a></div><div class="ttdeci">double GetAgeToStartGrowing()</div><div class="ttdef"><b>Definition</b> <a href="TargetAreaLinearGrowthModifier_8cpp_source.html#l00134">TargetAreaLinearGrowthModifier.cpp:134</a></div></div>
-<div class="ttc" id="aclassTargetAreaLinearGrowthModifier_html_a03663d4e717c150688f882a2558bdf3b"><div class="ttname"><a href="classTargetAreaLinearGrowthModifier.html#a03663d4e717c150688f882a2558bdf3b">TargetAreaLinearGrowthModifier::~TargetAreaLinearGrowthModifier</a></div><div class="ttdeci">virtual ~TargetAreaLinearGrowthModifier()</div><div class="ttdef"><b>Definition</b> <a href="TargetAreaLinearGrowthModifier_8cpp_source.html#l00050">TargetAreaLinearGrowthModifier.cpp:50</a></div></div>
+<div class="ttc" id="aclassTargetAreaLinearGrowthModifier_html_a03663d4e717c150688f882a2558bdf3b"><div class="ttname"><a href="classTargetAreaLinearGrowthModifier.html#a03663d4e717c150688f882a2558bdf3b">TargetAreaLinearGrowthModifier::~TargetAreaLinearGrowthModifier</a></div><div class="ttdeci">virtual ~TargetAreaLinearGrowthModifier()</div><div class="ttdef"><b>Definition</b> <a href="TargetAreaLinearGrowthModifier_8cpp_source.html#l00053">TargetAreaLinearGrowthModifier.cpp:53</a></div></div>
 <div class="ttc" id="aclassTargetAreaLinearGrowthModifier_html_a0af512f14c3e7d35230c574f35a4d110"><div class="ttname"><a href="classTargetAreaLinearGrowthModifier.html#a0af512f14c3e7d35230c574f35a4d110">TargetAreaLinearGrowthModifier::OutputSimulationModifierParameters</a></div><div class="ttdeci">void OutputSimulationModifierParameters(out_stream &amp;rParamsFile)</div><div class="ttdef"><b>Definition</b> <a href="TargetAreaLinearGrowthModifier_8cpp_source.html#l00160">TargetAreaLinearGrowthModifier.cpp:160</a></div></div>
-<div class="ttc" id="aclassTargetAreaLinearGrowthModifier_html_a0ba290e992fe15c254183ee03d30ab0f"><div class="ttname"><a href="classTargetAreaLinearGrowthModifier.html#a0ba290e992fe15c254183ee03d30ab0f">TargetAreaLinearGrowthModifier::TargetAreaLinearGrowthModifier</a></div><div class="ttdeci">TargetAreaLinearGrowthModifier()</div><div class="ttdef"><b>Definition</b> <a href="TargetAreaLinearGrowthModifier_8cpp_source.html#l00042">TargetAreaLinearGrowthModifier.cpp:42</a></div></div>
+<div class="ttc" id="aclassTargetAreaLinearGrowthModifier_html_a0ba290e992fe15c254183ee03d30ab0f"><div class="ttname"><a href="classTargetAreaLinearGrowthModifier.html#a0ba290e992fe15c254183ee03d30ab0f">TargetAreaLinearGrowthModifier::TargetAreaLinearGrowthModifier</a></div><div class="ttdeci">TargetAreaLinearGrowthModifier()</div><div class="ttdef"><b>Definition</b> <a href="TargetAreaLinearGrowthModifier_8cpp_source.html#l00045">TargetAreaLinearGrowthModifier.cpp:45</a></div></div>
 <div class="ttc" id="aclassTargetAreaLinearGrowthModifier_html_a1d66defbaaed322e7ced816c8ceaaa8d"><div class="ttname"><a href="classTargetAreaLinearGrowthModifier.html#a1d66defbaaed322e7ced816c8ceaaa8d">TargetAreaLinearGrowthModifier::SetAgeToStartGrowing</a></div><div class="ttdeci">void SetAgeToStartGrowing(double ageToStartGrowing)</div><div class="ttdef"><b>Definition</b> <a href="TargetAreaLinearGrowthModifier_8cpp_source.html#l00140">TargetAreaLinearGrowthModifier.cpp:140</a></div></div>
-<div class="ttc" id="aclassTargetAreaLinearGrowthModifier_html_a31715cc793bfe73d19a4e7b4bdd1ece6"><div class="ttname"><a href="classTargetAreaLinearGrowthModifier.html#a31715cc793bfe73d19a4e7b4bdd1ece6">TargetAreaLinearGrowthModifier::UpdateTargetAreaOfCell</a></div><div class="ttdeci">void UpdateTargetAreaOfCell(const CellPtr pCell)</div><div class="ttdef"><b>Definition</b> <a href="TargetAreaLinearGrowthModifier_8cpp_source.html#l00055">TargetAreaLinearGrowthModifier.cpp:55</a></div></div>
+<div class="ttc" id="aclassTargetAreaLinearGrowthModifier_html_a31715cc793bfe73d19a4e7b4bdd1ece6"><div class="ttname"><a href="classTargetAreaLinearGrowthModifier.html#a31715cc793bfe73d19a4e7b4bdd1ece6">TargetAreaLinearGrowthModifier::UpdateTargetAreaOfCell</a></div><div class="ttdeci">void UpdateTargetAreaOfCell(const CellPtr pCell)</div><div class="ttdef"><b>Definition</b> <a href="TargetAreaLinearGrowthModifier_8cpp_source.html#l00058">TargetAreaLinearGrowthModifier.cpp:58</a></div></div>
 <div class="ttc" id="aclassTargetAreaLinearGrowthModifier_html_a477d361e2464afa86a095a09acc7aaae"><div class="ttname"><a href="classTargetAreaLinearGrowthModifier.html#a477d361e2464afa86a095a09acc7aaae">TargetAreaLinearGrowthModifier::GetGrowthRate</a></div><div class="ttdeci">double GetGrowthRate()</div><div class="ttdef"><b>Definition</b> <a href="TargetAreaLinearGrowthModifier_8cpp_source.html#l00147">TargetAreaLinearGrowthModifier.cpp:147</a></div></div>
 <div class="ttc" id="aclassTargetAreaLinearGrowthModifier_html_ab8044aaa981aecad1d91961b274f7429"><div class="ttname"><a href="classTargetAreaLinearGrowthModifier.html#ab8044aaa981aecad1d91961b274f7429">TargetAreaLinearGrowthModifier::SetGrowthRate</a></div><div class="ttdeci">void SetGrowthRate(double growthRate)</div><div class="ttdef"><b>Definition</b> <a href="TargetAreaLinearGrowthModifier_8cpp_source.html#l00153">TargetAreaLinearGrowthModifier.cpp:153</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
