@@ -1,5 +1,7 @@
 var NAVTREEINDEX38 =
 {
+"classPlaneStimulusCellFactory.html#aa1c0bc08689a1820237e1d119ad1a553":[1,0,535,0],
+"classPlaneStimulusCellFactory.html#af737b3ff5437adb89711bbb9402b73a9":[1,0,535,2],
 "classPoleZeroMaterialLaw.html":[1,0,536],
 "classPoleZeroMaterialLaw.html#a1bed0808885c8128bdee48ebc0c70490":[1,0,536,6],
 "classPoleZeroMaterialLaw.html#a2cc31dabb61dca1b2c647ac78882c36c":[1,0,536,4],
@@ -247,7 +249,5 @@ var NAVTREEINDEX38 =
 "classPseudoEcgCalculator.html#acc67cb6c862ecc81b96066f68dbc4573":[1,0,550,12],
 "classPseudoEcgCalculator.html#adb53eb1fb6ab634edfa37d01643262b2":[1,0,550,9],
 "classPseudoEcgCalculator.html#ade4785423377d0e7cbdc47f822e3fb75":[1,0,550,7],
-"classPurkinjeVentricularJunctionStimulus.html":[1,0,551],
-"classPurkinjeVentricularJunctionStimulus.html#a1b798951d966aea7ed18812c0ce5bb59":[1,0,551,0],
-"classPurkinjeVentricularJunctionStimulus.html#a2397da0e27efacfcd571493a01ba3d92":[1,0,551,6]
+"classPurkinjeVentricularJunctionStimulus.html":[1,0,551]
 };

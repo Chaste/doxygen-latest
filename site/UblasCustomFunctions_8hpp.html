@@ -23,7 +23,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="chaste-logo-60x60.jpg"/></td>
   <td id="projectalign">
-   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::8e2524c725a7e642dcb7da75a9346f25d41cf044</span>
+   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::9146d0044395efd1a5a6dab6ca4230981e096ee6</span>
    </div>
   </td>
  </tr>
@@ -65,7 +65,9 @@ $(document).ready(function(){initNavTree('UblasCustomFunctions_8hpp.html',''); i
   <div class="headertitle"><div class="title">UblasCustomFunctions.hpp File Reference</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><code>#include &quot;<a class="el" href="UblasIncludes_8hpp_source.html">UblasIncludes.hpp</a>&quot;</code><br />
+<div class="textblock"><code>#include &lt;algorithm&gt;</code><br />
+<code>#include &lt;cstddef&gt;</code><br />
+<code>#include &quot;<a class="el" href="UblasIncludes_8hpp_source.html">UblasIncludes.hpp</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="Exception_8hpp_source.html">Exception.hpp</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="MathsCustomFunctions_8hpp_source.html">MathsCustomFunctions.hpp</a>&quot;</code><br />
 </div><div class="textblock"><div id="dynsection-0" onclick="return toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;">
@@ -73,14 +75,14 @@ $(document).ready(function(){initNavTree('UblasCustomFunctions_8hpp.html',''); i
 <div id="dynsection-0-summary" class="dynsummary" style="display:block;">
 </div>
 <div id="dynsection-0-content" class="dyncontent" style="display:none;">
-<div class="center"><iframe scrolling="no" frameborder="0" src="UblasCustomFunctions_8hpp__incl.svg" width="1802" height="375"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="UblasCustomFunctions_8hpp__incl.svg" width="1843" height="375"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 </div><div class="textblock"><div id="dynsection-1" onclick="return toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;">
   <img id="dynsection-1-trigger" src="closed.png" alt="+"/> This graph shows which files directly or indirectly include this file:</div>
 <div id="dynsection-1-summary" class="dynsummary" style="display:block;">
 </div>
 <div id="dynsection-1-content" class="dyncontent" style="display:none;">
-<div class="center"><iframe scrolling="no" frameborder="0" src="UblasCustomFunctions_8hpp__dep__incl.svg" width="17143" height="1170"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="UblasCustomFunctions_8hpp__dep__incl.svg" width="14686" height="1170"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 </div>
 <p><a href="UblasCustomFunctions_8hpp_source.html">Go to the source code of this file.</a></p>
@@ -190,6 +192,12 @@ Functions</h2></td></tr>
 <tr class="memitem:ac9c5fd5f9bcc446f5494be02e99fa9e3" id="r_ac9c5fd5f9bcc446f5494be02e99fa9e3"><td class="memTemplParams" colspan="2">template&lt;class T &gt; </td></tr>
 <tr class="memitem:ac9c5fd5f9bcc446f5494be02e99fa9e3"><td class="memTemplItemLeft" align="right" valign="top">c_vector&lt; T, 3 &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="UblasCustomFunctions_8hpp.html#ac9c5fd5f9bcc446f5494be02e99fa9e3">VectorProduct</a> (const c_vector&lt; T, 3 &gt; &amp;rA, const c_vector&lt; T, 3 &gt; &amp;rB)</td></tr>
 <tr class="separator:ac9c5fd5f9bcc446f5494be02e99fa9e3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a03e87e042f8c19e145451923bf7c7b54" id="r_a03e87e042f8c19e145451923bf7c7b54"><td class="memTemplParams" colspan="2">template&lt;class T , std::size_t SIZE&gt; </td></tr>
+<tr class="memitem:a03e87e042f8c19e145451923bf7c7b54"><td class="memTemplItemLeft" align="right" valign="top">c_vector&lt; T, SIZE &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="UblasCustomFunctions_8hpp.html#a03e87e042f8c19e145451923bf7c7b54">ElementwiseMin</a> (const c_vector&lt; T, SIZE &gt; &amp;rA, const c_vector&lt; T, SIZE &gt; &amp;rB)</td></tr>
+<tr class="separator:a03e87e042f8c19e145451923bf7c7b54"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a05a1c53c5ebf5cc00cf910a8b975fd86" id="r_a05a1c53c5ebf5cc00cf910a8b975fd86"><td class="memTemplParams" colspan="2">template&lt;class T , std::size_t SIZE&gt; </td></tr>
+<tr class="memitem:a05a1c53c5ebf5cc00cf910a8b975fd86"><td class="memTemplItemLeft" align="right" valign="top">c_vector&lt; T, SIZE &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="UblasCustomFunctions_8hpp.html#a05a1c53c5ebf5cc00cf910a8b975fd86">ElementwiseMax</a> (const c_vector&lt; T, SIZE &gt; &amp;rA, const c_vector&lt; T, SIZE &gt; &amp;rB)</td></tr>
+<tr class="separator:a05a1c53c5ebf5cc00cf910a8b975fd86"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa3401605c0a57ff9c33a89e69ce23e8f" id="r_aa3401605c0a57ff9c33a89e69ce23e8f"><td class="memItemLeft" align="right" valign="top">c_vector&lt; <a class="el" href="classdouble.html">double</a>, 1 &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="UblasCustomFunctions_8hpp.html#aa3401605c0a57ff9c33a89e69ce23e8f">Create_c_vector</a> (<a class="el" href="classdouble.html">double</a> x)</td></tr>
 <tr class="separator:aa3401605c0a57ff9c33a89e69ce23e8f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afd151592995135432258122dde7a0aac" id="r_afd151592995135432258122dde7a0aac"><td class="memItemLeft" align="right" valign="top">c_vector&lt; <a class="el" href="classdouble.html">double</a>, 2 &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="UblasCustomFunctions_8hpp.html#afd151592995135432258122dde7a0aac">Create_c_vector</a> (<a class="el" href="classdouble.html">double</a> x, <a class="el" href="classdouble.html">double</a> y)</td></tr>
@@ -408,7 +416,7 @@ template&lt;class T &gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00172">172</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00175">175</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
 
 <p class="reference">References <a class="el" href="Exception_8hpp_source.html#l00227">NEVER_REACHED</a>.</p>
 
@@ -447,9 +455,9 @@ template&lt;class T &gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00059">59</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00062">62</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="AbstractCardiacMechanicsSolver_8cpp_source.html#l00208">AbstractCardiacMechanicsSolver&lt; ELASTICITY_SOLVER, DIM &gt;::AddActiveStressAndStressDerivative()</a>, <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l01266">AbstractNonlinearElasticitySolver&lt; DIM &gt;::AssembleOnBoundaryElementForPressureOnDeformedBc()</a>, <a class="el" href="IncompressibleNonlinearElasticitySolver_8cpp_source.html#l00210">IncompressibleNonlinearElasticitySolver&lt; DIM &gt;::AssembleOnElement()</a>, <a class="el" href="AbstractTetrahedralElement_8cpp_source.html#l00109">AbstractTetrahedralElement&lt; ELEMENT_DIM, SPACE_DIM &gt;::CalculateJacobian()</a>, <a class="el" href="AbstractMaterialLaw_8cpp_source.html#l00045">AbstractMaterialLaw&lt; DIM &gt;::ComputeCauchyStress()</a>, <a class="el" href="AbstractIsotropicCompressibleMaterialLaw_8cpp_source.html#l00044">AbstractIsotropicCompressibleMaterialLaw&lt; DIM &gt;::ComputeStressAndStressDerivative()</a>, <a class="el" href="CompressibleExponentialLaw_8cpp_source.html#l00079">CompressibleExponentialLaw&lt; DIM &gt;::ComputeStressAndStressDerivative()</a>, <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00106">Determinant()</a>, <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00367">Inverse()</a>, <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00480">Inverse()</a>, <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00386">Inverse()</a>, <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00501">Inverse()</a>, <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00409">Inverse()</a>, and <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00590">SecondInvariant()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="AbstractCardiacMechanicsSolver_8cpp_source.html#l00208">AbstractCardiacMechanicsSolver&lt; ELASTICITY_SOLVER, DIM &gt;::AddActiveStressAndStressDerivative()</a>, <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l01266">AbstractNonlinearElasticitySolver&lt; DIM &gt;::AssembleOnBoundaryElementForPressureOnDeformedBc()</a>, <a class="el" href="IncompressibleNonlinearElasticitySolver_8cpp_source.html#l00210">IncompressibleNonlinearElasticitySolver&lt; DIM &gt;::AssembleOnElement()</a>, <a class="el" href="AbstractTetrahedralElement_8cpp_source.html#l00109">AbstractTetrahedralElement&lt; ELEMENT_DIM, SPACE_DIM &gt;::CalculateJacobian()</a>, <a class="el" href="AbstractMaterialLaw_8cpp_source.html#l00045">AbstractMaterialLaw&lt; DIM &gt;::ComputeCauchyStress()</a>, <a class="el" href="AbstractIsotropicCompressibleMaterialLaw_8cpp_source.html#l00044">AbstractIsotropicCompressibleMaterialLaw&lt; DIM &gt;::ComputeStressAndStressDerivative()</a>, <a class="el" href="CompressibleExponentialLaw_8cpp_source.html#l00079">CompressibleExponentialLaw&lt; DIM &gt;::ComputeStressAndStressDerivative()</a>, <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00109">Determinant()</a>, <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00370">Inverse()</a>, <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00483">Inverse()</a>, <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00389">Inverse()</a>, <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00504">Inverse()</a>, <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00412">Inverse()</a>, and <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00593">SecondInvariant()</a>.</p>
 
 </div>
 </div>
@@ -478,7 +486,7 @@ template&lt;class T &gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00160">160</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00163">163</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
 
 <p class="reference">References <a class="el" href="Exception_8hpp_source.html#l00227">NEVER_REACHED</a>.</p>
 
@@ -509,7 +517,7 @@ template&lt;class T &gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00135">135</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00138">138</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
 
 </div>
 </div>
@@ -538,7 +546,7 @@ template&lt;class T &gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00073">73</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00076">76</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
 
 </div>
 </div>
@@ -567,7 +575,7 @@ template&lt;class T &gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00148">148</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00151">151</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
 
 <p class="reference">References <a class="el" href="Exception_8hpp_source.html#l00227">NEVER_REACHED</a>.</p>
 
@@ -598,7 +606,7 @@ template&lt;class T &gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00121">121</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00124">124</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
 
 </div>
 </div>
@@ -627,9 +635,9 @@ template&lt;class T &gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00106">106</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00109">109</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
 
-<p class="reference">References <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00059">Determinant()</a>.</p>
+<p class="reference">References <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00062">Determinant()</a>.</p>
 
 </div>
 </div>
@@ -658,7 +666,93 @@ template&lt;class T &gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00087">87</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00090">90</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
+
+</div>
+</div>
+<a id="a05a1c53c5ebf5cc00cf910a8b975fd86" name="a05a1c53c5ebf5cc00cf910a8b975fd86"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a05a1c53c5ebf5cc00cf910a8b975fd86">&#9670;&#160;</a></span>ElementwiseMax()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class T , std::size_t SIZE&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">c_vector&lt; T, SIZE &gt; ElementwiseMax </td>
+          <td>(</td>
+          <td class="paramtype">const c_vector&lt; T, SIZE &gt; &amp;&#160;</td>
+          <td class="paramname"><em>rA</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const c_vector&lt; T, SIZE &gt; &amp;&#160;</td>
+          <td class="paramname"><em>rB</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Element-wise maximum of two vectors, for example to update the upper corner of a bounding box with a new point. Each component is std::max(rA[i], rB[i]), so where components are equal or unordered (NaN), rA's is kept.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">rA</td><td>first vector </td></tr>
+    <tr><td class="paramname">rB</td><td>second vector </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>the vector whose i-th component is the larger of the i-th components of rA and rB </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00695">695</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="HeartGeometryInformation_8cpp_source.html#l00409">HeartGeometryInformation&lt; SPACE_DIM &gt;::CalculateBoundingBoxOfSurface()</a>, <a class="el" href="AbstractBoxDomainPdeModifier_8cpp_source.html#l00128">AbstractBoxDomainPdeModifier&lt; DIM &gt;::ConstructBoundaryConditionsContainerHelper()</a>, <a class="el" href="ParallelCellsGenerator_8hpp_source.html#l00145">ParallelCellsGenerator&lt; CELL_CYCLE_MODEL, DIM &gt;::GetArchiveBoundingBox()</a>, and <a class="el" href="AbstractCellPopulation_8cpp_source.html#l00895">AbstractCellPopulation&lt; ELEMENT_DIM, SPACE_DIM &gt;::GetSizeOfCellPopulation()</a>.</p>
+
+</div>
+</div>
+<a id="a03e87e042f8c19e145451923bf7c7b54" name="a03e87e042f8c19e145451923bf7c7b54"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a03e87e042f8c19e145451923bf7c7b54">&#9670;&#160;</a></span>ElementwiseMin()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class T , std::size_t SIZE&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">c_vector&lt; T, SIZE &gt; ElementwiseMin </td>
+          <td>(</td>
+          <td class="paramtype">const c_vector&lt; T, SIZE &gt; &amp;&#160;</td>
+          <td class="paramname"><em>rA</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const c_vector&lt; T, SIZE &gt; &amp;&#160;</td>
+          <td class="paramname"><em>rB</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Element-wise minimum of two vectors, for example to update the lower corner of a bounding box with a new point. Each component is std::min(rA[i], rB[i]), so where components are equal or unordered (NaN), rA's is kept.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">rA</td><td>first vector </td></tr>
+    <tr><td class="paramname">rB</td><td>second vector </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>the vector whose i-th component is the smaller of the i-th components of rA and rB </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00676">676</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="HeartGeometryInformation_8cpp_source.html#l00409">HeartGeometryInformation&lt; SPACE_DIM &gt;::CalculateBoundingBoxOfSurface()</a>, <a class="el" href="AbstractBoxDomainPdeModifier_8cpp_source.html#l00128">AbstractBoxDomainPdeModifier&lt; DIM &gt;::ConstructBoundaryConditionsContainerHelper()</a>, and <a class="el" href="ParallelCellsGenerator_8hpp_source.html#l00145">ParallelCellsGenerator&lt; CELL_CYCLE_MODEL, DIM &gt;::GetArchiveBoundingBox()</a>.</p>
 
 </div>
 </div>
@@ -688,9 +782,9 @@ template&lt;class T &gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The inverse </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00367">367</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00370">370</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
 
-<p class="reference">References <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00059">Determinant()</a>.</p>
+<p class="reference">References <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00062">Determinant()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="AbstractCardiacMechanicsSolver_8cpp_source.html#l00208">AbstractCardiacMechanicsSolver&lt; ELASTICITY_SOLVER, DIM &gt;::AddActiveStressAndStressDerivative()</a>, <a class="el" href="AbstractNonlinearElasticitySolver_8hpp_source.html#l01266">AbstractNonlinearElasticitySolver&lt; DIM &gt;::AssembleOnBoundaryElementForPressureOnDeformedBc()</a>, <a class="el" href="CompressibleNonlinearElasticitySolver_8cpp_source.html#l00175">CompressibleNonlinearElasticitySolver&lt; DIM &gt;::AssembleOnElement()</a>, <a class="el" href="IncompressibleNonlinearElasticitySolver_8cpp_source.html#l00210">IncompressibleNonlinearElasticitySolver&lt; DIM &gt;::AssembleOnElement()</a>, <a class="el" href="AbstractTetrahedralElement_8cpp_source.html#l00229">AbstractTetrahedralElement&lt; ELEMENT_DIM, SPACE_DIM &gt;::CalculateInverseJacobian()</a>, <a class="el" href="AbstractMaterialLaw_8cpp_source.html#l00083">AbstractMaterialLaw&lt; DIM &gt;::Compute1stPiolaKirchoffStress()</a>, <a class="el" href="AbstractMaterialLaw_8cpp_source.html#l00100">AbstractMaterialLaw&lt; DIM &gt;::Compute2ndPiolaKirchoffStress()</a>, <a class="el" href="AbstractMaterialLaw_8cpp_source.html#l00045">AbstractMaterialLaw&lt; DIM &gt;::ComputeCauchyStress()</a>, and <a class="el" href="CardiacElectroMechanicsProblem_8cpp_source.html#l00169">CardiacElectroMechanicsProblem&lt; DIM, ELEC_PROB_DIM &gt;::rCalculateModifiedConductivityTensor()</a>.</p>
 
@@ -722,9 +816,9 @@ template&lt;class T &gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The inverse </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00480">480</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00483">483</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
 
-<p class="reference">References <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00059">Determinant()</a>.</p>
+<p class="reference">References <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00062">Determinant()</a>.</p>
 
 </div>
 </div>
@@ -754,9 +848,9 @@ template&lt;class T &gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The inverse </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00386">386</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00389">389</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
 
-<p class="reference">References <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00059">Determinant()</a>.</p>
+<p class="reference">References <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00062">Determinant()</a>.</p>
 
 </div>
 </div>
@@ -786,9 +880,9 @@ template&lt;class T &gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The inverse </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00501">501</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00504">504</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
 
-<p class="reference">References <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00059">Determinant()</a>.</p>
+<p class="reference">References <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00062">Determinant()</a>.</p>
 
 </div>
 </div>
@@ -818,7 +912,7 @@ template&lt;class T &gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The inverse </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00440">440</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00443">443</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
 
 </div>
 </div>
@@ -848,9 +942,9 @@ template&lt;class T &gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The inverse </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00409">409</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00412">412</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
 
-<p class="reference">References <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00059">Determinant()</a>.</p>
+<p class="reference">References <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00062">Determinant()</a>.</p>
 
 </div>
 </div>
@@ -879,9 +973,9 @@ template&lt;class T &gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00590">590</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00593">593</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
 
-<p class="reference">References <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00059">Determinant()</a>.</p>
+<p class="reference">References <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00062">Determinant()</a>.</p>
 
 </div>
 </div>
@@ -911,7 +1005,7 @@ template&lt;class T &gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00576">576</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00579">579</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="AbstractIsotropicCompressibleMaterialLaw_8cpp_source.html#l00044">AbstractIsotropicCompressibleMaterialLaw&lt; DIM &gt;::ComputeStressAndStressDerivative()</a>, and <a class="el" href="AbstractIsotropicIncompressibleMaterialLaw_8cpp_source.html#l00044">AbstractIsotropicIncompressibleMaterialLaw&lt; DIM &gt;::ComputeStressAndStressDerivative()</a>.</p>
 
@@ -960,7 +1054,7 @@ template&lt;class T &gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00351">351</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00354">354</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
 
 <p class="reference">References <a class="el" href="Exception_8hpp_source.html#l00227">NEVER_REACHED</a>.</p>
 
@@ -1009,7 +1103,7 @@ template&lt;class T &gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00189">189</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00192">192</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="AbstractTetrahedralElement_8cpp_source.html#l00149">AbstractTetrahedralElement&lt; ELEMENT_DIM, SPACE_DIM &gt;::CalculateWeightedDirection()</a>.</p>
 
@@ -1058,7 +1152,7 @@ template&lt;class T &gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00337">337</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00340">340</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
 
 <p class="reference">References <a class="el" href="Exception_8hpp_source.html#l00227">NEVER_REACHED</a>.</p>
 
@@ -1107,7 +1201,7 @@ template&lt;class T &gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00299">299</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00302">302</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
 
 </div>
 </div>
@@ -1154,7 +1248,7 @@ template&lt;class T &gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00207">207</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00210">210</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
 
 </div>
 </div>
@@ -1201,7 +1295,7 @@ template&lt;class T &gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00323">323</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00326">326</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
 
 <p class="reference">References <a class="el" href="Exception_8hpp_source.html#l00227">NEVER_REACHED</a>.</p>
 
@@ -1250,7 +1344,7 @@ template&lt;class T &gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00276">276</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00279">279</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
 
 </div>
 </div>
@@ -1297,7 +1391,7 @@ template&lt;class T &gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00253">253</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00256">256</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
 
 </div>
 </div>
@@ -1344,7 +1438,7 @@ template&lt;class T &gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00228">228</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00231">231</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
 
 </div>
 </div>
@@ -1382,7 +1476,7 @@ template&lt;class T &gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The trace </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00524">524</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00527">527</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="AbstractIsotropicCompressibleMaterialLaw_8cpp_source.html#l00044">AbstractIsotropicCompressibleMaterialLaw&lt; DIM &gt;::ComputeStressAndStressDerivative()</a>, and <a class="el" href="AbstractIsotropicIncompressibleMaterialLaw_8cpp_source.html#l00044">AbstractIsotropicIncompressibleMaterialLaw&lt; DIM &gt;::ComputeStressAndStressDerivative()</a>.</p>
 
@@ -1422,7 +1516,7 @@ template&lt;class T &gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The trace </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00536">536</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00539">539</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
 
 </div>
 </div>
@@ -1460,7 +1554,7 @@ template&lt;class T &gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The trace </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00548">548</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00551">551</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
 
 </div>
 </div>
@@ -1498,7 +1592,7 @@ template&lt;class T &gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The trace </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00560">560</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00563">563</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
 
 </div>
 </div>
@@ -1539,11 +1633,11 @@ template&lt;class T &gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Does not return rA x rB </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00626">626</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00629">629</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
 
 <p class="reference">References <a class="el" href="Exception_8hpp_source.html#l00227">NEVER_REACHED</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="VertexMesh_8cpp_source.html#l01777">VertexMesh&lt; ELEMENT_DIM, SPACE_DIM &gt;::CalculateUnitNormalToFaceWithArea()</a>, and <a class="el" href="StreeterFibreGenerator_8cpp_source.html#l00314">StreeterFibreGenerator&lt; SPACE_DIM &gt;::Visit()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="VertexMesh_8cpp_source.html#l01776">VertexMesh&lt; ELEMENT_DIM, SPACE_DIM &gt;::CalculateUnitNormalToFaceWithArea()</a>, and <a class="el" href="StreeterFibreGenerator_8cpp_source.html#l00314">StreeterFibreGenerator&lt; SPACE_DIM &gt;::Visit()</a>.</p>
 
 </div>
 </div>
@@ -1584,7 +1678,7 @@ template&lt;class T &gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Does not return rA x rB </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00639">639</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00642">642</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
 
 <p class="reference">References <a class="el" href="Exception_8hpp_source.html#l00227">NEVER_REACHED</a>.</p>
 
@@ -1627,7 +1721,7 @@ template&lt;class T &gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>rA x rB </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00652">652</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UblasCustomFunctions_8hpp_source.html#l00655">655</a> of file <a class="el" href="UblasCustomFunctions_8hpp_source.html">UblasCustomFunctions.hpp</a>.</p>
 
 </div>
 </div>

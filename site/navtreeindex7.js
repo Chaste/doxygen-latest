@@ -1,5 +1,7 @@
 var NAVTREEINDEX7 =
 {
+"classAbstractCardiacProblem.html#a554b28c8656a26bdfff8090d3023ac7e":[1,0,18,10],
+"classAbstractCardiacProblem.html#a5619d6e92e0401d846f87c2f1f273cea":[1,0,18,24],
 "classAbstractCardiacProblem.html#a563934a776d2dac716732b619d9cd925":[1,0,18,21],
 "classAbstractCardiacProblem.html#a56e4b6a099568c783755082832ce40f8":[1,0,18,31],
 "classAbstractCardiacProblem.html#a599df25e63d52b4ed7b2952171e29f08":[1,0,18,53],
@@ -247,7 +249,5 @@ var NAVTREEINDEX7 =
 "classAbstractCellCycleModelOdeSolver.html#a8c03ae7bdb2af62a7451243e459cd010":[1,0,28,0],
 "classAbstractCellCycleModelOdeSolver.html#abfa4d26993bb9c535914149fd7cd47ad":[1,0,28,7],
 "classAbstractCellCycleModelOdeSolver.html#ac98d07dd8f7b70e16ccb9a01abf56b9c":[1,0,28,15],
-"classAbstractCellCycleModelOdeSolver.html#ad0293f33b35044d04eab498e9eb5f315":[1,0,28,6],
-"classAbstractCellCycleModelOdeSolver.html#ae3852a9a936e44f2a1d417068a833305":[1,0,28,1],
-"classAbstractCellKiller.html":[1,0,29]
+"classAbstractCellCycleModelOdeSolver.html#ad0293f33b35044d04eab498e9eb5f315":[1,0,28,6]
 };

@@ -23,7 +23,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="chaste-logo-60x60.jpg"/></td>
   <td id="projectalign">
-   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::8e2524c725a7e642dcb7da75a9346f25d41cf044</span>
+   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::9146d0044395efd1a5a6dab6ca4230981e096ee6</span>
    </div>
   </td>
  </tr>
@@ -514,12 +514,12 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> ELEMENT_DIM, <a
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Computes the minimum and maximum lengths of the edges in the mesh. Overridden in Distributed case </p><dl class="todo"><dt><b><a class="el" href="todo.html#_todo000092">Todo:</a></b></dt><dd>Should be const</dd></dl>
+<p>Computes the minimum and maximum lengths of the edges in the mesh. Overridden in Distributed case </p><dl class="todo"><dt><b><a class="el" href="todo.html#_todo000093">Todo:</a></b></dt><dd>Should be const</dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>The minimum and maximum edge lengths in the mesh </dd></dl>
 
 <p>Reimplemented in <a class="el" href="classDistributedTetrahedralMesh.html#a5a85b013bd5512a0b9aa1455d7874b4b">DistributedTetrahedralMesh&lt; ELEMENT_DIM, SPACE_DIM &gt;</a>, and <a class="el" href="classDistributedTetrahedralMesh.html#a5a85b013bd5512a0b9aa1455d7874b4b">DistributedTetrahedralMesh&lt; DIM, DIM &gt;</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractTetrahedralMesh_8cpp_source.html#l00969">969</a> of file <a class="el" href="AbstractTetrahedralMesh_8cpp_source.html">AbstractTetrahedralMesh.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractTetrahedralMesh_8cpp_source.html#l00966">966</a> of file <a class="el" href="AbstractTetrahedralMesh_8cpp_source.html">AbstractTetrahedralMesh.cpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="DistributedTetrahedralMesh_8cpp_source.html#l01719">DistributedTetrahedralMesh&lt; ELEMENT_DIM, SPACE_DIM &gt;::CalculateMinMaxEdgeLengths()</a>, and <a class="el" href="FineCoarseMeshPair_8cpp_source.html#l00104">FineCoarseMeshPair&lt; DIM &gt;::SetUpBoxes()</a>.</p>
 
@@ -560,9 +560,9 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> ELEMENT_DIM, <a
   </table>
   </dd>
 </dl>
-<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000093">Todo:</a></b></dt><dd>#2426 This is where we should check that we DO HAVE a Tetrahedral (not Distributed mesh) </dd></dl>
+<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000092">Todo:</a></b></dt><dd>#2426 This is where we should check that we DO HAVE a Tetrahedral (not Distributed mesh) </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="AbstractTetrahedralMesh_8cpp_source.html#l00886">886</a> of file <a class="el" href="AbstractTetrahedralMesh_8cpp_source.html">AbstractTetrahedralMesh.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractTetrahedralMesh_8cpp_source.html#l00883">883</a> of file <a class="el" href="AbstractTetrahedralMesh_8cpp_source.html">AbstractTetrahedralMesh.cpp</a>.</p>
 
 <p class="reference">References <a class="el" href="PetscTools_8cpp_source.html#l00108">PetscTools::GetNumProcs()</a>.</p>
 
@@ -681,7 +681,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> ELEMENT_DIM, <a
 </dl>
 <dl class="todo"><dt><b><a class="el" href="todo.html#_todo000091">Todo:</a></b></dt><dd>Can we make this const? </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="AbstractTetrahedralMesh_8cpp_source.html#l00837">837</a> of file <a class="el" href="AbstractTetrahedralMesh_8cpp_source.html">AbstractTetrahedralMesh.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractTetrahedralMesh_8cpp_source.html#l00834">834</a> of file <a class="el" href="AbstractTetrahedralMesh_8cpp_source.html">AbstractTetrahedralMesh.cpp</a>.</p>
 
 <p class="reference">References <a class="el" href="AbstractTetrahedralMesh_8cpp_source.html#l00149">AbstractTetrahedralMesh&lt; ELEMENT_DIM, SPACE_DIM &gt;::GetBoundaryElement()</a>, <a class="el" href="AbstractTetrahedralMesh_8cpp_source.html#l00142">AbstractTetrahedralMesh&lt; ELEMENT_DIM, SPACE_DIM &gt;::GetElement()</a>, <a class="el" href="AbstractMesh_8cpp_source.html#l00095">AbstractMesh&lt; ELEMENT_DIM, SPACE_DIM &gt;::GetNode()</a>, <a class="el" href="AbstractElement_8cpp_source.html#l00109">AbstractElement&lt; ELEMENT_DIM, SPACE_DIM &gt;::GetNodeGlobalIndex()</a>, <a class="el" href="AbstractTetrahedralMesh_8cpp_source.html#l00106">AbstractTetrahedralMesh&lt; ELEMENT_DIM, SPACE_DIM &gt;::GetNumBoundaryElements()</a>, <a class="el" href="AbstractTetrahedralMesh_8cpp_source.html#l00088">AbstractTetrahedralMesh&lt; ELEMENT_DIM, SPACE_DIM &gt;::GetNumElements()</a>, <a class="el" href="AbstractElement_8cpp_source.html#l00123">AbstractElement&lt; ELEMENT_DIM, SPACE_DIM &gt;::GetNumNodes()</a>, <a class="el" href="AbstractMesh_8cpp_source.html#l00068">AbstractMesh&lt; ELEMENT_DIM, SPACE_DIM &gt;::GetNumNodes()</a>, <a class="el" href="Node_8cpp_source.html#l00162">Node&lt; SPACE_DIM &gt;::IsBoundaryNode()</a>, <a class="el" href="AbstractElement_8cpp_source.html#l00135">AbstractElement&lt; ELEMENT_DIM, SPACE_DIM &gt;::IsDeleted()</a>, <a class="el" href="Node_8cpp_source.html#l00410">Node&lt; SPACE_DIM &gt;::IsDeleted()</a>, <a class="el" href="BoundaryElement_8cpp_source.html#l00064">BoundaryElement&lt; ELEMENT_DIM, SPACE_DIM &gt;::RegisterWithNodes()</a>, <a class="el" href="Element_8cpp_source.html#l00065">Element&lt; ELEMENT_DIM, SPACE_DIM &gt;::RegisterWithNodes()</a>, and <a class="el" href="Node_8cpp_source.html#l00137">Node&lt; SPACE_DIM &gt;::rGetLocation()</a>.</p>
 
@@ -884,7 +884,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> ELEMENT_DIM, <a
 
 <p class="definition">Definition at line <a class="el" href="AbstractTetrahedralMesh_8cpp_source.html#l00570">570</a> of file <a class="el" href="AbstractTetrahedralMesh_8cpp_source.html">AbstractTetrahedralMesh.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="CardiacElectroMechProbRegularGeom_8hpp_source.html#l00070">CardiacElectroMechProbRegularGeom&lt; DIM &gt;::CardiacElectroMechProbRegularGeom()</a>, <a class="el" href="CuboidMeshConstructor_8cpp_source.html#l00040">CuboidMeshConstructor&lt; ELEMENT_DIM, SPACE_DIM &gt;::Construct()</a>, and <a class="el" href="AbstractBoxDomainPdeModifier_8cpp_source.html#l00324">AbstractBoxDomainPdeModifier&lt; DIM &gt;::GenerateAndReturnFeMesh()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="CardiacElectroMechProbRegularGeom_8hpp_source.html#l00070">CardiacElectroMechProbRegularGeom&lt; DIM &gt;::CardiacElectroMechProbRegularGeom()</a>, <a class="el" href="CuboidMeshConstructor_8cpp_source.html#l00040">CuboidMeshConstructor&lt; ELEMENT_DIM, SPACE_DIM &gt;::Construct()</a>, and <a class="el" href="AbstractBoxDomainPdeModifier_8cpp_source.html#l00307">AbstractBoxDomainPdeModifier&lt; DIM &gt;::GenerateAndReturnFeMesh()</a>.</p>
 
 </div>
 </div>
@@ -978,7 +978,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> ELEMENT_DIM, <a
 
 <p class="definition">Definition at line <a class="el" href="AbstractTetrahedralMesh_8cpp_source.html#l00149">149</a> of file <a class="el" href="AbstractTetrahedralMesh_8cpp_source.html">AbstractTetrahedralMesh.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="AbstractTetrahedralMesh_8cpp_source.html#l00837">AbstractTetrahedralMesh&lt; ELEMENT_DIM, SPACE_DIM &gt;::ConstructFromMesh()</a>, <a class="el" href="BoundaryConditionsContainer_8hpp_source.html#l00437">BoundaryConditionsContainer&lt; ELEMENT_DIM, SPACE_DIM, PROBLEM_DIM &gt;::MergeFromArchive()</a>, and <a class="el" href="Cylindrical2dMesh_8cpp_source.html#l00335">Cylindrical2dMesh::ReconstructCylindricalMesh()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="AbstractTetrahedralMesh_8cpp_source.html#l00834">AbstractTetrahedralMesh&lt; ELEMENT_DIM, SPACE_DIM &gt;::ConstructFromMesh()</a>, <a class="el" href="BoundaryConditionsContainer_8hpp_source.html#l00437">BoundaryConditionsContainer&lt; ELEMENT_DIM, SPACE_DIM, PROBLEM_DIM &gt;::MergeFromArchive()</a>, and <a class="el" href="Cylindrical2dMesh_8cpp_source.html#l00335">Cylindrical2dMesh::ReconstructCylindricalMesh()</a>.</p>
 
 </div>
 </div>
@@ -1081,11 +1081,11 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> ELEMENT_DIM, <a
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>element index </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="AbstractTetrahedralMesh_8cpp_source.html#l00987">987</a> of file <a class="el" href="AbstractTetrahedralMesh_8cpp_source.html">AbstractTetrahedralMesh.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractTetrahedralMesh_8cpp_source.html#l00984">984</a> of file <a class="el" href="AbstractTetrahedralMesh_8cpp_source.html">AbstractTetrahedralMesh.cpp</a>.</p>
 
 <p class="reference">References <a class="el" href="Exception_8hpp_source.html#l00156">EXCEPTION</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ParabolicBoxDomainPdeModifier_8cpp_source.html#l00183">ParabolicBoxDomainPdeModifier&lt; DIM &gt;::InterpolateSolutionFromCellMovement()</a>, <a class="el" href="AveragedSourceEllipticPde_8cpp_source.html#l00084">AveragedSourceEllipticPde&lt; DIM &gt;::SetupSourceTerms()</a>, and <a class="el" href="AveragedSourceParabolicPde_8cpp_source.html#l00092">AveragedSourceParabolicPde&lt; DIM &gt;::SetupSourceTerms()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ParabolicBoxDomainPdeModifier_8cpp_source.html#l00185">ParabolicBoxDomainPdeModifier&lt; DIM &gt;::InterpolateSolutionFromCellMovement()</a>, <a class="el" href="AveragedSourceEllipticPde_8cpp_source.html#l00084">AveragedSourceEllipticPde&lt; DIM &gt;::SetupSourceTerms()</a>, and <a class="el" href="AveragedSourceParabolicPde_8cpp_source.html#l00092">AveragedSourceParabolicPde&lt; DIM &gt;::SetupSourceTerms()</a>.</p>
 
 </div>
 </div>
@@ -1117,7 +1117,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> ELEMENT_DIM, <a
 
 <p class="definition">Definition at line <a class="el" href="AbstractTetrahedralMesh_8cpp_source.html#l00142">142</a> of file <a class="el" href="AbstractTetrahedralMesh_8cpp_source.html">AbstractTetrahedralMesh.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="Cylindrical2dVertexMesh_8cpp_source.html#l00052">Cylindrical2dVertexMesh::Cylindrical2dVertexMesh()</a>, <a class="el" href="TetrahedralMesh_8cpp_source.html#l00593">TetrahedralMesh&lt; ELEMENT_DIM, SPACE_DIM &gt;::EdgeIterator::EdgeIterator()</a>, <a class="el" href="Toroidal2dVertexMesh_8cpp_source.html#l00054">Toroidal2dVertexMesh::Toroidal2dVertexMesh()</a>, <a class="el" href="QuadraticMeshHelper_8cpp_source.html#l00055">QuadraticMeshHelper&lt; DIM &gt;::AddInternalNodesToElements()</a>, <a class="el" href="QuadraticMeshHelper_8cpp_source.html#l00128">QuadraticMeshHelper&lt; DIM &gt;::AddNodesToBoundaryElements()</a>, <a class="el" href="AbstractTetrahedralMesh_8cpp_source.html#l00837">AbstractTetrahedralMesh&lt; ELEMENT_DIM, SPACE_DIM &gt;::ConstructFromMesh()</a>, <a class="el" href="Toroidal2dMesh_8cpp_source.html#l00811">Toroidal2dMesh::CorrectCylindricalNonPeriodicMesh()</a>, <a class="el" href="Cylindrical2dMesh_8cpp_source.html#l00545">Cylindrical2dMesh::CorrectNonPeriodicMesh()</a>, <a class="el" href="Toroidal2dMesh_8cpp_source.html#l00914">Toroidal2dMesh::CorrectToroidalNonPeriodicMesh()</a>, <a class="el" href="TetrahedralMesh_8cpp_source.html#l00623">TetrahedralMesh&lt; ELEMENT_DIM, SPACE_DIM &gt;::EdgesBegin()</a>, <a class="el" href="MeshBasedCellPopulation_8cpp_source.html#l01214">MeshBasedCellPopulation&lt; ELEMENT_DIM, SPACE_DIM &gt;::GetNeighbouringNodeIndices()</a>, <a class="el" href="VertexMesh_8cpp_source.html#l00938">VertexMesh&lt; 2, 2 &gt;::GetNeighbouringNodeIndices()</a>, <a class="el" href="TetrahedralMesh_8cpp_source.html#l00513">TetrahedralMesh&lt; ELEMENT_DIM, SPACE_DIM &gt;::EdgeIterator::GetNodeA()</a>, <a class="el" href="PapillaryFibreCalculator_8hpp_source.html#l00139">PapillaryFibreCalculator::GetRadiusVectorForOneElement()</a>, <a class="el" href="ParabolicBoxDomainPdeModifier_8cpp_source.html#l00183">ParabolicBoxDomainPdeModifier&lt; DIM &gt;::InterpolateSolutionFromCellMovement()</a>, <a class="el" href="Cylindrical2dMesh_8cpp_source.html#l00190">Cylindrical2dMesh::ReMesh()</a>, <a class="el" href="Toroidal2dMesh_8cpp_source.html#l00201">Toroidal2dMesh::ReMesh()</a>, <a class="el" href="FineCoarseMeshPair_8cpp_source.html#l00104">FineCoarseMeshPair&lt; DIM &gt;::SetUpBoxes()</a>, <a class="el" href="CellwiseDataGradient_8cpp_source.html#l00046">CellwiseDataGradient&lt; DIM &gt;::SetupGradients()</a>, <a class="el" href="AveragedSourceEllipticPde_8cpp_source.html#l00084">AveragedSourceEllipticPde&lt; DIM &gt;::SetupSourceTerms()</a>, <a class="el" href="AveragedSourceParabolicPde_8cpp_source.html#l00092">AveragedSourceParabolicPde&lt; DIM &gt;::SetupSourceTerms()</a>, and <a class="el" href="Cylindrical2dMesh_8cpp_source.html#l00652">Cylindrical2dMesh::UseTheseElementsToDecideMeshing()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="Cylindrical2dVertexMesh_8cpp_source.html#l00052">Cylindrical2dVertexMesh::Cylindrical2dVertexMesh()</a>, <a class="el" href="TetrahedralMesh_8cpp_source.html#l00593">TetrahedralMesh&lt; ELEMENT_DIM, SPACE_DIM &gt;::EdgeIterator::EdgeIterator()</a>, <a class="el" href="Toroidal2dVertexMesh_8cpp_source.html#l00054">Toroidal2dVertexMesh::Toroidal2dVertexMesh()</a>, <a class="el" href="QuadraticMeshHelper_8cpp_source.html#l00055">QuadraticMeshHelper&lt; DIM &gt;::AddInternalNodesToElements()</a>, <a class="el" href="QuadraticMeshHelper_8cpp_source.html#l00128">QuadraticMeshHelper&lt; DIM &gt;::AddNodesToBoundaryElements()</a>, <a class="el" href="AbstractTetrahedralMesh_8cpp_source.html#l00834">AbstractTetrahedralMesh&lt; ELEMENT_DIM, SPACE_DIM &gt;::ConstructFromMesh()</a>, <a class="el" href="Toroidal2dMesh_8cpp_source.html#l00811">Toroidal2dMesh::CorrectCylindricalNonPeriodicMesh()</a>, <a class="el" href="Cylindrical2dMesh_8cpp_source.html#l00545">Cylindrical2dMesh::CorrectNonPeriodicMesh()</a>, <a class="el" href="Toroidal2dMesh_8cpp_source.html#l00914">Toroidal2dMesh::CorrectToroidalNonPeriodicMesh()</a>, <a class="el" href="TetrahedralMesh_8cpp_source.html#l00623">TetrahedralMesh&lt; ELEMENT_DIM, SPACE_DIM &gt;::EdgesBegin()</a>, <a class="el" href="MeshBasedCellPopulation_8cpp_source.html#l01214">MeshBasedCellPopulation&lt; ELEMENT_DIM, SPACE_DIM &gt;::GetNeighbouringNodeIndices()</a>, <a class="el" href="VertexMesh_8cpp_source.html#l00937">VertexMesh&lt; 2, 2 &gt;::GetNeighbouringNodeIndices()</a>, <a class="el" href="TetrahedralMesh_8cpp_source.html#l00513">TetrahedralMesh&lt; ELEMENT_DIM, SPACE_DIM &gt;::EdgeIterator::GetNodeA()</a>, <a class="el" href="PapillaryFibreCalculator_8hpp_source.html#l00139">PapillaryFibreCalculator::GetRadiusVectorForOneElement()</a>, <a class="el" href="ParabolicBoxDomainPdeModifier_8cpp_source.html#l00185">ParabolicBoxDomainPdeModifier&lt; DIM &gt;::InterpolateSolutionFromCellMovement()</a>, <a class="el" href="Cylindrical2dMesh_8cpp_source.html#l00190">Cylindrical2dMesh::ReMesh()</a>, <a class="el" href="Toroidal2dMesh_8cpp_source.html#l00201">Toroidal2dMesh::ReMesh()</a>, <a class="el" href="FineCoarseMeshPair_8cpp_source.html#l00104">FineCoarseMeshPair&lt; DIM &gt;::SetUpBoxes()</a>, <a class="el" href="CellwiseDataGradient_8cpp_source.html#l00046">CellwiseDataGradient&lt; DIM &gt;::SetupGradients()</a>, <a class="el" href="AveragedSourceEllipticPde_8cpp_source.html#l00084">AveragedSourceEllipticPde&lt; DIM &gt;::SetupSourceTerms()</a>, <a class="el" href="AveragedSourceParabolicPde_8cpp_source.html#l00092">AveragedSourceParabolicPde&lt; DIM &gt;::SetupSourceTerms()</a>, and <a class="el" href="Cylindrical2dMesh_8cpp_source.html#l00652">Cylindrical2dMesh::UseTheseElementsToDecideMeshing()</a>.</p>
 
 </div>
 </div>
@@ -1227,7 +1227,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> ELEMENT_DIM, <a
 
 <p>Reimplemented in <a class="el" href="classDistributedTetrahedralMesh.html#adf0eb4567c83ed0fbf4ee965f1610176">DistributedTetrahedralMesh&lt; ELEMENT_DIM, SPACE_DIM &gt;</a>, and <a class="el" href="classDistributedTetrahedralMesh.html#adf0eb4567c83ed0fbf4ee965f1610176">DistributedTetrahedralMesh&lt; DIM, DIM &gt;</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="AbstractTetrahedralMesh_8cpp_source.html#l00830">830</a> of file <a class="el" href="AbstractTetrahedralMesh_8cpp_source.html">AbstractTetrahedralMesh.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractTetrahedralMesh_8cpp_source.html#l00827">827</a> of file <a class="el" href="AbstractTetrahedralMesh_8cpp_source.html">AbstractTetrahedralMesh.cpp</a>.</p>
 
 </div>
 </div>
@@ -1367,7 +1367,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> ELEMENT_DIM, <a
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>element index </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="AbstractTetrahedralMesh_8cpp_source.html#l01034">1034</a> of file <a class="el" href="AbstractTetrahedralMesh_8cpp_source.html">AbstractTetrahedralMesh.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="AbstractTetrahedralMesh_8cpp_source.html#l01031">1031</a> of file <a class="el" href="AbstractTetrahedralMesh_8cpp_source.html">AbstractTetrahedralMesh.cpp</a>.</p>
 
 <p class="reference">References <a class="el" href="Exception_8hpp_source.html#l00171">EXCEPT_IF_NOT</a>.</p>
 
@@ -1451,7 +1451,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> ELEMENT_DIM, <a
 
 <p class="definition">Definition at line <a class="el" href="AbstractTetrahedralMesh_8cpp_source.html#l00106">106</a> of file <a class="el" href="AbstractTetrahedralMesh_8cpp_source.html">AbstractTetrahedralMesh.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="AbstractTetrahedralMesh_8cpp_source.html#l00837">AbstractTetrahedralMesh&lt; ELEMENT_DIM, SPACE_DIM &gt;::ConstructFromMesh()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="AbstractTetrahedralMesh_8cpp_source.html#l00834">AbstractTetrahedralMesh&lt; ELEMENT_DIM, SPACE_DIM &gt;::ConstructFromMesh()</a>.</p>
 
 </div>
 </div>
@@ -1518,7 +1518,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> ELEMENT_DIM, <a
 
 <p class="definition">Definition at line <a class="el" href="AbstractTetrahedralMesh_8cpp_source.html#l00088">88</a> of file <a class="el" href="AbstractTetrahedralMesh_8cpp_source.html">AbstractTetrahedralMesh.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="AbstractCorrectionTermAssembler_8cpp_source.html#l00042">AbstractCorrectionTermAssembler&lt; ELEM_DIM, SPACE_DIM, PROBLEM_DIM &gt;::AbstractCorrectionTermAssembler()</a>, <a class="el" href="PapillaryFibreCalculator_8hpp_source.html#l00112">PapillaryFibreCalculator::PapillaryFibreCalculator()</a>, <a class="el" href="QuadraturePointsGroup_8cpp_source.html#l00040">QuadraturePointsGroup&lt; DIM &gt;::QuadraturePointsGroup()</a>, <a class="el" href="PapillaryFibreCalculator_8hpp_source.html#l00120">PapillaryFibreCalculator::CalculateFibreOrientations()</a>, <a class="el" href="CuboidMeshConstructor_8cpp_source.html#l00040">CuboidMeshConstructor&lt; ELEMENT_DIM, SPACE_DIM &gt;::Construct()</a>, <a class="el" href="AbstractTetrahedralMesh_8cpp_source.html#l00837">AbstractTetrahedralMesh&lt; ELEMENT_DIM, SPACE_DIM &gt;::ConstructFromMesh()</a>, <a class="el" href="AbstractCardiacMechanicsSolver_8cpp_source.html#l00134">AbstractCardiacMechanicsSolver&lt; ELASTICITY_SOLVER, DIM &gt;::SetFineCoarseMeshPair()</a>, <a class="el" href="FineCoarseMeshPair_8cpp_source.html#l00104">FineCoarseMeshPair&lt; DIM &gt;::SetUpBoxes()</a>, <a class="el" href="CellwiseDataGradient_8cpp_source.html#l00046">CellwiseDataGradient&lt; DIM &gt;::SetupGradients()</a>, <a class="el" href="AveragedSourceEllipticPde_8cpp_source.html#l00084">AveragedSourceEllipticPde&lt; DIM &gt;::SetupSourceTerms()</a>, <a class="el" href="AveragedSourceParabolicPde_8cpp_source.html#l00092">AveragedSourceParabolicPde&lt; DIM &gt;::SetupSourceTerms()</a>, and <a class="el" href="XdmfMeshWriter_8cpp_source.html#l00054">XdmfMeshWriter&lt; ELEMENT_DIM, SPACE_DIM &gt;::WriteFilesUsingMesh()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="AbstractCorrectionTermAssembler_8cpp_source.html#l00042">AbstractCorrectionTermAssembler&lt; ELEM_DIM, SPACE_DIM, PROBLEM_DIM &gt;::AbstractCorrectionTermAssembler()</a>, <a class="el" href="PapillaryFibreCalculator_8hpp_source.html#l00112">PapillaryFibreCalculator::PapillaryFibreCalculator()</a>, <a class="el" href="QuadraturePointsGroup_8cpp_source.html#l00040">QuadraturePointsGroup&lt; DIM &gt;::QuadraturePointsGroup()</a>, <a class="el" href="PapillaryFibreCalculator_8hpp_source.html#l00120">PapillaryFibreCalculator::CalculateFibreOrientations()</a>, <a class="el" href="CuboidMeshConstructor_8cpp_source.html#l00040">CuboidMeshConstructor&lt; ELEMENT_DIM, SPACE_DIM &gt;::Construct()</a>, <a class="el" href="AbstractTetrahedralMesh_8cpp_source.html#l00834">AbstractTetrahedralMesh&lt; ELEMENT_DIM, SPACE_DIM &gt;::ConstructFromMesh()</a>, <a class="el" href="AbstractCardiacMechanicsSolver_8cpp_source.html#l00134">AbstractCardiacMechanicsSolver&lt; ELASTICITY_SOLVER, DIM &gt;::SetFineCoarseMeshPair()</a>, <a class="el" href="FineCoarseMeshPair_8cpp_source.html#l00104">FineCoarseMeshPair&lt; DIM &gt;::SetUpBoxes()</a>, <a class="el" href="CellwiseDataGradient_8cpp_source.html#l00046">CellwiseDataGradient&lt; DIM &gt;::SetupGradients()</a>, <a class="el" href="AveragedSourceEllipticPde_8cpp_source.html#l00084">AveragedSourceEllipticPde&lt; DIM &gt;::SetupSourceTerms()</a>, <a class="el" href="AveragedSourceParabolicPde_8cpp_source.html#l00092">AveragedSourceParabolicPde&lt; DIM &gt;::SetupSourceTerms()</a>, and <a class="el" href="XdmfMeshWriter_8cpp_source.html#l00054">XdmfMeshWriter&lt; ELEMENT_DIM, SPACE_DIM &gt;::WriteFilesUsingMesh()</a>.</p>
 
 </div>
 </div>

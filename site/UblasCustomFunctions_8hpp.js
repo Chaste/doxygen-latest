@@ -14,6 +14,8 @@ var UblasCustomFunctions_8hpp =
     [ "Determinant", "UblasCustomFunctions_8hpp.html#abee3e4d9f91ccd3bf0e18a239ac46b36", null ],
     [ "Determinant", "UblasCustomFunctions_8hpp.html#a7eafe2de215355fa25f6548c6bf16938", null ],
     [ "Determinant", "UblasCustomFunctions_8hpp.html#a60b2fa1ffc1cd7af1e813c562a627bb3", null ],
+    [ "ElementwiseMax", "UblasCustomFunctions_8hpp.html#a05a1c53c5ebf5cc00cf910a8b975fd86", null ],
+    [ "ElementwiseMin", "UblasCustomFunctions_8hpp.html#a03e87e042f8c19e145451923bf7c7b54", null ],
     [ "Inverse", "UblasCustomFunctions_8hpp.html#aca2348309b0ce622ae7e5adc914b112f", null ],
     [ "Inverse", "UblasCustomFunctions_8hpp.html#a6e89c62c24ca5d36975f2f3e44afcd03", null ],
     [ "Inverse", "UblasCustomFunctions_8hpp.html#a2b6fdee2f97970a6288ec3259ffd55bd", null ],

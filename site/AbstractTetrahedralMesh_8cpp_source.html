@@ -23,7 +23,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="chaste-logo-60x60.jpg"/></td>
   <td id="projectalign">
-   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::8e2524c725a7e642dcb7da75a9346f25d41cf044</span>
+   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::9146d0044395efd1a5a6dab6ca4230981e096ee6</span>
    </div>
   </td>
  </tr>
@@ -967,270 +967,267 @@ $(document).ready(function(){initNavTree('AbstractTetrahedralMesh_8cpp_source.ht
 <div class="line"><a id="l00818" name="l00818"></a><span class="lineno">  818</span>                forward_star_nodes.insert(p_elem-&gt;<a class="code hl_function" href="classAbstractElement.html#a900ed88c6152ec2911ecfa35c933075e">GetNodeGlobalIndex</a>(i));</div>
 <div class="line"><a id="l00819" name="l00819"></a><span class="lineno">  819</span>            }</div>
 <div class="line"><a id="l00820" name="l00820"></a><span class="lineno">  820</span>        }</div>
-<div class="line"><a id="l00821" name="l00821"></a><span class="lineno">  821</span>        <span class="keywordflow">if</span> (forward_star_nodes.size() &gt; max_connectivity)</div>
-<div class="line"><a id="l00822" name="l00822"></a><span class="lineno">  822</span>        {</div>
-<div class="line"><a id="l00823" name="l00823"></a><span class="lineno">  823</span>            max_connectivity = forward_star_nodes.size();</div>
-<div class="line"><a id="l00824" name="l00824"></a><span class="lineno">  824</span>        }</div>
-<div class="line"><a id="l00825" name="l00825"></a><span class="lineno">  825</span>    }</div>
-<div class="line"><a id="l00826" name="l00826"></a><span class="lineno">  826</span>    <span class="keywordflow">return</span> max_connectivity;</div>
-<div class="line"><a id="l00827" name="l00827"></a><span class="lineno">  827</span>}</div>
+<div class="line"><a id="l00821" name="l00821"></a><span class="lineno">  821</span>        max_connectivity = std::max(max_connectivity, <span class="keyword">static_cast&lt;</span><span class="keywordtype">unsigned</span><span class="keyword">&gt;</span>(forward_star_nodes.size()));</div>
+<div class="line"><a id="l00822" name="l00822"></a><span class="lineno">  822</span>    }</div>
+<div class="line"><a id="l00823" name="l00823"></a><span class="lineno">  823</span>    <span class="keywordflow">return</span> max_connectivity;</div>
+<div class="line"><a id="l00824" name="l00824"></a><span class="lineno">  824</span>}</div>
 </div>
-<div class="line"><a id="l00828" name="l00828"></a><span class="lineno">  828</span> </div>
-<div class="line"><a id="l00829" name="l00829"></a><span class="lineno">  829</span><span class="keyword">template</span>&lt;<span class="keywordtype">unsigned</span> ELEMENT_DIM, <span class="keywordtype">unsigned</span> SPACE_DIM&gt;</div>
-<div class="foldopen" id="foldopen00830" data-start="{" data-end="}">
-<div class="line"><a id="l00830" name="l00830"></a><span class="lineno"><a class="line" href="classAbstractTetrahedralMesh.html#a829868c212c7d2f5a7704a3229d7e36d">  830</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classAbstractTetrahedralMesh.html#a829868c212c7d2f5a7704a3229d7e36d">AbstractTetrahedralMesh&lt;ELEMENT_DIM, SPACE_DIM&gt;::GetHaloNodeIndices</a>(std::vector&lt;unsigned&gt;&amp; rHaloIndices)<span class="keyword"> const</span></div>
-<div class="line"><a id="l00831" name="l00831"></a><span class="lineno">  831</span><span class="keyword"></span>{</div>
-<div class="line"><a id="l00832" name="l00832"></a><span class="lineno">  832</span>    <span class="comment">// Make sure the output vector is empty</span></div>
-<div class="line"><a id="l00833" name="l00833"></a><span class="lineno">  833</span>    rHaloIndices.clear();</div>
-<div class="line"><a id="l00834" name="l00834"></a><span class="lineno">  834</span>}</div>
+<div class="line"><a id="l00825" name="l00825"></a><span class="lineno">  825</span> </div>
+<div class="line"><a id="l00826" name="l00826"></a><span class="lineno">  826</span><span class="keyword">template</span>&lt;<span class="keywordtype">unsigned</span> ELEMENT_DIM, <span class="keywordtype">unsigned</span> SPACE_DIM&gt;</div>
+<div class="foldopen" id="foldopen00827" data-start="{" data-end="}">
+<div class="line"><a id="l00827" name="l00827"></a><span class="lineno"><a class="line" href="classAbstractTetrahedralMesh.html#a829868c212c7d2f5a7704a3229d7e36d">  827</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classAbstractTetrahedralMesh.html#a829868c212c7d2f5a7704a3229d7e36d">AbstractTetrahedralMesh&lt;ELEMENT_DIM, SPACE_DIM&gt;::GetHaloNodeIndices</a>(std::vector&lt;unsigned&gt;&amp; rHaloIndices)<span class="keyword"> const</span></div>
+<div class="line"><a id="l00828" name="l00828"></a><span class="lineno">  828</span><span class="keyword"></span>{</div>
+<div class="line"><a id="l00829" name="l00829"></a><span class="lineno">  829</span>    <span class="comment">// Make sure the output vector is empty</span></div>
+<div class="line"><a id="l00830" name="l00830"></a><span class="lineno">  830</span>    rHaloIndices.clear();</div>
+<div class="line"><a id="l00831" name="l00831"></a><span class="lineno">  831</span>}</div>
 </div>
-<div class="line"><a id="l00835" name="l00835"></a><span class="lineno">  835</span> </div>
-<div class="line"><a id="l00836" name="l00836"></a><span class="lineno">  836</span><span class="keyword">template</span>&lt;<span class="keywordtype">unsigned</span> ELEMENT_DIM, <span class="keywordtype">unsigned</span> SPACE_DIM&gt;</div>
-<div class="foldopen" id="foldopen00837" data-start="{" data-end="}">
-<div class="line"><a id="l00837" name="l00837"></a><span class="lineno"><a class="line" href="classAbstractTetrahedralMesh.html#a58117ae299e18890024229126015a377">  837</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classAbstractTetrahedralMesh.html#a58117ae299e18890024229126015a377">AbstractTetrahedralMesh&lt;ELEMENT_DIM, SPACE_DIM&gt;::ConstructFromMesh</a>(<a class="code hl_class" href="classAbstractTetrahedralMesh.html">AbstractTetrahedralMesh&lt;ELEMENT_DIM, SPACE_DIM&gt;</a>&amp; rOtherMesh)</div>
-<div class="line"><a id="l00838" name="l00838"></a><span class="lineno">  838</span>{</div>
-<div class="line"><a id="l00839" name="l00839"></a><span class="lineno">  839</span>    <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> i=0; i&lt;rOtherMesh.<a class="code hl_function" href="classAbstractMesh.html#a47fc94727ced2f9fa234c896653e76e4">GetNumNodes</a>(); i++)</div>
-<div class="line"><a id="l00840" name="l00840"></a><span class="lineno">  840</span>    {</div>
-<div class="line"><a id="l00841" name="l00841"></a><span class="lineno">  841</span>        <a class="code hl_class" href="classNode.html">Node&lt;SPACE_DIM&gt;</a>* p_node =  rOtherMesh.<a class="code hl_function" href="classAbstractMesh.html#a9c0e16a572d40d8599ca1adde020a2e4">GetNode</a>(i);</div>
-<div class="line"><a id="l00842" name="l00842"></a><span class="lineno">  842</span>        assert(!p_node-&gt;<a class="code hl_function" href="classNode.html#a8e6c5214267104093b74d64b505023ea">IsDeleted</a>());</div>
-<div class="line"><a id="l00843" name="l00843"></a><span class="lineno">  843</span>        <span class="keyword">const</span> c_vector&lt;double, SPACE_DIM&gt;&amp; location=p_node-&gt;<a class="code hl_function" href="classNode.html#aa125ab5172596c6bf3a993e25211a7da">rGetLocation</a>();</div>
-<div class="line"><a id="l00844" name="l00844"></a><span class="lineno">  844</span>        <span class="keywordtype">bool</span> is_boundary=p_node-&gt;<a class="code hl_function" href="classNode.html#aa64c9da53049117167d0daceac1c53b4">IsBoundaryNode</a>();</div>
-<div class="line"><a id="l00845" name="l00845"></a><span class="lineno">  845</span> </div>
-<div class="line"><a id="l00846" name="l00846"></a><span class="lineno">  846</span>        <a class="code hl_class" href="classNode.html">Node&lt;SPACE_DIM&gt;</a>* p_node_copy = <span class="keyword">new</span> <a class="code hl_class" href="classNode.html">Node&lt;SPACE_DIM&gt;</a>(i, location, is_boundary);</div>
-<div class="line"><a id="l00847" name="l00847"></a><span class="lineno">  847</span>        this-&gt;mNodes.push_back( p_node_copy );</div>
-<div class="line"><a id="l00848" name="l00848"></a><span class="lineno">  848</span>        <span class="keywordflow">if</span> (is_boundary)</div>
-<div class="line"><a id="l00849" name="l00849"></a><span class="lineno">  849</span>        {</div>
-<div class="line"><a id="l00850" name="l00850"></a><span class="lineno">  850</span>            this-&gt;mBoundaryNodes.push_back( p_node_copy );</div>
-<div class="line"><a id="l00851" name="l00851"></a><span class="lineno">  851</span>        }</div>
-<div class="line"><a id="l00852" name="l00852"></a><span class="lineno">  852</span>    }</div>
-<div class="line"><a id="l00853" name="l00853"></a><span class="lineno">  853</span> </div>
-<div class="line"><a id="l00854" name="l00854"></a><span class="lineno">  854</span>    <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> i=0; i&lt;rOtherMesh.<a class="code hl_function" href="classAbstractTetrahedralMesh.html#aedf161bba302ef0cf3ef2a54e104a782">GetNumElements</a>(); i++)</div>
-<div class="line"><a id="l00855" name="l00855"></a><span class="lineno">  855</span>    {</div>
-<div class="line"><a id="l00856" name="l00856"></a><span class="lineno">  856</span>        <a class="code hl_class" href="classElement.html">Element&lt;ELEMENT_DIM, SPACE_DIM&gt;</a>* p_elem = rOtherMesh.<a class="code hl_function" href="classAbstractTetrahedralMesh.html#a8b461de1c8f2e0c2d889b5ec2d03c0a8">GetElement</a>(i);</div>
-<div class="line"><a id="l00857" name="l00857"></a><span class="lineno">  857</span>        assert(!p_elem-&gt;<a class="code hl_function" href="classAbstractElement.html#a7d097f9521027b2d65b8bd7cecf84920">IsDeleted</a>());</div>
-<div class="line"><a id="l00858" name="l00858"></a><span class="lineno">  858</span>        std::vector&lt;Node&lt;SPACE_DIM&gt;*&gt; nodes_for_element;</div>
-<div class="line"><a id="l00859" name="l00859"></a><span class="lineno">  859</span>        <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> j=0; j&lt;p_elem-&gt;<a class="code hl_function" href="classAbstractElement.html#a814b20706bde8803ced5c2bce05d109b">GetNumNodes</a>(); j++)</div>
-<div class="line"><a id="l00860" name="l00860"></a><span class="lineno">  860</span>        {</div>
-<div class="line"><a id="l00861" name="l00861"></a><span class="lineno">  861</span>            nodes_for_element.push_back(this-&gt;mNodes[ p_elem-&gt;<a class="code hl_function" href="classAbstractElement.html#a900ed88c6152ec2911ecfa35c933075e">GetNodeGlobalIndex</a>(j) ]);</div>
-<div class="line"><a id="l00862" name="l00862"></a><span class="lineno">  862</span>        }</div>
-<div class="line"><a id="l00863" name="l00863"></a><span class="lineno">  863</span>        <a class="code hl_class" href="classElement.html">Element&lt;ELEMENT_DIM, SPACE_DIM&gt;</a>* p_elem_copy = <span class="keyword">new</span> <a class="code hl_class" href="classElement.html">Element&lt;ELEMENT_DIM, SPACE_DIM&gt;</a>(i, nodes_for_element);</div>
-<div class="line"><a id="l00864" name="l00864"></a><span class="lineno">  864</span>        p_elem_copy-&gt;<a class="code hl_function" href="classElement.html#a4ee884caa38974e47ce023b9a503a84c">RegisterWithNodes</a>();</div>
-<div class="line"><a id="l00865" name="l00865"></a><span class="lineno">  865</span>        this-&gt;mElements.push_back(p_elem_copy);</div>
-<div class="line"><a id="l00866" name="l00866"></a><span class="lineno">  866</span>    }</div>
-<div class="line"><a id="l00867" name="l00867"></a><span class="lineno">  867</span> </div>
-<div class="line"><a id="l00868" name="l00868"></a><span class="lineno">  868</span>    <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> i=0; i&lt;rOtherMesh.<a class="code hl_function" href="classAbstractTetrahedralMesh.html#a3e7f4de42f50fe6b9c7b9796a7bc4990">GetNumBoundaryElements</a>(); i++)</div>
-<div class="line"><a id="l00869" name="l00869"></a><span class="lineno">  869</span>    {</div>
-<div class="line"><a id="l00870" name="l00870"></a><span class="lineno">  870</span>        <a class="code hl_class" href="classBoundaryElement.html">BoundaryElement</a>&lt;ELEMENT_DIM-1, SPACE_DIM&gt;* p_b_elem =  rOtherMesh.<a class="code hl_function" href="classAbstractTetrahedralMesh.html#abfc4f3ee1ebd134844fe3fda84efd25d">GetBoundaryElement</a>(i);</div>
-<div class="line"><a id="l00871" name="l00871"></a><span class="lineno">  871</span>        assert(!p_b_elem-&gt;IsDeleted());</div>
-<div class="line"><a id="l00872" name="l00872"></a><span class="lineno">  872</span>        std::vector&lt;Node&lt;SPACE_DIM&gt;*&gt; nodes_for_element;</div>
-<div class="line"><a id="l00873" name="l00873"></a><span class="lineno">  873</span>        <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> j=0; j&lt;p_b_elem-&gt;GetNumNodes(); j++)</div>
-<div class="line"><a id="l00874" name="l00874"></a><span class="lineno">  874</span>        {</div>
-<div class="line"><a id="l00875" name="l00875"></a><span class="lineno">  875</span>            nodes_for_element.push_back(this-&gt;mNodes[ p_b_elem-&gt;GetNodeGlobalIndex(j) ]);</div>
-<div class="line"><a id="l00876" name="l00876"></a><span class="lineno">  876</span>        }</div>
-<div class="line"><a id="l00877" name="l00877"></a><span class="lineno">  877</span>        <a class="code hl_class" href="classBoundaryElement.html">BoundaryElement</a>&lt;ELEMENT_DIM-1, SPACE_DIM&gt;* p_b_elem_copy = <span class="keyword">new</span> <a class="code hl_class" href="classBoundaryElement.html">BoundaryElement</a>&lt;ELEMENT_DIM-1, SPACE_DIM&gt;(i, nodes_for_element);</div>
-<div class="line"><a id="l00878" name="l00878"></a><span class="lineno">  878</span>        p_b_elem_copy-&gt;<a class="code hl_function" href="classBoundaryElement.html#a672a8ca5d9e001d1a4ea6d2f205ed48c">RegisterWithNodes</a>();</div>
-<div class="line"><a id="l00879" name="l00879"></a><span class="lineno">  879</span>        this-&gt;mBoundaryElements.push_back(p_b_elem_copy);</div>
-<div class="line"><a id="l00880" name="l00880"></a><span class="lineno">  880</span>    }</div>
-<div class="line"><a id="l00881" name="l00881"></a><span class="lineno">  881</span>    this-&gt;RefreshMesh();</div>
-<div class="line"><a id="l00882" name="l00882"></a><span class="lineno">  882</span> </div>
-<div class="line"><a id="l00883" name="l00883"></a><span class="lineno">  883</span>}</div>
+<div class="line"><a id="l00832" name="l00832"></a><span class="lineno">  832</span> </div>
+<div class="line"><a id="l00833" name="l00833"></a><span class="lineno">  833</span><span class="keyword">template</span>&lt;<span class="keywordtype">unsigned</span> ELEMENT_DIM, <span class="keywordtype">unsigned</span> SPACE_DIM&gt;</div>
+<div class="foldopen" id="foldopen00834" data-start="{" data-end="}">
+<div class="line"><a id="l00834" name="l00834"></a><span class="lineno"><a class="line" href="classAbstractTetrahedralMesh.html#a58117ae299e18890024229126015a377">  834</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classAbstractTetrahedralMesh.html#a58117ae299e18890024229126015a377">AbstractTetrahedralMesh&lt;ELEMENT_DIM, SPACE_DIM&gt;::ConstructFromMesh</a>(<a class="code hl_class" href="classAbstractTetrahedralMesh.html">AbstractTetrahedralMesh&lt;ELEMENT_DIM, SPACE_DIM&gt;</a>&amp; rOtherMesh)</div>
+<div class="line"><a id="l00835" name="l00835"></a><span class="lineno">  835</span>{</div>
+<div class="line"><a id="l00836" name="l00836"></a><span class="lineno">  836</span>    <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> i=0; i&lt;rOtherMesh.<a class="code hl_function" href="classAbstractMesh.html#a47fc94727ced2f9fa234c896653e76e4">GetNumNodes</a>(); i++)</div>
+<div class="line"><a id="l00837" name="l00837"></a><span class="lineno">  837</span>    {</div>
+<div class="line"><a id="l00838" name="l00838"></a><span class="lineno">  838</span>        <a class="code hl_class" href="classNode.html">Node&lt;SPACE_DIM&gt;</a>* p_node =  rOtherMesh.<a class="code hl_function" href="classAbstractMesh.html#a9c0e16a572d40d8599ca1adde020a2e4">GetNode</a>(i);</div>
+<div class="line"><a id="l00839" name="l00839"></a><span class="lineno">  839</span>        assert(!p_node-&gt;<a class="code hl_function" href="classNode.html#a8e6c5214267104093b74d64b505023ea">IsDeleted</a>());</div>
+<div class="line"><a id="l00840" name="l00840"></a><span class="lineno">  840</span>        <span class="keyword">const</span> c_vector&lt;double, SPACE_DIM&gt;&amp; location=p_node-&gt;<a class="code hl_function" href="classNode.html#aa125ab5172596c6bf3a993e25211a7da">rGetLocation</a>();</div>
+<div class="line"><a id="l00841" name="l00841"></a><span class="lineno">  841</span>        <span class="keywordtype">bool</span> is_boundary=p_node-&gt;<a class="code hl_function" href="classNode.html#aa64c9da53049117167d0daceac1c53b4">IsBoundaryNode</a>();</div>
+<div class="line"><a id="l00842" name="l00842"></a><span class="lineno">  842</span> </div>
+<div class="line"><a id="l00843" name="l00843"></a><span class="lineno">  843</span>        <a class="code hl_class" href="classNode.html">Node&lt;SPACE_DIM&gt;</a>* p_node_copy = <span class="keyword">new</span> <a class="code hl_class" href="classNode.html">Node&lt;SPACE_DIM&gt;</a>(i, location, is_boundary);</div>
+<div class="line"><a id="l00844" name="l00844"></a><span class="lineno">  844</span>        this-&gt;mNodes.push_back( p_node_copy );</div>
+<div class="line"><a id="l00845" name="l00845"></a><span class="lineno">  845</span>        <span class="keywordflow">if</span> (is_boundary)</div>
+<div class="line"><a id="l00846" name="l00846"></a><span class="lineno">  846</span>        {</div>
+<div class="line"><a id="l00847" name="l00847"></a><span class="lineno">  847</span>            this-&gt;mBoundaryNodes.push_back( p_node_copy );</div>
+<div class="line"><a id="l00848" name="l00848"></a><span class="lineno">  848</span>        }</div>
+<div class="line"><a id="l00849" name="l00849"></a><span class="lineno">  849</span>    }</div>
+<div class="line"><a id="l00850" name="l00850"></a><span class="lineno">  850</span> </div>
+<div class="line"><a id="l00851" name="l00851"></a><span class="lineno">  851</span>    <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> i=0; i&lt;rOtherMesh.<a class="code hl_function" href="classAbstractTetrahedralMesh.html#aedf161bba302ef0cf3ef2a54e104a782">GetNumElements</a>(); i++)</div>
+<div class="line"><a id="l00852" name="l00852"></a><span class="lineno">  852</span>    {</div>
+<div class="line"><a id="l00853" name="l00853"></a><span class="lineno">  853</span>        <a class="code hl_class" href="classElement.html">Element&lt;ELEMENT_DIM, SPACE_DIM&gt;</a>* p_elem = rOtherMesh.<a class="code hl_function" href="classAbstractTetrahedralMesh.html#a8b461de1c8f2e0c2d889b5ec2d03c0a8">GetElement</a>(i);</div>
+<div class="line"><a id="l00854" name="l00854"></a><span class="lineno">  854</span>        assert(!p_elem-&gt;<a class="code hl_function" href="classAbstractElement.html#a7d097f9521027b2d65b8bd7cecf84920">IsDeleted</a>());</div>
+<div class="line"><a id="l00855" name="l00855"></a><span class="lineno">  855</span>        std::vector&lt;Node&lt;SPACE_DIM&gt;*&gt; nodes_for_element;</div>
+<div class="line"><a id="l00856" name="l00856"></a><span class="lineno">  856</span>        <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> j=0; j&lt;p_elem-&gt;<a class="code hl_function" href="classAbstractElement.html#a814b20706bde8803ced5c2bce05d109b">GetNumNodes</a>(); j++)</div>
+<div class="line"><a id="l00857" name="l00857"></a><span class="lineno">  857</span>        {</div>
+<div class="line"><a id="l00858" name="l00858"></a><span class="lineno">  858</span>            nodes_for_element.push_back(this-&gt;mNodes[ p_elem-&gt;<a class="code hl_function" href="classAbstractElement.html#a900ed88c6152ec2911ecfa35c933075e">GetNodeGlobalIndex</a>(j) ]);</div>
+<div class="line"><a id="l00859" name="l00859"></a><span class="lineno">  859</span>        }</div>
+<div class="line"><a id="l00860" name="l00860"></a><span class="lineno">  860</span>        <a class="code hl_class" href="classElement.html">Element&lt;ELEMENT_DIM, SPACE_DIM&gt;</a>* p_elem_copy = <span class="keyword">new</span> <a class="code hl_class" href="classElement.html">Element&lt;ELEMENT_DIM, SPACE_DIM&gt;</a>(i, nodes_for_element);</div>
+<div class="line"><a id="l00861" name="l00861"></a><span class="lineno">  861</span>        p_elem_copy-&gt;<a class="code hl_function" href="classElement.html#a4ee884caa38974e47ce023b9a503a84c">RegisterWithNodes</a>();</div>
+<div class="line"><a id="l00862" name="l00862"></a><span class="lineno">  862</span>        this-&gt;mElements.push_back(p_elem_copy);</div>
+<div class="line"><a id="l00863" name="l00863"></a><span class="lineno">  863</span>    }</div>
+<div class="line"><a id="l00864" name="l00864"></a><span class="lineno">  864</span> </div>
+<div class="line"><a id="l00865" name="l00865"></a><span class="lineno">  865</span>    <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> i=0; i&lt;rOtherMesh.<a class="code hl_function" href="classAbstractTetrahedralMesh.html#a3e7f4de42f50fe6b9c7b9796a7bc4990">GetNumBoundaryElements</a>(); i++)</div>
+<div class="line"><a id="l00866" name="l00866"></a><span class="lineno">  866</span>    {</div>
+<div class="line"><a id="l00867" name="l00867"></a><span class="lineno">  867</span>        <a class="code hl_class" href="classBoundaryElement.html">BoundaryElement</a>&lt;ELEMENT_DIM-1, SPACE_DIM&gt;* p_b_elem =  rOtherMesh.<a class="code hl_function" href="classAbstractTetrahedralMesh.html#abfc4f3ee1ebd134844fe3fda84efd25d">GetBoundaryElement</a>(i);</div>
+<div class="line"><a id="l00868" name="l00868"></a><span class="lineno">  868</span>        assert(!p_b_elem-&gt;IsDeleted());</div>
+<div class="line"><a id="l00869" name="l00869"></a><span class="lineno">  869</span>        std::vector&lt;Node&lt;SPACE_DIM&gt;*&gt; nodes_for_element;</div>
+<div class="line"><a id="l00870" name="l00870"></a><span class="lineno">  870</span>        <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> j=0; j&lt;p_b_elem-&gt;GetNumNodes(); j++)</div>
+<div class="line"><a id="l00871" name="l00871"></a><span class="lineno">  871</span>        {</div>
+<div class="line"><a id="l00872" name="l00872"></a><span class="lineno">  872</span>            nodes_for_element.push_back(this-&gt;mNodes[ p_b_elem-&gt;GetNodeGlobalIndex(j) ]);</div>
+<div class="line"><a id="l00873" name="l00873"></a><span class="lineno">  873</span>        }</div>
+<div class="line"><a id="l00874" name="l00874"></a><span class="lineno">  874</span>        <a class="code hl_class" href="classBoundaryElement.html">BoundaryElement</a>&lt;ELEMENT_DIM-1, SPACE_DIM&gt;* p_b_elem_copy = <span class="keyword">new</span> <a class="code hl_class" href="classBoundaryElement.html">BoundaryElement</a>&lt;ELEMENT_DIM-1, SPACE_DIM&gt;(i, nodes_for_element);</div>
+<div class="line"><a id="l00875" name="l00875"></a><span class="lineno">  875</span>        p_b_elem_copy-&gt;<a class="code hl_function" href="classBoundaryElement.html#a672a8ca5d9e001d1a4ea6d2f205ed48c">RegisterWithNodes</a>();</div>
+<div class="line"><a id="l00876" name="l00876"></a><span class="lineno">  876</span>        this-&gt;mBoundaryElements.push_back(p_b_elem_copy);</div>
+<div class="line"><a id="l00877" name="l00877"></a><span class="lineno">  877</span>    }</div>
+<div class="line"><a id="l00878" name="l00878"></a><span class="lineno">  878</span>    this-&gt;RefreshMesh();</div>
+<div class="line"><a id="l00879" name="l00879"></a><span class="lineno">  879</span> </div>
+<div class="line"><a id="l00880" name="l00880"></a><span class="lineno">  880</span>}</div>
 </div>
-<div class="line"><a id="l00884" name="l00884"></a><span class="lineno">  884</span> </div>
-<div class="line"><a id="l00885" name="l00885"></a><span class="lineno">  885</span><span class="keyword">template</span> &lt;<span class="keywordtype">unsigned</span> ELEMENT_DIM, <span class="keywordtype">unsigned</span> SPACE_DIM&gt;</div>
-<div class="foldopen" id="foldopen00886" data-start="{" data-end="}">
-<div class="line"><a id="l00886" name="l00886"></a><span class="lineno"><a class="line" href="classAbstractTetrahedralMesh.html#a2673b92918ba2ecb58d7c6be35562976">  886</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classAbstractTetrahedralMesh.html#a2673b92918ba2ecb58d7c6be35562976">AbstractTetrahedralMesh&lt;ELEMENT_DIM, SPACE_DIM&gt;::CalculateNodeExchange</a>(</div>
-<div class="line"><a id="l00887" name="l00887"></a><span class="lineno">  887</span>                                     std::vector&lt;std::vector&lt;unsigned&gt; &gt;&amp; rNodesToSendPerProcess,</div>
-<div class="line"><a id="l00888" name="l00888"></a><span class="lineno">  888</span>                                     std::vector&lt;std::vector&lt;unsigned&gt; &gt;&amp; rNodesToReceivePerProcess)</div>
-<div class="line"><a id="l00889" name="l00889"></a><span class="lineno">  889</span>{</div>
-<div class="line"><a id="l00890" name="l00890"></a><span class="lineno">  890</span>    assert( rNodesToSendPerProcess.empty() );</div>
-<div class="line"><a id="l00891" name="l00891"></a><span class="lineno">  891</span>    assert( rNodesToReceivePerProcess.empty() );</div>
-<div class="line"><a id="l00892" name="l00892"></a><span class="lineno">  892</span> </div>
-<div class="line"><a id="l00893" name="l00893"></a><span class="lineno">  893</span>    <span class="comment">//Initialise vectors of sets for the exchange data</span></div>
-<div class="line"><a id="l00894" name="l00894"></a><span class="lineno">  894</span>    std::vector&lt;std::set&lt;unsigned&gt; &gt; node_sets_to_send_per_process;</div>
-<div class="line"><a id="l00895" name="l00895"></a><span class="lineno">  895</span>    std::vector&lt;std::set&lt;unsigned&gt; &gt; node_sets_to_receive_per_process;</div>
-<div class="line"><a id="l00896" name="l00896"></a><span class="lineno">  896</span> </div>
-<div class="line"><a id="l00897" name="l00897"></a><span class="lineno">  897</span>    node_sets_to_send_per_process.resize(<a class="code hl_function" href="classPetscTools.html#af356e0bc76119082d764ce55397fd4b1">PetscTools::GetNumProcs</a>());</div>
-<div class="line"><a id="l00898" name="l00898"></a><span class="lineno">  898</span>    node_sets_to_receive_per_process.resize(<a class="code hl_function" href="classPetscTools.html#af356e0bc76119082d764ce55397fd4b1">PetscTools::GetNumProcs</a>());</div>
-<div class="line"><a id="l00899" name="l00899"></a><span class="lineno">  899</span>    std::vector&lt;unsigned&gt; global_lows = this-&gt;GetDistributedVectorFactory()-&gt;rGetGlobalLows();</div>
-<div class="line"><a id="l00900" name="l00900"></a><span class="lineno">  900</span> </div>
-<div class="line"><a id="l00901" name="l00901"></a><span class="lineno">  901</span>    <span class="keywordflow">for</span> (<span class="keyword">typename</span> <a class="code hl_class" href="classAbstractTetrahedralMesh_1_1ElementIterator.html">AbstractTetrahedralMesh&lt;ELEMENT_DIM, SPACE_DIM&gt;::ElementIterator</a> iter = this-&gt;GetElementIteratorBegin();</div>
-<div class="line"><a id="l00902" name="l00902"></a><span class="lineno">  902</span>         iter != this-&gt;GetElementIteratorEnd();</div>
-<div class="line"><a id="l00903" name="l00903"></a><span class="lineno">  903</span>         ++iter)</div>
-<div class="line"><a id="l00904" name="l00904"></a><span class="lineno">  904</span>    {</div>
-<div class="line"><a id="l00905" name="l00905"></a><span class="lineno">  905</span>        std::vector &lt;unsigned&gt; nodes_on_this_process;</div>
-<div class="line"><a id="l00906" name="l00906"></a><span class="lineno">  906</span>        std::vector &lt;unsigned&gt; nodes_not_on_this_process;</div>
-<div class="line"><a id="l00907" name="l00907"></a><span class="lineno">  907</span>        <span class="comment">//Calculate local and non-local node indices</span></div>
-<div class="line"><a id="l00908" name="l00908"></a><span class="lineno">  908</span>        <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> i=0; i&lt;ELEMENT_DIM+1; i++)</div>
-<div class="line"><a id="l00909" name="l00909"></a><span class="lineno">  909</span>        {</div>
-<div class="line"><a id="l00910" name="l00910"></a><span class="lineno">  910</span>            <span class="keywordtype">unsigned</span> node_index=iter-&gt;GetNodeGlobalIndex(i);</div>
-<div class="line"><a id="l00911" name="l00911"></a><span class="lineno">  911</span>            <span class="keywordflow">if</span> (this-&gt;GetDistributedVectorFactory()-&gt;IsGlobalIndexLocal(node_index))</div>
-<div class="line"><a id="l00912" name="l00912"></a><span class="lineno">  912</span>            {</div>
-<div class="line"><a id="l00913" name="l00913"></a><span class="lineno">  913</span>                nodes_on_this_process.push_back(node_index);</div>
-<div class="line"><a id="l00914" name="l00914"></a><span class="lineno">  914</span>            }</div>
-<div class="line"><a id="l00915" name="l00915"></a><span class="lineno">  915</span>            <span class="keywordflow">else</span></div>
-<div class="line"><a id="l00916" name="l00916"></a><span class="lineno">  916</span>            {</div>
-<div class="line"><a id="l00917" name="l00917"></a><span class="lineno">  917</span>                nodes_not_on_this_process.push_back(node_index);</div>
-<div class="line"><a id="l00918" name="l00918"></a><span class="lineno">  918</span>            }</div>
-<div class="line"><a id="l00919" name="l00919"></a><span class="lineno">  919</span>        }</div>
-<div class="line"><a id="l00920" name="l00920"></a><span class="lineno">  920</span>        <span class="comment">/*</span></div>
-<div class="line"><a id="l00921" name="l00921"></a><span class="lineno">  921</span><span class="comment">         * If this is a TetrahedralMesh (not distributed) then it&#39;s possible that we own none</span></div>
-<div class="line"><a id="l00922" name="l00922"></a><span class="lineno">  922</span><span class="comment">         * of the nodes in this element.  In that case we must skip the element.</span></div>
-<div class="line"><a id="l00923" name="l00923"></a><span class="lineno">  923</span><span class="comment">         */</span></div>
-<div class="line"><a id="l00924" name="l00924"></a><span class="lineno">  924</span>        <span class="keywordflow">if</span> (nodes_on_this_process.empty())</div>
-<div class="line"><a id="l00925" name="l00925"></a><span class="lineno">  925</span>        {</div>
-<div class="line"><a id="l00926" name="l00926"></a><span class="lineno">  926</span>            <span class="keywordflow">continue</span>; <span class="comment">//Move on to the next element.</span></div>
-<div class="line"><a id="l00928" name="l00928"></a><span class="lineno">  928</span>        }</div>
-<div class="line"><a id="l00929" name="l00929"></a><span class="lineno">  929</span>        <span class="comment">// If there are any non-local nodes on this element then we need to add to the data exchange</span></div>
-<div class="line"><a id="l00930" name="l00930"></a><span class="lineno">  930</span>        <span class="keywordflow">if</span> (!nodes_not_on_this_process.empty())</div>
-<div class="line"><a id="l00931" name="l00931"></a><span class="lineno">  931</span>        {</div>
-<div class="line"><a id="l00932" name="l00932"></a><span class="lineno">  932</span>            <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> i=0; i&lt;nodes_not_on_this_process.size(); i++)</div>
-<div class="line"><a id="l00933" name="l00933"></a><span class="lineno">  933</span>            {</div>
-<div class="line"><a id="l00934" name="l00934"></a><span class="lineno">  934</span>                <span class="comment">// Calculate who owns this remote node</span></div>
-<div class="line"><a id="l00935" name="l00935"></a><span class="lineno">  935</span>                <span class="keywordtype">unsigned</span> remote_process=global_lows.size()-1;</div>
-<div class="line"><a id="l00936" name="l00936"></a><span class="lineno">  936</span>                <span class="keywordflow">for</span> (; global_lows[remote_process] &gt; nodes_not_on_this_process[i]; remote_process--)</div>
-<div class="line"><a id="l00937" name="l00937"></a><span class="lineno">  937</span>                {</div>
-<div class="line"><a id="l00938" name="l00938"></a><span class="lineno">  938</span>                }</div>
+<div class="line"><a id="l00881" name="l00881"></a><span class="lineno">  881</span> </div>
+<div class="line"><a id="l00882" name="l00882"></a><span class="lineno">  882</span><span class="keyword">template</span> &lt;<span class="keywordtype">unsigned</span> ELEMENT_DIM, <span class="keywordtype">unsigned</span> SPACE_DIM&gt;</div>
+<div class="foldopen" id="foldopen00883" data-start="{" data-end="}">
+<div class="line"><a id="l00883" name="l00883"></a><span class="lineno"><a class="line" href="classAbstractTetrahedralMesh.html#a2673b92918ba2ecb58d7c6be35562976">  883</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classAbstractTetrahedralMesh.html#a2673b92918ba2ecb58d7c6be35562976">AbstractTetrahedralMesh&lt;ELEMENT_DIM, SPACE_DIM&gt;::CalculateNodeExchange</a>(</div>
+<div class="line"><a id="l00884" name="l00884"></a><span class="lineno">  884</span>                                     std::vector&lt;std::vector&lt;unsigned&gt; &gt;&amp; rNodesToSendPerProcess,</div>
+<div class="line"><a id="l00885" name="l00885"></a><span class="lineno">  885</span>                                     std::vector&lt;std::vector&lt;unsigned&gt; &gt;&amp; rNodesToReceivePerProcess)</div>
+<div class="line"><a id="l00886" name="l00886"></a><span class="lineno">  886</span>{</div>
+<div class="line"><a id="l00887" name="l00887"></a><span class="lineno">  887</span>    assert( rNodesToSendPerProcess.empty() );</div>
+<div class="line"><a id="l00888" name="l00888"></a><span class="lineno">  888</span>    assert( rNodesToReceivePerProcess.empty() );</div>
+<div class="line"><a id="l00889" name="l00889"></a><span class="lineno">  889</span> </div>
+<div class="line"><a id="l00890" name="l00890"></a><span class="lineno">  890</span>    <span class="comment">//Initialise vectors of sets for the exchange data</span></div>
+<div class="line"><a id="l00891" name="l00891"></a><span class="lineno">  891</span>    std::vector&lt;std::set&lt;unsigned&gt; &gt; node_sets_to_send_per_process;</div>
+<div class="line"><a id="l00892" name="l00892"></a><span class="lineno">  892</span>    std::vector&lt;std::set&lt;unsigned&gt; &gt; node_sets_to_receive_per_process;</div>
+<div class="line"><a id="l00893" name="l00893"></a><span class="lineno">  893</span> </div>
+<div class="line"><a id="l00894" name="l00894"></a><span class="lineno">  894</span>    node_sets_to_send_per_process.resize(<a class="code hl_function" href="classPetscTools.html#af356e0bc76119082d764ce55397fd4b1">PetscTools::GetNumProcs</a>());</div>
+<div class="line"><a id="l00895" name="l00895"></a><span class="lineno">  895</span>    node_sets_to_receive_per_process.resize(<a class="code hl_function" href="classPetscTools.html#af356e0bc76119082d764ce55397fd4b1">PetscTools::GetNumProcs</a>());</div>
+<div class="line"><a id="l00896" name="l00896"></a><span class="lineno">  896</span>    std::vector&lt;unsigned&gt; global_lows = this-&gt;GetDistributedVectorFactory()-&gt;rGetGlobalLows();</div>
+<div class="line"><a id="l00897" name="l00897"></a><span class="lineno">  897</span> </div>
+<div class="line"><a id="l00898" name="l00898"></a><span class="lineno">  898</span>    <span class="keywordflow">for</span> (<span class="keyword">typename</span> <a class="code hl_class" href="classAbstractTetrahedralMesh_1_1ElementIterator.html">AbstractTetrahedralMesh&lt;ELEMENT_DIM, SPACE_DIM&gt;::ElementIterator</a> iter = this-&gt;GetElementIteratorBegin();</div>
+<div class="line"><a id="l00899" name="l00899"></a><span class="lineno">  899</span>         iter != this-&gt;GetElementIteratorEnd();</div>
+<div class="line"><a id="l00900" name="l00900"></a><span class="lineno">  900</span>         ++iter)</div>
+<div class="line"><a id="l00901" name="l00901"></a><span class="lineno">  901</span>    {</div>
+<div class="line"><a id="l00902" name="l00902"></a><span class="lineno">  902</span>        std::vector &lt;unsigned&gt; nodes_on_this_process;</div>
+<div class="line"><a id="l00903" name="l00903"></a><span class="lineno">  903</span>        std::vector &lt;unsigned&gt; nodes_not_on_this_process;</div>
+<div class="line"><a id="l00904" name="l00904"></a><span class="lineno">  904</span>        <span class="comment">//Calculate local and non-local node indices</span></div>
+<div class="line"><a id="l00905" name="l00905"></a><span class="lineno">  905</span>        <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> i=0; i&lt;ELEMENT_DIM+1; i++)</div>
+<div class="line"><a id="l00906" name="l00906"></a><span class="lineno">  906</span>        {</div>
+<div class="line"><a id="l00907" name="l00907"></a><span class="lineno">  907</span>            <span class="keywordtype">unsigned</span> node_index=iter-&gt;GetNodeGlobalIndex(i);</div>
+<div class="line"><a id="l00908" name="l00908"></a><span class="lineno">  908</span>            <span class="keywordflow">if</span> (this-&gt;GetDistributedVectorFactory()-&gt;IsGlobalIndexLocal(node_index))</div>
+<div class="line"><a id="l00909" name="l00909"></a><span class="lineno">  909</span>            {</div>
+<div class="line"><a id="l00910" name="l00910"></a><span class="lineno">  910</span>                nodes_on_this_process.push_back(node_index);</div>
+<div class="line"><a id="l00911" name="l00911"></a><span class="lineno">  911</span>            }</div>
+<div class="line"><a id="l00912" name="l00912"></a><span class="lineno">  912</span>            <span class="keywordflow">else</span></div>
+<div class="line"><a id="l00913" name="l00913"></a><span class="lineno">  913</span>            {</div>
+<div class="line"><a id="l00914" name="l00914"></a><span class="lineno">  914</span>                nodes_not_on_this_process.push_back(node_index);</div>
+<div class="line"><a id="l00915" name="l00915"></a><span class="lineno">  915</span>            }</div>
+<div class="line"><a id="l00916" name="l00916"></a><span class="lineno">  916</span>        }</div>
+<div class="line"><a id="l00917" name="l00917"></a><span class="lineno">  917</span>        <span class="comment">/*</span></div>
+<div class="line"><a id="l00918" name="l00918"></a><span class="lineno">  918</span><span class="comment">         * If this is a TetrahedralMesh (not distributed) then it&#39;s possible that we own none</span></div>
+<div class="line"><a id="l00919" name="l00919"></a><span class="lineno">  919</span><span class="comment">         * of the nodes in this element.  In that case we must skip the element.</span></div>
+<div class="line"><a id="l00920" name="l00920"></a><span class="lineno">  920</span><span class="comment">         */</span></div>
+<div class="line"><a id="l00921" name="l00921"></a><span class="lineno">  921</span>        <span class="keywordflow">if</span> (nodes_on_this_process.empty())</div>
+<div class="line"><a id="l00922" name="l00922"></a><span class="lineno">  922</span>        {</div>
+<div class="line"><a id="l00923" name="l00923"></a><span class="lineno">  923</span>            <span class="keywordflow">continue</span>; <span class="comment">//Move on to the next element.</span></div>
+<div class="line"><a id="l00925" name="l00925"></a><span class="lineno">  925</span>        }</div>
+<div class="line"><a id="l00926" name="l00926"></a><span class="lineno">  926</span>        <span class="comment">// If there are any non-local nodes on this element then we need to add to the data exchange</span></div>
+<div class="line"><a id="l00927" name="l00927"></a><span class="lineno">  927</span>        <span class="keywordflow">if</span> (!nodes_not_on_this_process.empty())</div>
+<div class="line"><a id="l00928" name="l00928"></a><span class="lineno">  928</span>        {</div>
+<div class="line"><a id="l00929" name="l00929"></a><span class="lineno">  929</span>            <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> i=0; i&lt;nodes_not_on_this_process.size(); i++)</div>
+<div class="line"><a id="l00930" name="l00930"></a><span class="lineno">  930</span>            {</div>
+<div class="line"><a id="l00931" name="l00931"></a><span class="lineno">  931</span>                <span class="comment">// Calculate who owns this remote node</span></div>
+<div class="line"><a id="l00932" name="l00932"></a><span class="lineno">  932</span>                <span class="keywordtype">unsigned</span> remote_process=global_lows.size()-1;</div>
+<div class="line"><a id="l00933" name="l00933"></a><span class="lineno">  933</span>                <span class="keywordflow">for</span> (; global_lows[remote_process] &gt; nodes_not_on_this_process[i]; remote_process--)</div>
+<div class="line"><a id="l00934" name="l00934"></a><span class="lineno">  934</span>                {</div>
+<div class="line"><a id="l00935" name="l00935"></a><span class="lineno">  935</span>                }</div>
+<div class="line"><a id="l00936" name="l00936"></a><span class="lineno">  936</span> </div>
+<div class="line"><a id="l00937" name="l00937"></a><span class="lineno">  937</span>                <span class="comment">// Add this node to the correct receive set</span></div>
+<div class="line"><a id="l00938" name="l00938"></a><span class="lineno">  938</span>                node_sets_to_receive_per_process[remote_process].insert(nodes_not_on_this_process[i]);</div>
 <div class="line"><a id="l00939" name="l00939"></a><span class="lineno">  939</span> </div>
-<div class="line"><a id="l00940" name="l00940"></a><span class="lineno">  940</span>                <span class="comment">// Add this node to the correct receive set</span></div>
-<div class="line"><a id="l00941" name="l00941"></a><span class="lineno">  941</span>                node_sets_to_receive_per_process[remote_process].insert(nodes_not_on_this_process[i]);</div>
-<div class="line"><a id="l00942" name="l00942"></a><span class="lineno">  942</span> </div>
-<div class="line"><a id="l00943" name="l00943"></a><span class="lineno">  943</span>                <span class="comment">// Add all local nodes to the send set</span></div>
-<div class="line"><a id="l00944" name="l00944"></a><span class="lineno">  944</span>                <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> j=0; j&lt;nodes_on_this_process.size(); j++)</div>
-<div class="line"><a id="l00945" name="l00945"></a><span class="lineno">  945</span>                {</div>
-<div class="line"><a id="l00946" name="l00946"></a><span class="lineno">  946</span>                    node_sets_to_send_per_process[remote_process].insert(nodes_on_this_process[j]);</div>
-<div class="line"><a id="l00947" name="l00947"></a><span class="lineno">  947</span>                }</div>
-<div class="line"><a id="l00948" name="l00948"></a><span class="lineno">  948</span>            }</div>
-<div class="line"><a id="l00949" name="l00949"></a><span class="lineno">  949</span>        }</div>
-<div class="line"><a id="l00950" name="l00950"></a><span class="lineno">  950</span>    }</div>
-<div class="line"><a id="l00951" name="l00951"></a><span class="lineno">  951</span> </div>
-<div class="line"><a id="l00952" name="l00952"></a><span class="lineno">  952</span>    <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> process_number = 0; process_number &lt; <a class="code hl_function" href="classPetscTools.html#af356e0bc76119082d764ce55397fd4b1">PetscTools::GetNumProcs</a>(); process_number++)</div>
-<div class="line"><a id="l00953" name="l00953"></a><span class="lineno">  953</span>    {</div>
-<div class="line"><a id="l00954" name="l00954"></a><span class="lineno">  954</span>        std::vector&lt;unsigned&gt; process_send_vector( node_sets_to_send_per_process[process_number].begin(),</div>
-<div class="line"><a id="l00955" name="l00955"></a><span class="lineno">  955</span>                                                   node_sets_to_send_per_process[process_number].end()    );</div>
-<div class="line"><a id="l00956" name="l00956"></a><span class="lineno">  956</span>        std::sort(process_send_vector.begin(), process_send_vector.end());</div>
-<div class="line"><a id="l00957" name="l00957"></a><span class="lineno">  957</span> </div>
-<div class="line"><a id="l00958" name="l00958"></a><span class="lineno">  958</span>        rNodesToSendPerProcess.push_back(process_send_vector);</div>
-<div class="line"><a id="l00959" name="l00959"></a><span class="lineno">  959</span> </div>
-<div class="line"><a id="l00960" name="l00960"></a><span class="lineno">  960</span>        std::vector&lt;unsigned&gt; process_receive_vector( node_sets_to_receive_per_process[process_number].begin(),</div>
-<div class="line"><a id="l00961" name="l00961"></a><span class="lineno">  961</span>                                                      node_sets_to_receive_per_process[process_number].end()    );</div>
-<div class="line"><a id="l00962" name="l00962"></a><span class="lineno">  962</span>        std::sort(process_receive_vector.begin(), process_receive_vector.end());</div>
+<div class="line"><a id="l00940" name="l00940"></a><span class="lineno">  940</span>                <span class="comment">// Add all local nodes to the send set</span></div>
+<div class="line"><a id="l00941" name="l00941"></a><span class="lineno">  941</span>                <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> j=0; j&lt;nodes_on_this_process.size(); j++)</div>
+<div class="line"><a id="l00942" name="l00942"></a><span class="lineno">  942</span>                {</div>
+<div class="line"><a id="l00943" name="l00943"></a><span class="lineno">  943</span>                    node_sets_to_send_per_process[remote_process].insert(nodes_on_this_process[j]);</div>
+<div class="line"><a id="l00944" name="l00944"></a><span class="lineno">  944</span>                }</div>
+<div class="line"><a id="l00945" name="l00945"></a><span class="lineno">  945</span>            }</div>
+<div class="line"><a id="l00946" name="l00946"></a><span class="lineno">  946</span>        }</div>
+<div class="line"><a id="l00947" name="l00947"></a><span class="lineno">  947</span>    }</div>
+<div class="line"><a id="l00948" name="l00948"></a><span class="lineno">  948</span> </div>
+<div class="line"><a id="l00949" name="l00949"></a><span class="lineno">  949</span>    <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> process_number = 0; process_number &lt; <a class="code hl_function" href="classPetscTools.html#af356e0bc76119082d764ce55397fd4b1">PetscTools::GetNumProcs</a>(); process_number++)</div>
+<div class="line"><a id="l00950" name="l00950"></a><span class="lineno">  950</span>    {</div>
+<div class="line"><a id="l00951" name="l00951"></a><span class="lineno">  951</span>        std::vector&lt;unsigned&gt; process_send_vector( node_sets_to_send_per_process[process_number].begin(),</div>
+<div class="line"><a id="l00952" name="l00952"></a><span class="lineno">  952</span>                                                   node_sets_to_send_per_process[process_number].end()    );</div>
+<div class="line"><a id="l00953" name="l00953"></a><span class="lineno">  953</span>        std::sort(process_send_vector.begin(), process_send_vector.end());</div>
+<div class="line"><a id="l00954" name="l00954"></a><span class="lineno">  954</span> </div>
+<div class="line"><a id="l00955" name="l00955"></a><span class="lineno">  955</span>        rNodesToSendPerProcess.push_back(process_send_vector);</div>
+<div class="line"><a id="l00956" name="l00956"></a><span class="lineno">  956</span> </div>
+<div class="line"><a id="l00957" name="l00957"></a><span class="lineno">  957</span>        std::vector&lt;unsigned&gt; process_receive_vector( node_sets_to_receive_per_process[process_number].begin(),</div>
+<div class="line"><a id="l00958" name="l00958"></a><span class="lineno">  958</span>                                                      node_sets_to_receive_per_process[process_number].end()    );</div>
+<div class="line"><a id="l00959" name="l00959"></a><span class="lineno">  959</span>        std::sort(process_receive_vector.begin(), process_receive_vector.end());</div>
+<div class="line"><a id="l00960" name="l00960"></a><span class="lineno">  960</span> </div>
+<div class="line"><a id="l00961" name="l00961"></a><span class="lineno">  961</span>        rNodesToReceivePerProcess.push_back(process_receive_vector);</div>
+<div class="line"><a id="l00962" name="l00962"></a><span class="lineno">  962</span>    }</div>
 <div class="line"><a id="l00963" name="l00963"></a><span class="lineno">  963</span> </div>
-<div class="line"><a id="l00964" name="l00964"></a><span class="lineno">  964</span>        rNodesToReceivePerProcess.push_back(process_receive_vector);</div>
-<div class="line"><a id="l00965" name="l00965"></a><span class="lineno">  965</span>    }</div>
-<div class="line"><a id="l00966" name="l00966"></a><span class="lineno">  966</span> </div>
-<div class="line"><a id="l00967" name="l00967"></a><span class="lineno">  967</span>}</div>
+<div class="line"><a id="l00964" name="l00964"></a><span class="lineno">  964</span>}</div>
 </div>
-<div class="line"><a id="l00968" name="l00968"></a><span class="lineno">  968</span><span class="keyword">template</span> &lt;<span class="keywordtype">unsigned</span> ELEMENT_DIM, <span class="keywordtype">unsigned</span> SPACE_DIM&gt;</div>
-<div class="foldopen" id="foldopen00969" data-start="{" data-end="}">
-<div class="line"><a id="l00969" name="l00969"></a><span class="lineno"><a class="line" href="classAbstractTetrahedralMesh.html#a915badea8c69373c2ad54099a0d69f3e">  969</a></span>c_vector&lt;double, 2&gt; <a class="code hl_function" href="classAbstractTetrahedralMesh.html#a915badea8c69373c2ad54099a0d69f3e">AbstractTetrahedralMesh&lt;ELEMENT_DIM, SPACE_DIM&gt;::CalculateMinMaxEdgeLengths</a>()</div>
-<div class="line"><a id="l00970" name="l00970"></a><span class="lineno">  970</span>{</div>
-<div class="line"><a id="l00971" name="l00971"></a><span class="lineno">  971</span>    c_vector&lt;double, 2&gt; min_max;</div>
-<div class="line"><a id="l00972" name="l00972"></a><span class="lineno">  972</span>    min_max[0] = DBL_MAX;</div>
-<div class="line"><a id="l00973" name="l00973"></a><span class="lineno">  973</span>    min_max[1] = 0.0;</div>
-<div class="line"><a id="l00974" name="l00974"></a><span class="lineno">  974</span>    <span class="keywordflow">for</span> (<span class="keyword">typename</span> <a class="code hl_class" href="classAbstractTetrahedralMesh_1_1ElementIterator.html">AbstractTetrahedralMesh&lt;ELEMENT_DIM, SPACE_DIM&gt;::ElementIterator</a> ele_iter = GetElementIteratorBegin();</div>
-<div class="line"><a id="l00975" name="l00975"></a><span class="lineno">  975</span>            ele_iter != GetElementIteratorEnd();</div>
-<div class="line"><a id="l00976" name="l00976"></a><span class="lineno">  976</span>            ++ele_iter)</div>
-<div class="line"><a id="l00977" name="l00977"></a><span class="lineno">  977</span>    {</div>
-<div class="line"><a id="l00978" name="l00978"></a><span class="lineno">  978</span>        c_vector&lt;double, 2&gt; ele_min_max = ele_iter-&gt;CalculateMinMaxEdgeLengths();</div>
-<div class="line"><a id="l00979" name="l00979"></a><span class="lineno">  979</span>        min_max[0] = std::min(min_max[0], ele_min_max[0]);</div>
-<div class="line"><a id="l00980" name="l00980"></a><span class="lineno">  980</span>        min_max[1] = std::max(min_max[1], ele_min_max[1]);</div>
-<div class="line"><a id="l00981" name="l00981"></a><span class="lineno">  981</span>    }</div>
-<div class="line"><a id="l00982" name="l00982"></a><span class="lineno">  982</span>    <span class="keywordflow">return</span> min_max;</div>
-<div class="line"><a id="l00983" name="l00983"></a><span class="lineno">  983</span>}</div>
+<div class="line"><a id="l00965" name="l00965"></a><span class="lineno">  965</span><span class="keyword">template</span> &lt;<span class="keywordtype">unsigned</span> ELEMENT_DIM, <span class="keywordtype">unsigned</span> SPACE_DIM&gt;</div>
+<div class="foldopen" id="foldopen00966" data-start="{" data-end="}">
+<div class="line"><a id="l00966" name="l00966"></a><span class="lineno"><a class="line" href="classAbstractTetrahedralMesh.html#a915badea8c69373c2ad54099a0d69f3e">  966</a></span>c_vector&lt;double, 2&gt; <a class="code hl_function" href="classAbstractTetrahedralMesh.html#a915badea8c69373c2ad54099a0d69f3e">AbstractTetrahedralMesh&lt;ELEMENT_DIM, SPACE_DIM&gt;::CalculateMinMaxEdgeLengths</a>()</div>
+<div class="line"><a id="l00967" name="l00967"></a><span class="lineno">  967</span>{</div>
+<div class="line"><a id="l00968" name="l00968"></a><span class="lineno">  968</span>    c_vector&lt;double, 2&gt; min_max;</div>
+<div class="line"><a id="l00969" name="l00969"></a><span class="lineno">  969</span>    min_max[0] = DBL_MAX;</div>
+<div class="line"><a id="l00970" name="l00970"></a><span class="lineno">  970</span>    min_max[1] = 0.0;</div>
+<div class="line"><a id="l00971" name="l00971"></a><span class="lineno">  971</span>    <span class="keywordflow">for</span> (<span class="keyword">typename</span> <a class="code hl_class" href="classAbstractTetrahedralMesh_1_1ElementIterator.html">AbstractTetrahedralMesh&lt;ELEMENT_DIM, SPACE_DIM&gt;::ElementIterator</a> ele_iter = GetElementIteratorBegin();</div>
+<div class="line"><a id="l00972" name="l00972"></a><span class="lineno">  972</span>            ele_iter != GetElementIteratorEnd();</div>
+<div class="line"><a id="l00973" name="l00973"></a><span class="lineno">  973</span>            ++ele_iter)</div>
+<div class="line"><a id="l00974" name="l00974"></a><span class="lineno">  974</span>    {</div>
+<div class="line"><a id="l00975" name="l00975"></a><span class="lineno">  975</span>        c_vector&lt;double, 2&gt; ele_min_max = ele_iter-&gt;CalculateMinMaxEdgeLengths();</div>
+<div class="line"><a id="l00976" name="l00976"></a><span class="lineno">  976</span>        min_max[0] = std::min(min_max[0], ele_min_max[0]);</div>
+<div class="line"><a id="l00977" name="l00977"></a><span class="lineno">  977</span>        min_max[1] = std::max(min_max[1], ele_min_max[1]);</div>
+<div class="line"><a id="l00978" name="l00978"></a><span class="lineno">  978</span>    }</div>
+<div class="line"><a id="l00979" name="l00979"></a><span class="lineno">  979</span>    <span class="keywordflow">return</span> min_max;</div>
+<div class="line"><a id="l00980" name="l00980"></a><span class="lineno">  980</span>}</div>
 </div>
-<div class="line"><a id="l00984" name="l00984"></a><span class="lineno">  984</span> </div>
-<div class="line"><a id="l00985" name="l00985"></a><span class="lineno">  985</span> </div>
-<div class="line"><a id="l00986" name="l00986"></a><span class="lineno">  986</span><span class="keyword">template</span> &lt;<span class="keywordtype">unsigned</span> ELEMENT_DIM, <span class="keywordtype">unsigned</span> SPACE_DIM&gt;</div>
-<div class="foldopen" id="foldopen00987" data-start="{" data-end="}">
-<div class="line"><a id="l00987" name="l00987"></a><span class="lineno"><a class="line" href="classAbstractTetrahedralMesh.html#a26e3d1f0d314be314199434f42f0a73c">  987</a></span><span class="keywordtype">unsigned</span> <a class="code hl_function" href="classAbstractTetrahedralMesh.html#a26e3d1f0d314be314199434f42f0a73c">AbstractTetrahedralMesh&lt;ELEMENT_DIM, SPACE_DIM&gt;::GetContainingElementIndex</a>(<span class="keyword">const</span> <a class="code hl_class" href="classChastePoint.html">ChastePoint&lt;SPACE_DIM&gt;</a>&amp; rTestPoint,</div>
-<div class="line"><a id="l00988" name="l00988"></a><span class="lineno">  988</span>                                                                            <span class="keywordtype">bool</span> strict,</div>
-<div class="line"><a id="l00989" name="l00989"></a><span class="lineno">  989</span>                                                                            std::set&lt;unsigned&gt; testElements,</div>
-<div class="line"><a id="l00990" name="l00990"></a><span class="lineno">  990</span>                                                                            <span class="keywordtype">bool</span> onlyTryWithTestElements)</div>
-<div class="line"><a id="l00991" name="l00991"></a><span class="lineno">  991</span>{</div>
-<div class="line"><a id="l00992" name="l00992"></a><span class="lineno">  992</span>    <span class="keywordflow">for</span> (std::set&lt;unsigned&gt;::iterator iter=testElements.begin(); iter!=testElements.end(); iter++)</div>
-<div class="line"><a id="l00993" name="l00993"></a><span class="lineno">  993</span>    {</div>
-<div class="line"><a id="l00994" name="l00994"></a><span class="lineno">  994</span>        assert(*iter&lt;this-&gt;GetNumElements());</div>
-<div class="line"><a id="l00995" name="l00995"></a><span class="lineno">  995</span>        <span class="keywordflow">if</span> (this-&gt;mElements[*iter]-&gt;IncludesPoint(rTestPoint, strict))</div>
-<div class="line"><a id="l00996" name="l00996"></a><span class="lineno">  996</span>        {</div>
-<div class="line"><a id="l00997" name="l00997"></a><span class="lineno">  997</span>            assert(!this-&gt;mElements[*iter]-&gt;IsDeleted());</div>
-<div class="line"><a id="l00998" name="l00998"></a><span class="lineno">  998</span>            <span class="keywordflow">return</span> *iter;</div>
-<div class="line"><a id="l00999" name="l00999"></a><span class="lineno">  999</span>        }</div>
-<div class="line"><a id="l01000" name="l01000"></a><span class="lineno"> 1000</span>    }</div>
-<div class="line"><a id="l01001" name="l01001"></a><span class="lineno"> 1001</span> </div>
-<div class="line"><a id="l01002" name="l01002"></a><span class="lineno"> 1002</span>    <span class="keywordflow">if</span> (!onlyTryWithTestElements)</div>
-<div class="line"><a id="l01003" name="l01003"></a><span class="lineno"> 1003</span>    {</div>
-<div class="line"><a id="l01004" name="l01004"></a><span class="lineno"> 1004</span>        <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> i=0; i&lt;this-&gt;mElements.size(); i++)</div>
-<div class="line"><a id="l01005" name="l01005"></a><span class="lineno"> 1005</span>        {</div>
-<div class="line"><a id="l01006" name="l01006"></a><span class="lineno"> 1006</span>            <span class="keywordflow">if</span> (this-&gt;mElements[i]-&gt;IncludesPoint(rTestPoint, strict))</div>
-<div class="line"><a id="l01007" name="l01007"></a><span class="lineno"> 1007</span>            {</div>
-<div class="line"><a id="l01008" name="l01008"></a><span class="lineno"> 1008</span>                assert(!this-&gt;mElements[i]-&gt;IsDeleted());</div>
-<div class="line"><a id="l01009" name="l01009"></a><span class="lineno"> 1009</span>                <span class="keywordflow">return</span> i;</div>
-<div class="line"><a id="l01010" name="l01010"></a><span class="lineno"> 1010</span>            }</div>
-<div class="line"><a id="l01011" name="l01011"></a><span class="lineno"> 1011</span>        }</div>
-<div class="line"><a id="l01012" name="l01012"></a><span class="lineno"> 1012</span>    }</div>
-<div class="line"><a id="l01013" name="l01013"></a><span class="lineno"> 1013</span> </div>
-<div class="line"><a id="l01014" name="l01014"></a><span class="lineno"> 1014</span>    <span class="comment">// If it&#39;s in none of the elements, then throw</span></div>
-<div class="line"><a id="l01015" name="l01015"></a><span class="lineno"> 1015</span>    std::stringstream ss;</div>
-<div class="line"><a id="l01016" name="l01016"></a><span class="lineno"> 1016</span>    ss &lt;&lt; <span class="stringliteral">&quot;Point [&quot;</span>;</div>
-<div class="line"><a id="l01017" name="l01017"></a><span class="lineno"> 1017</span>    <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> j=0; (int)j&lt;(<span class="keywordtype">int</span>)SPACE_DIM-1; j++)</div>
-<div class="line"><a id="l01018" name="l01018"></a><span class="lineno"> 1018</span>    {</div>
-<div class="line"><a id="l01019" name="l01019"></a><span class="lineno"> 1019</span>        ss &lt;&lt; rTestPoint[j] &lt;&lt; <span class="stringliteral">&quot;,&quot;</span>;</div>
-<div class="line"><a id="l01020" name="l01020"></a><span class="lineno"> 1020</span>    }</div>
-<div class="line"><a id="l01021" name="l01021"></a><span class="lineno"> 1021</span>    ss &lt;&lt; rTestPoint[SPACE_DIM-1] &lt;&lt; <span class="stringliteral">&quot;] is not in &quot;</span>;</div>
-<div class="line"><a id="l01022" name="l01022"></a><span class="lineno"> 1022</span>    <span class="keywordflow">if</span> (!onlyTryWithTestElements)</div>
-<div class="line"><a id="l01023" name="l01023"></a><span class="lineno"> 1023</span>    {</div>
-<div class="line"><a id="l01024" name="l01024"></a><span class="lineno"> 1024</span>        ss &lt;&lt; <span class="stringliteral">&quot;mesh - all elements tested&quot;</span>;</div>
-<div class="line"><a id="l01025" name="l01025"></a><span class="lineno"> 1025</span>    }</div>
-<div class="line"><a id="l01026" name="l01026"></a><span class="lineno"> 1026</span>    <span class="keywordflow">else</span></div>
-<div class="line"><a id="l01027" name="l01027"></a><span class="lineno"> 1027</span>    {</div>
-<div class="line"><a id="l01028" name="l01028"></a><span class="lineno"> 1028</span>        ss &lt;&lt; <span class="stringliteral">&quot;set of elements given&quot;</span>;</div>
-<div class="line"><a id="l01029" name="l01029"></a><span class="lineno"> 1029</span>    }</div>
-<div class="line"><a id="l01030" name="l01030"></a><span class="lineno"> 1030</span>    <a class="code hl_define" href="Exception_8hpp.html#aa49c727f91093a79c46ee6ecd83548bb">EXCEPTION</a>(ss.str());</div>
-<div class="line"><a id="l01031" name="l01031"></a><span class="lineno"> 1031</span>}</div>
+<div class="line"><a id="l00981" name="l00981"></a><span class="lineno">  981</span> </div>
+<div class="line"><a id="l00982" name="l00982"></a><span class="lineno">  982</span> </div>
+<div class="line"><a id="l00983" name="l00983"></a><span class="lineno">  983</span><span class="keyword">template</span> &lt;<span class="keywordtype">unsigned</span> ELEMENT_DIM, <span class="keywordtype">unsigned</span> SPACE_DIM&gt;</div>
+<div class="foldopen" id="foldopen00984" data-start="{" data-end="}">
+<div class="line"><a id="l00984" name="l00984"></a><span class="lineno"><a class="line" href="classAbstractTetrahedralMesh.html#a26e3d1f0d314be314199434f42f0a73c">  984</a></span><span class="keywordtype">unsigned</span> <a class="code hl_function" href="classAbstractTetrahedralMesh.html#a26e3d1f0d314be314199434f42f0a73c">AbstractTetrahedralMesh&lt;ELEMENT_DIM, SPACE_DIM&gt;::GetContainingElementIndex</a>(<span class="keyword">const</span> <a class="code hl_class" href="classChastePoint.html">ChastePoint&lt;SPACE_DIM&gt;</a>&amp; rTestPoint,</div>
+<div class="line"><a id="l00985" name="l00985"></a><span class="lineno">  985</span>                                                                            <span class="keywordtype">bool</span> strict,</div>
+<div class="line"><a id="l00986" name="l00986"></a><span class="lineno">  986</span>                                                                            std::set&lt;unsigned&gt; testElements,</div>
+<div class="line"><a id="l00987" name="l00987"></a><span class="lineno">  987</span>                                                                            <span class="keywordtype">bool</span> onlyTryWithTestElements)</div>
+<div class="line"><a id="l00988" name="l00988"></a><span class="lineno">  988</span>{</div>
+<div class="line"><a id="l00989" name="l00989"></a><span class="lineno">  989</span>    <span class="keywordflow">for</span> (std::set&lt;unsigned&gt;::iterator iter=testElements.begin(); iter!=testElements.end(); iter++)</div>
+<div class="line"><a id="l00990" name="l00990"></a><span class="lineno">  990</span>    {</div>
+<div class="line"><a id="l00991" name="l00991"></a><span class="lineno">  991</span>        assert(*iter&lt;this-&gt;GetNumElements());</div>
+<div class="line"><a id="l00992" name="l00992"></a><span class="lineno">  992</span>        <span class="keywordflow">if</span> (this-&gt;mElements[*iter]-&gt;IncludesPoint(rTestPoint, strict))</div>
+<div class="line"><a id="l00993" name="l00993"></a><span class="lineno">  993</span>        {</div>
+<div class="line"><a id="l00994" name="l00994"></a><span class="lineno">  994</span>            assert(!this-&gt;mElements[*iter]-&gt;IsDeleted());</div>
+<div class="line"><a id="l00995" name="l00995"></a><span class="lineno">  995</span>            <span class="keywordflow">return</span> *iter;</div>
+<div class="line"><a id="l00996" name="l00996"></a><span class="lineno">  996</span>        }</div>
+<div class="line"><a id="l00997" name="l00997"></a><span class="lineno">  997</span>    }</div>
+<div class="line"><a id="l00998" name="l00998"></a><span class="lineno">  998</span> </div>
+<div class="line"><a id="l00999" name="l00999"></a><span class="lineno">  999</span>    <span class="keywordflow">if</span> (!onlyTryWithTestElements)</div>
+<div class="line"><a id="l01000" name="l01000"></a><span class="lineno"> 1000</span>    {</div>
+<div class="line"><a id="l01001" name="l01001"></a><span class="lineno"> 1001</span>        <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> i=0; i&lt;this-&gt;mElements.size(); i++)</div>
+<div class="line"><a id="l01002" name="l01002"></a><span class="lineno"> 1002</span>        {</div>
+<div class="line"><a id="l01003" name="l01003"></a><span class="lineno"> 1003</span>            <span class="keywordflow">if</span> (this-&gt;mElements[i]-&gt;IncludesPoint(rTestPoint, strict))</div>
+<div class="line"><a id="l01004" name="l01004"></a><span class="lineno"> 1004</span>            {</div>
+<div class="line"><a id="l01005" name="l01005"></a><span class="lineno"> 1005</span>                assert(!this-&gt;mElements[i]-&gt;IsDeleted());</div>
+<div class="line"><a id="l01006" name="l01006"></a><span class="lineno"> 1006</span>                <span class="keywordflow">return</span> i;</div>
+<div class="line"><a id="l01007" name="l01007"></a><span class="lineno"> 1007</span>            }</div>
+<div class="line"><a id="l01008" name="l01008"></a><span class="lineno"> 1008</span>        }</div>
+<div class="line"><a id="l01009" name="l01009"></a><span class="lineno"> 1009</span>    }</div>
+<div class="line"><a id="l01010" name="l01010"></a><span class="lineno"> 1010</span> </div>
+<div class="line"><a id="l01011" name="l01011"></a><span class="lineno"> 1011</span>    <span class="comment">// If it&#39;s in none of the elements, then throw</span></div>
+<div class="line"><a id="l01012" name="l01012"></a><span class="lineno"> 1012</span>    std::stringstream ss;</div>
+<div class="line"><a id="l01013" name="l01013"></a><span class="lineno"> 1013</span>    ss &lt;&lt; <span class="stringliteral">&quot;Point [&quot;</span>;</div>
+<div class="line"><a id="l01014" name="l01014"></a><span class="lineno"> 1014</span>    <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> j=0; (int)j&lt;(<span class="keywordtype">int</span>)SPACE_DIM-1; j++)</div>
+<div class="line"><a id="l01015" name="l01015"></a><span class="lineno"> 1015</span>    {</div>
+<div class="line"><a id="l01016" name="l01016"></a><span class="lineno"> 1016</span>        ss &lt;&lt; rTestPoint[j] &lt;&lt; <span class="stringliteral">&quot;,&quot;</span>;</div>
+<div class="line"><a id="l01017" name="l01017"></a><span class="lineno"> 1017</span>    }</div>
+<div class="line"><a id="l01018" name="l01018"></a><span class="lineno"> 1018</span>    ss &lt;&lt; rTestPoint[SPACE_DIM-1] &lt;&lt; <span class="stringliteral">&quot;] is not in &quot;</span>;</div>
+<div class="line"><a id="l01019" name="l01019"></a><span class="lineno"> 1019</span>    <span class="keywordflow">if</span> (!onlyTryWithTestElements)</div>
+<div class="line"><a id="l01020" name="l01020"></a><span class="lineno"> 1020</span>    {</div>
+<div class="line"><a id="l01021" name="l01021"></a><span class="lineno"> 1021</span>        ss &lt;&lt; <span class="stringliteral">&quot;mesh - all elements tested&quot;</span>;</div>
+<div class="line"><a id="l01022" name="l01022"></a><span class="lineno"> 1022</span>    }</div>
+<div class="line"><a id="l01023" name="l01023"></a><span class="lineno"> 1023</span>    <span class="keywordflow">else</span></div>
+<div class="line"><a id="l01024" name="l01024"></a><span class="lineno"> 1024</span>    {</div>
+<div class="line"><a id="l01025" name="l01025"></a><span class="lineno"> 1025</span>        ss &lt;&lt; <span class="stringliteral">&quot;set of elements given&quot;</span>;</div>
+<div class="line"><a id="l01026" name="l01026"></a><span class="lineno"> 1026</span>    }</div>
+<div class="line"><a id="l01027" name="l01027"></a><span class="lineno"> 1027</span>    <a class="code hl_define" href="Exception_8hpp.html#aa49c727f91093a79c46ee6ecd83548bb">EXCEPTION</a>(ss.str());</div>
+<div class="line"><a id="l01028" name="l01028"></a><span class="lineno"> 1028</span>}</div>
 </div>
-<div class="line"><a id="l01032" name="l01032"></a><span class="lineno"> 1032</span> </div>
-<div class="line"><a id="l01033" name="l01033"></a><span class="lineno"> 1033</span><span class="keyword">template</span> &lt;<span class="keywordtype">unsigned</span> ELEMENT_DIM, <span class="keywordtype">unsigned</span> SPACE_DIM&gt;</div>
-<div class="foldopen" id="foldopen01034" data-start="{" data-end="}">
-<div class="line"><a id="l01034" name="l01034"></a><span class="lineno"><a class="line" href="classAbstractTetrahedralMesh.html#a8a49f0b27aa2bbc3b7cf2a990d2dcd5e"> 1034</a></span><span class="keywordtype">unsigned</span> <a class="code hl_function" href="classAbstractTetrahedralMesh.html#a8a49f0b27aa2bbc3b7cf2a990d2dcd5e">AbstractTetrahedralMesh&lt;ELEMENT_DIM, SPACE_DIM&gt;::GetNearestElementIndexFromTestElements</a>(<span class="keyword">const</span> <a class="code hl_class" href="classChastePoint.html">ChastePoint&lt;SPACE_DIM&gt;</a>&amp; rTestPoint,</div>
-<div class="line"><a id="l01035" name="l01035"></a><span class="lineno"> 1035</span>                                                                                                 std::set&lt;unsigned&gt; testElements)</div>
-<div class="line"><a id="l01036" name="l01036"></a><span class="lineno"> 1036</span>{</div>
-<div class="line"><a id="l01037" name="l01037"></a><span class="lineno"> 1037</span>    assert(testElements.size() &gt; 0);</div>
-<div class="line"><a id="l01038" name="l01038"></a><span class="lineno"> 1038</span>    <a class="code hl_define" href="Exception_8hpp.html#ab812c978627256aabe068eaa9f074b45">EXCEPT_IF_NOT</a>(ELEMENT_DIM == SPACE_DIM); <span class="comment">// LCOV_EXCL_LINE // CalculateInterpolationWeights hits an assertion otherwise</span></div>
-<div class="line"><a id="l01039" name="l01039"></a><span class="lineno"> 1039</span> </div>
-<div class="line"><a id="l01040" name="l01040"></a><span class="lineno"> 1040</span>    <span class="keywordtype">double</span> max_min_weight = -std::numeric_limits&lt;double&gt;::infinity();</div>
-<div class="line"><a id="l01041" name="l01041"></a><span class="lineno"> 1041</span>    <span class="keywordtype">unsigned</span> closest_index = 0;</div>
-<div class="line"><a id="l01042" name="l01042"></a><span class="lineno"> 1042</span>    <span class="keywordflow">for</span> (std::set&lt;unsigned&gt;::iterator iter = testElements.begin();</div>
-<div class="line"><a id="l01043" name="l01043"></a><span class="lineno"> 1043</span>        iter != testElements.end();</div>
-<div class="line"><a id="l01044" name="l01044"></a><span class="lineno"> 1044</span>        iter++)</div>
-<div class="line"><a id="l01045" name="l01045"></a><span class="lineno"> 1045</span>    {</div>
-<div class="line"><a id="l01046" name="l01046"></a><span class="lineno"> 1046</span>        c_vector&lt;double, ELEMENT_DIM+1&gt; weight = this-&gt;mElements[*iter]-&gt;CalculateInterpolationWeights(rTestPoint);</div>
-<div class="line"><a id="l01047" name="l01047"></a><span class="lineno"> 1047</span>        <span class="keywordtype">double</span> neg_weight_sum = 0.0;</div>
-<div class="line"><a id="l01048" name="l01048"></a><span class="lineno"> 1048</span>        <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> j=0; j&lt;=ELEMENT_DIM; j++)</div>
-<div class="line"><a id="l01049" name="l01049"></a><span class="lineno"> 1049</span>        {</div>
-<div class="line"><a id="l01050" name="l01050"></a><span class="lineno"> 1050</span>            <span class="keywordflow">if</span> (weight[j] &lt; 0.0)</div>
-<div class="line"><a id="l01051" name="l01051"></a><span class="lineno"> 1051</span>            {</div>
-<div class="line"><a id="l01052" name="l01052"></a><span class="lineno"> 1052</span>                neg_weight_sum += weight[j];</div>
-<div class="line"><a id="l01053" name="l01053"></a><span class="lineno"> 1053</span>            }</div>
-<div class="line"><a id="l01054" name="l01054"></a><span class="lineno"> 1054</span>        }</div>
-<div class="line"><a id="l01055" name="l01055"></a><span class="lineno"> 1055</span>        <span class="keywordflow">if</span> (neg_weight_sum &gt; max_min_weight)</div>
-<div class="line"><a id="l01056" name="l01056"></a><span class="lineno"> 1056</span>        {</div>
-<div class="line"><a id="l01057" name="l01057"></a><span class="lineno"> 1057</span>            max_min_weight = neg_weight_sum;</div>
-<div class="line"><a id="l01058" name="l01058"></a><span class="lineno"> 1058</span>            closest_index = *iter;</div>
-<div class="line"><a id="l01059" name="l01059"></a><span class="lineno"> 1059</span>        }</div>
-<div class="line"><a id="l01060" name="l01060"></a><span class="lineno"> 1060</span>    }</div>
-<div class="line"><a id="l01061" name="l01061"></a><span class="lineno"> 1061</span>    assert(!this-&gt;mElements[closest_index]-&gt;IsDeleted());</div>
-<div class="line"><a id="l01062" name="l01062"></a><span class="lineno"> 1062</span>    <span class="keywordflow">return</span> closest_index;</div>
-<div class="line"><a id="l01063" name="l01063"></a><span class="lineno"> 1063</span>}</div>
+<div class="line"><a id="l01029" name="l01029"></a><span class="lineno"> 1029</span> </div>
+<div class="line"><a id="l01030" name="l01030"></a><span class="lineno"> 1030</span><span class="keyword">template</span> &lt;<span class="keywordtype">unsigned</span> ELEMENT_DIM, <span class="keywordtype">unsigned</span> SPACE_DIM&gt;</div>
+<div class="foldopen" id="foldopen01031" data-start="{" data-end="}">
+<div class="line"><a id="l01031" name="l01031"></a><span class="lineno"><a class="line" href="classAbstractTetrahedralMesh.html#a8a49f0b27aa2bbc3b7cf2a990d2dcd5e"> 1031</a></span><span class="keywordtype">unsigned</span> <a class="code hl_function" href="classAbstractTetrahedralMesh.html#a8a49f0b27aa2bbc3b7cf2a990d2dcd5e">AbstractTetrahedralMesh&lt;ELEMENT_DIM, SPACE_DIM&gt;::GetNearestElementIndexFromTestElements</a>(<span class="keyword">const</span> <a class="code hl_class" href="classChastePoint.html">ChastePoint&lt;SPACE_DIM&gt;</a>&amp; rTestPoint,</div>
+<div class="line"><a id="l01032" name="l01032"></a><span class="lineno"> 1032</span>                                                                                                 std::set&lt;unsigned&gt; testElements)</div>
+<div class="line"><a id="l01033" name="l01033"></a><span class="lineno"> 1033</span>{</div>
+<div class="line"><a id="l01034" name="l01034"></a><span class="lineno"> 1034</span>    assert(testElements.size() &gt; 0);</div>
+<div class="line"><a id="l01035" name="l01035"></a><span class="lineno"> 1035</span>    <a class="code hl_define" href="Exception_8hpp.html#ab812c978627256aabe068eaa9f074b45">EXCEPT_IF_NOT</a>(ELEMENT_DIM == SPACE_DIM); <span class="comment">// LCOV_EXCL_LINE // CalculateInterpolationWeights hits an assertion otherwise</span></div>
+<div class="line"><a id="l01036" name="l01036"></a><span class="lineno"> 1036</span> </div>
+<div class="line"><a id="l01037" name="l01037"></a><span class="lineno"> 1037</span>    <span class="keywordtype">double</span> max_min_weight = -std::numeric_limits&lt;double&gt;::infinity();</div>
+<div class="line"><a id="l01038" name="l01038"></a><span class="lineno"> 1038</span>    <span class="keywordtype">unsigned</span> closest_index = 0;</div>
+<div class="line"><a id="l01039" name="l01039"></a><span class="lineno"> 1039</span>    <span class="keywordflow">for</span> (std::set&lt;unsigned&gt;::iterator iter = testElements.begin();</div>
+<div class="line"><a id="l01040" name="l01040"></a><span class="lineno"> 1040</span>        iter != testElements.end();</div>
+<div class="line"><a id="l01041" name="l01041"></a><span class="lineno"> 1041</span>        iter++)</div>
+<div class="line"><a id="l01042" name="l01042"></a><span class="lineno"> 1042</span>    {</div>
+<div class="line"><a id="l01043" name="l01043"></a><span class="lineno"> 1043</span>        c_vector&lt;double, ELEMENT_DIM+1&gt; weight = this-&gt;mElements[*iter]-&gt;CalculateInterpolationWeights(rTestPoint);</div>
+<div class="line"><a id="l01044" name="l01044"></a><span class="lineno"> 1044</span>        <span class="keywordtype">double</span> neg_weight_sum = 0.0;</div>
+<div class="line"><a id="l01045" name="l01045"></a><span class="lineno"> 1045</span>        <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> j=0; j&lt;=ELEMENT_DIM; j++)</div>
+<div class="line"><a id="l01046" name="l01046"></a><span class="lineno"> 1046</span>        {</div>
+<div class="line"><a id="l01047" name="l01047"></a><span class="lineno"> 1047</span>            <span class="keywordflow">if</span> (weight[j] &lt; 0.0)</div>
+<div class="line"><a id="l01048" name="l01048"></a><span class="lineno"> 1048</span>            {</div>
+<div class="line"><a id="l01049" name="l01049"></a><span class="lineno"> 1049</span>                neg_weight_sum += weight[j];</div>
+<div class="line"><a id="l01050" name="l01050"></a><span class="lineno"> 1050</span>            }</div>
+<div class="line"><a id="l01051" name="l01051"></a><span class="lineno"> 1051</span>        }</div>
+<div class="line"><a id="l01052" name="l01052"></a><span class="lineno"> 1052</span>        <span class="keywordflow">if</span> (neg_weight_sum &gt; max_min_weight)</div>
+<div class="line"><a id="l01053" name="l01053"></a><span class="lineno"> 1053</span>        {</div>
+<div class="line"><a id="l01054" name="l01054"></a><span class="lineno"> 1054</span>            max_min_weight = neg_weight_sum;</div>
+<div class="line"><a id="l01055" name="l01055"></a><span class="lineno"> 1055</span>            closest_index = *iter;</div>
+<div class="line"><a id="l01056" name="l01056"></a><span class="lineno"> 1056</span>        }</div>
+<div class="line"><a id="l01057" name="l01057"></a><span class="lineno"> 1057</span>    }</div>
+<div class="line"><a id="l01058" name="l01058"></a><span class="lineno"> 1058</span>    assert(!this-&gt;mElements[closest_index]-&gt;IsDeleted());</div>
+<div class="line"><a id="l01059" name="l01059"></a><span class="lineno"> 1059</span>    <span class="keywordflow">return</span> closest_index;</div>
+<div class="line"><a id="l01060" name="l01060"></a><span class="lineno"> 1060</span>}</div>
 </div>
 </div>
-<div class="line"><a id="l01064" name="l01064"></a><span class="lineno"> 1064</span> </div>
-<div class="line"><a id="l01065" name="l01065"></a><span class="lineno"> 1065</span><span class="comment">// Explicit instantiation</span></div>
-<div class="line"><a id="l01066" name="l01066"></a><span class="lineno"> 1066</span><span class="keyword">template</span> <span class="keyword">class </span><a class="code hl_class" href="classAbstractTetrahedralMesh.html">AbstractTetrahedralMesh&lt;1,1&gt;</a>;</div>
-<div class="line"><a id="l01067" name="l01067"></a><span class="lineno"> 1067</span><span class="keyword">template</span> <span class="keyword">class </span><a class="code hl_class" href="classAbstractTetrahedralMesh.html">AbstractTetrahedralMesh&lt;1,2&gt;</a>;</div>
-<div class="line"><a id="l01068" name="l01068"></a><span class="lineno"> 1068</span><span class="keyword">template</span> <span class="keyword">class </span><a class="code hl_class" href="classAbstractTetrahedralMesh.html">AbstractTetrahedralMesh&lt;1,3&gt;</a>;</div>
-<div class="line"><a id="l01069" name="l01069"></a><span class="lineno"> 1069</span><span class="keyword">template</span> <span class="keyword">class </span><a class="code hl_class" href="classAbstractTetrahedralMesh.html">AbstractTetrahedralMesh&lt;2,2&gt;</a>;</div>
-<div class="line"><a id="l01070" name="l01070"></a><span class="lineno"> 1070</span><span class="keyword">template</span> <span class="keyword">class </span><a class="code hl_class" href="classAbstractTetrahedralMesh.html">AbstractTetrahedralMesh&lt;2,3&gt;</a>;</div>
-<div class="line"><a id="l01071" name="l01071"></a><span class="lineno"> 1071</span><span class="keyword">template</span> <span class="keyword">class </span><a class="code hl_class" href="classAbstractTetrahedralMesh.html">AbstractTetrahedralMesh&lt;3,3&gt;</a>;</div>
+<div class="line"><a id="l01061" name="l01061"></a><span class="lineno"> 1061</span> </div>
+<div class="line"><a id="l01062" name="l01062"></a><span class="lineno"> 1062</span><span class="comment">// Explicit instantiation</span></div>
+<div class="line"><a id="l01063" name="l01063"></a><span class="lineno"> 1063</span><span class="keyword">template</span> <span class="keyword">class </span><a class="code hl_class" href="classAbstractTetrahedralMesh.html">AbstractTetrahedralMesh&lt;1,1&gt;</a>;</div>
+<div class="line"><a id="l01064" name="l01064"></a><span class="lineno"> 1064</span><span class="keyword">template</span> <span class="keyword">class </span><a class="code hl_class" href="classAbstractTetrahedralMesh.html">AbstractTetrahedralMesh&lt;1,2&gt;</a>;</div>
+<div class="line"><a id="l01065" name="l01065"></a><span class="lineno"> 1065</span><span class="keyword">template</span> <span class="keyword">class </span><a class="code hl_class" href="classAbstractTetrahedralMesh.html">AbstractTetrahedralMesh&lt;1,3&gt;</a>;</div>
+<div class="line"><a id="l01066" name="l01066"></a><span class="lineno"> 1066</span><span class="keyword">template</span> <span class="keyword">class </span><a class="code hl_class" href="classAbstractTetrahedralMesh.html">AbstractTetrahedralMesh&lt;2,2&gt;</a>;</div>
+<div class="line"><a id="l01067" name="l01067"></a><span class="lineno"> 1067</span><span class="keyword">template</span> <span class="keyword">class </span><a class="code hl_class" href="classAbstractTetrahedralMesh.html">AbstractTetrahedralMesh&lt;2,3&gt;</a>;</div>
+<div class="line"><a id="l01068" name="l01068"></a><span class="lineno"> 1068</span><span class="keyword">template</span> <span class="keyword">class </span><a class="code hl_class" href="classAbstractTetrahedralMesh.html">AbstractTetrahedralMesh&lt;3,3&gt;</a>;</div>
 </div>
 </div>
 </div>
@@ -1279,27 +1276,27 @@ $(document).ready(function(){initNavTree('AbstractTetrahedralMesh_8cpp_source.ht
 <div class="ttc" id="aclassAbstractTetrahedralMesh_html_a0a3065d3c31097fff35a4761791bcaaf"><div class="ttname"><a href="classAbstractTetrahedralMesh.html#a0a3065d3c31097fff35a4761791bcaaf">AbstractTetrahedralMesh::ConstructRegularSlabMesh</a></div><div class="ttdeci">void ConstructRegularSlabMesh(double spaceStep, double width, double height=0, double depth=0)</div><div class="ttdef"><b>Definition</b> <a href="AbstractTetrahedralMesh_8cpp_source.html#l00570">AbstractTetrahedralMesh.cpp:570</a></div></div>
 <div class="ttc" id="aclassAbstractTetrahedralMesh_html_a164ebb3ce9ae84a2286431b0177ee79f"><div class="ttname"><a href="classAbstractTetrahedralMesh.html#a164ebb3ce9ae84a2286431b0177ee79f">AbstractTetrahedralMesh::GetNumLocalBoundaryElements</a></div><div class="ttdeci">virtual unsigned GetNumLocalBoundaryElements() const</div><div class="ttdef"><b>Definition</b> <a href="AbstractTetrahedralMesh_8cpp_source.html#l00112">AbstractTetrahedralMesh.cpp:112</a></div></div>
 <div class="ttc" id="aclassAbstractTetrahedralMesh_html_a1ee674fcd0ecba7ed3e09ff3d76efc83"><div class="ttname"><a href="classAbstractTetrahedralMesh.html#a1ee674fcd0ecba7ed3e09ff3d76efc83">AbstractTetrahedralMesh::CalculateDesignatedOwnershipOfElement</a></div><div class="ttdeci">virtual bool CalculateDesignatedOwnershipOfElement(unsigned elementIndex)</div><div class="ttdef"><b>Definition</b> <a href="AbstractTetrahedralMesh_8cpp_source.html#l00702">AbstractTetrahedralMesh.cpp:702</a></div></div>
-<div class="ttc" id="aclassAbstractTetrahedralMesh_html_a2673b92918ba2ecb58d7c6be35562976"><div class="ttname"><a href="classAbstractTetrahedralMesh.html#a2673b92918ba2ecb58d7c6be35562976">AbstractTetrahedralMesh::CalculateNodeExchange</a></div><div class="ttdeci">void CalculateNodeExchange(std::vector&lt; std::vector&lt; unsigned &gt; &gt; &amp;rNodesToSendPerProcess, std::vector&lt; std::vector&lt; unsigned &gt; &gt; &amp;rNodesToReceivePerProcess)</div><div class="ttdef"><b>Definition</b> <a href="AbstractTetrahedralMesh_8cpp_source.html#l00886">AbstractTetrahedralMesh.cpp:886</a></div></div>
-<div class="ttc" id="aclassAbstractTetrahedralMesh_html_a26e3d1f0d314be314199434f42f0a73c"><div class="ttname"><a href="classAbstractTetrahedralMesh.html#a26e3d1f0d314be314199434f42f0a73c">AbstractTetrahedralMesh::GetContainingElementIndex</a></div><div class="ttdeci">unsigned GetContainingElementIndex(const ChastePoint&lt; SPACE_DIM &gt; &amp;rTestPoint, bool strict=false, std::set&lt; unsigned &gt; testElements=std::set&lt; unsigned &gt;(), bool onlyTryWithTestElements=false)</div><div class="ttdef"><b>Definition</b> <a href="AbstractTetrahedralMesh_8cpp_source.html#l00987">AbstractTetrahedralMesh.cpp:987</a></div></div>
+<div class="ttc" id="aclassAbstractTetrahedralMesh_html_a2673b92918ba2ecb58d7c6be35562976"><div class="ttname"><a href="classAbstractTetrahedralMesh.html#a2673b92918ba2ecb58d7c6be35562976">AbstractTetrahedralMesh::CalculateNodeExchange</a></div><div class="ttdeci">void CalculateNodeExchange(std::vector&lt; std::vector&lt; unsigned &gt; &gt; &amp;rNodesToSendPerProcess, std::vector&lt; std::vector&lt; unsigned &gt; &gt; &amp;rNodesToReceivePerProcess)</div><div class="ttdef"><b>Definition</b> <a href="AbstractTetrahedralMesh_8cpp_source.html#l00883">AbstractTetrahedralMesh.cpp:883</a></div></div>
+<div class="ttc" id="aclassAbstractTetrahedralMesh_html_a26e3d1f0d314be314199434f42f0a73c"><div class="ttname"><a href="classAbstractTetrahedralMesh.html#a26e3d1f0d314be314199434f42f0a73c">AbstractTetrahedralMesh::GetContainingElementIndex</a></div><div class="ttdeci">unsigned GetContainingElementIndex(const ChastePoint&lt; SPACE_DIM &gt; &amp;rTestPoint, bool strict=false, std::set&lt; unsigned &gt; testElements=std::set&lt; unsigned &gt;(), bool onlyTryWithTestElements=false)</div><div class="ttdef"><b>Definition</b> <a href="AbstractTetrahedralMesh_8cpp_source.html#l00984">AbstractTetrahedralMesh.cpp:984</a></div></div>
 <div class="ttc" id="aclassAbstractTetrahedralMesh_html_a3bebbb73b9f7a42af79e2f6b41803e65"><div class="ttname"><a href="classAbstractTetrahedralMesh.html#a3bebbb73b9f7a42af79e2f6b41803e65">AbstractTetrahedralMesh::GetWeightedDirectionForBoundaryElement</a></div><div class="ttdeci">virtual void GetWeightedDirectionForBoundaryElement(unsigned elementIndex, c_vector&lt; double, SPACE_DIM &gt; &amp;rWeightedDirection, double &amp;rJacobianDeterminant) const</div><div class="ttdef"><b>Definition</b> <a href="AbstractTetrahedralMesh_8cpp_source.html#l00178">AbstractTetrahedralMesh.cpp:178</a></div></div>
 <div class="ttc" id="aclassAbstractTetrahedralMesh_html_a3e7f4de42f50fe6b9c7b9796a7bc4990"><div class="ttname"><a href="classAbstractTetrahedralMesh.html#a3e7f4de42f50fe6b9c7b9796a7bc4990">AbstractTetrahedralMesh::GetNumBoundaryElements</a></div><div class="ttdeci">virtual unsigned GetNumBoundaryElements() const</div><div class="ttdef"><b>Definition</b> <a href="AbstractTetrahedralMesh_8cpp_source.html#l00106">AbstractTetrahedralMesh.cpp:106</a></div></div>
 <div class="ttc" id="aclassAbstractTetrahedralMesh_html_a4c2602e78bf5e076dda864265b928773"><div class="ttname"><a href="classAbstractTetrahedralMesh.html#a4c2602e78bf5e076dda864265b928773">AbstractTetrahedralMesh::GetInverseJacobianForElement</a></div><div class="ttdeci">virtual void GetInverseJacobianForElement(unsigned elementIndex, c_matrix&lt; double, SPACE_DIM, ELEMENT_DIM &gt; &amp;rJacobian, double &amp;rJacobianDeterminant, c_matrix&lt; double, ELEMENT_DIM, SPACE_DIM &gt; &amp;rInverseJacobian) const</div><div class="ttdef"><b>Definition</b> <a href="AbstractTetrahedralMesh_8cpp_source.html#l00168">AbstractTetrahedralMesh.cpp:168</a></div></div>
 <div class="ttc" id="aclassAbstractTetrahedralMesh_html_a504f867d0204f6e0893a953d448b18e6"><div class="ttname"><a href="classAbstractTetrahedralMesh.html#a504f867d0204f6e0893a953d448b18e6">AbstractTetrahedralMesh::CalculateDesignatedOwnershipOfBoundaryElement</a></div><div class="ttdeci">virtual bool CalculateDesignatedOwnershipOfBoundaryElement(unsigned faceIndex)</div><div class="ttdef"><b>Definition</b> <a href="AbstractTetrahedralMesh_8cpp_source.html#l00685">AbstractTetrahedralMesh.cpp:685</a></div></div>
-<div class="ttc" id="aclassAbstractTetrahedralMesh_html_a58117ae299e18890024229126015a377"><div class="ttname"><a href="classAbstractTetrahedralMesh.html#a58117ae299e18890024229126015a377">AbstractTetrahedralMesh::ConstructFromMesh</a></div><div class="ttdeci">void ConstructFromMesh(AbstractTetrahedralMesh&lt; ELEMENT_DIM, SPACE_DIM &gt; &amp;rOtherMesh)</div><div class="ttdef"><b>Definition</b> <a href="AbstractTetrahedralMesh_8cpp_source.html#l00837">AbstractTetrahedralMesh.cpp:837</a></div></div>
+<div class="ttc" id="aclassAbstractTetrahedralMesh_html_a58117ae299e18890024229126015a377"><div class="ttname"><a href="classAbstractTetrahedralMesh.html#a58117ae299e18890024229126015a377">AbstractTetrahedralMesh::ConstructFromMesh</a></div><div class="ttdeci">void ConstructFromMesh(AbstractTetrahedralMesh&lt; ELEMENT_DIM, SPACE_DIM &gt; &amp;rOtherMesh)</div><div class="ttdef"><b>Definition</b> <a href="AbstractTetrahedralMesh_8cpp_source.html#l00834">AbstractTetrahedralMesh.cpp:834</a></div></div>
 <div class="ttc" id="aclassAbstractTetrahedralMesh_html_a5e92a7630b3b63b5a28bb104aabbdb40"><div class="ttname"><a href="classAbstractTetrahedralMesh.html#a5e92a7630b3b63b5a28bb104aabbdb40">AbstractTetrahedralMesh::GetNumAllBoundaryElements</a></div><div class="ttdeci">unsigned GetNumAllBoundaryElements() const</div><div class="ttdef"><b>Definition</b> <a href="AbstractTetrahedralMesh_8cpp_source.html#l00118">AbstractTetrahedralMesh.cpp:118</a></div></div>
 <div class="ttc" id="aclassAbstractTetrahedralMesh_html_a5f62e989d886c9845d1785242d3a4bc0"><div class="ttname"><a href="classAbstractTetrahedralMesh.html#a5f62e989d886c9845d1785242d3a4bc0">AbstractTetrahedralMesh::GetMaximumNodeIndex</a></div><div class="ttdeci">virtual unsigned GetMaximumNodeIndex()</div><div class="ttdef"><b>Definition</b> <a href="AbstractTetrahedralMesh_8cpp_source.html#l00136">AbstractTetrahedralMesh.cpp:136</a></div></div>
 <div class="ttc" id="aclassAbstractTetrahedralMesh_html_a6c9936fea8ca63e5b2b3d6dddaaf578f"><div class="ttname"><a href="classAbstractTetrahedralMesh.html#a6c9936fea8ca63e5b2b3d6dddaaf578f">AbstractTetrahedralMesh::GetNumVertices</a></div><div class="ttdeci">virtual unsigned GetNumVertices() const</div><div class="ttdef"><b>Definition</b> <a href="AbstractTetrahedralMesh_8cpp_source.html#l00130">AbstractTetrahedralMesh.cpp:130</a></div></div>
 <div class="ttc" id="aclassAbstractTetrahedralMesh_html_a807da760374c25e8686310971c35640d"><div class="ttname"><a href="classAbstractTetrahedralMesh.html#a807da760374c25e8686310971c35640d">AbstractTetrahedralMesh::ConstructRegularSlabMeshWithDimensionSplit</a></div><div class="ttdeci">void ConstructRegularSlabMeshWithDimensionSplit(unsigned dimension, double spaceStep, double width, double height=0, double depth=0)</div><div class="ttdef"><b>Definition</b> <a href="AbstractTetrahedralMesh_8cpp_source.html#l00618">AbstractTetrahedralMesh.cpp:618</a></div></div>
-<div class="ttc" id="aclassAbstractTetrahedralMesh_html_a829868c212c7d2f5a7704a3229d7e36d"><div class="ttname"><a href="classAbstractTetrahedralMesh.html#a829868c212c7d2f5a7704a3229d7e36d">AbstractTetrahedralMesh::GetHaloNodeIndices</a></div><div class="ttdeci">virtual void GetHaloNodeIndices(std::vector&lt; unsigned &gt; &amp;rHaloIndices) const</div><div class="ttdef"><b>Definition</b> <a href="AbstractTetrahedralMesh_8cpp_source.html#l00830">AbstractTetrahedralMesh.cpp:830</a></div></div>
+<div class="ttc" id="aclassAbstractTetrahedralMesh_html_a829868c212c7d2f5a7704a3229d7e36d"><div class="ttname"><a href="classAbstractTetrahedralMesh.html#a829868c212c7d2f5a7704a3229d7e36d">AbstractTetrahedralMesh::GetHaloNodeIndices</a></div><div class="ttdeci">virtual void GetHaloNodeIndices(std::vector&lt; unsigned &gt; &amp;rHaloIndices) const</div><div class="ttdef"><b>Definition</b> <a href="AbstractTetrahedralMesh_8cpp_source.html#l00827">AbstractTetrahedralMesh.cpp:827</a></div></div>
 <div class="ttc" id="aclassAbstractTetrahedralMesh_html_a8402d504b37d70112752d3f1cd5ac8ec"><div class="ttname"><a href="classAbstractTetrahedralMesh.html#a8402d504b37d70112752d3f1cd5ac8ec">AbstractTetrahedralMesh::BoundaryElementIterator</a></div><div class="ttdeci">std::vector&lt; BoundaryElement&lt; ELEMENT_DIM-1, SPACE_DIM &gt; * &gt;::const_iterator BoundaryElementIterator</div><div class="ttdef"><b>Definition</b> <a href="AbstractTetrahedralMesh_8hpp_source.html#l00296">AbstractTetrahedralMesh.hpp:296</a></div></div>
 <div class="ttc" id="aclassAbstractTetrahedralMesh_html_a862b59c7cc8c0bc47be3cede84acfb37"><div class="ttname"><a href="classAbstractTetrahedralMesh.html#a862b59c7cc8c0bc47be3cede84acfb37">AbstractTetrahedralMesh::GetNumLocalElements</a></div><div class="ttdeci">virtual unsigned GetNumLocalElements() const</div><div class="ttdef"><b>Definition</b> <a href="AbstractTetrahedralMesh_8cpp_source.html#l00094">AbstractTetrahedralMesh.cpp:94</a></div></div>
 <div class="ttc" id="aclassAbstractTetrahedralMesh_html_a8782bcd90358efa7a300b124c2579fb3"><div class="ttname"><a href="classAbstractTetrahedralMesh.html#a8782bcd90358efa7a300b124c2579fb3">AbstractTetrahedralMesh::SetElementOwnerships</a></div><div class="ttdeci">void SetElementOwnerships()</div><div class="ttdef"><b>Definition</b> <a href="AbstractTetrahedralMesh_8cpp_source.html#l00046">AbstractTetrahedralMesh.cpp:46</a></div></div>
-<div class="ttc" id="aclassAbstractTetrahedralMesh_html_a8a49f0b27aa2bbc3b7cf2a990d2dcd5e"><div class="ttname"><a href="classAbstractTetrahedralMesh.html#a8a49f0b27aa2bbc3b7cf2a990d2dcd5e">AbstractTetrahedralMesh::GetNearestElementIndexFromTestElements</a></div><div class="ttdeci">unsigned GetNearestElementIndexFromTestElements(const ChastePoint&lt; SPACE_DIM &gt; &amp;rTestPoint, std::set&lt; unsigned &gt; testElements)</div><div class="ttdef"><b>Definition</b> <a href="AbstractTetrahedralMesh_8cpp_source.html#l01034">AbstractTetrahedralMesh.cpp:1034</a></div></div>
+<div class="ttc" id="aclassAbstractTetrahedralMesh_html_a8a49f0b27aa2bbc3b7cf2a990d2dcd5e"><div class="ttname"><a href="classAbstractTetrahedralMesh.html#a8a49f0b27aa2bbc3b7cf2a990d2dcd5e">AbstractTetrahedralMesh::GetNearestElementIndexFromTestElements</a></div><div class="ttdeci">unsigned GetNearestElementIndexFromTestElements(const ChastePoint&lt; SPACE_DIM &gt; &amp;rTestPoint, std::set&lt; unsigned &gt; testElements)</div><div class="ttdef"><b>Definition</b> <a href="AbstractTetrahedralMesh_8cpp_source.html#l01031">AbstractTetrahedralMesh.cpp:1031</a></div></div>
 <div class="ttc" id="aclassAbstractTetrahedralMesh_html_a8b461de1c8f2e0c2d889b5ec2d03c0a8"><div class="ttname"><a href="classAbstractTetrahedralMesh.html#a8b461de1c8f2e0c2d889b5ec2d03c0a8">AbstractTetrahedralMesh::GetElement</a></div><div class="ttdeci">Element&lt; ELEMENT_DIM, SPACE_DIM &gt; * GetElement(unsigned index) const</div><div class="ttdef"><b>Definition</b> <a href="AbstractTetrahedralMesh_8cpp_source.html#l00142">AbstractTetrahedralMesh.cpp:142</a></div></div>
 <div class="ttc" id="aclassAbstractTetrahedralMesh_html_a8f929d1fba2f64b528b6f9f58d96a19c"><div class="ttname"><a href="classAbstractTetrahedralMesh.html#a8f929d1fba2f64b528b6f9f58d96a19c">AbstractTetrahedralMesh::CalculateMaximumNodeConnectivityPerProcess</a></div><div class="ttdeci">unsigned CalculateMaximumNodeConnectivityPerProcess() const</div><div class="ttdef"><b>Definition</b> <a href="AbstractTetrahedralMesh_8cpp_source.html#l00719">AbstractTetrahedralMesh.cpp:719</a></div></div>
 <div class="ttc" id="aclassAbstractTetrahedralMesh_html_a910d122d75ff6ed85379abec94aa8b20"><div class="ttname"><a href="classAbstractTetrahedralMesh.html#a910d122d75ff6ed85379abec94aa8b20">AbstractTetrahedralMesh::AbstractTetrahedralMesh</a></div><div class="ttdeci">AbstractTetrahedralMesh()</div><div class="ttdef"><b>Definition</b> <a href="AbstractTetrahedralMesh_8cpp_source.html#l00067">AbstractTetrahedralMesh.cpp:67</a></div></div>
 <div class="ttc" id="aclassAbstractTetrahedralMesh_html_a913c45c2a79a66b3d972ce5372390f0e"><div class="ttname"><a href="classAbstractTetrahedralMesh.html#a913c45c2a79a66b3d972ce5372390f0e">AbstractTetrahedralMesh::~AbstractTetrahedralMesh</a></div><div class="ttdeci">virtual ~AbstractTetrahedralMesh()</div><div class="ttdef"><b>Definition</b> <a href="AbstractTetrahedralMesh_8cpp_source.html#l00073">AbstractTetrahedralMesh.cpp:73</a></div></div>
-<div class="ttc" id="aclassAbstractTetrahedralMesh_html_a915badea8c69373c2ad54099a0d69f3e"><div class="ttname"><a href="classAbstractTetrahedralMesh.html#a915badea8c69373c2ad54099a0d69f3e">AbstractTetrahedralMesh::CalculateMinMaxEdgeLengths</a></div><div class="ttdeci">virtual c_vector&lt; double, 2 &gt; CalculateMinMaxEdgeLengths()</div><div class="ttdef"><b>Definition</b> <a href="AbstractTetrahedralMesh_8cpp_source.html#l00969">AbstractTetrahedralMesh.cpp:969</a></div></div>
+<div class="ttc" id="aclassAbstractTetrahedralMesh_html_a915badea8c69373c2ad54099a0d69f3e"><div class="ttname"><a href="classAbstractTetrahedralMesh.html#a915badea8c69373c2ad54099a0d69f3e">AbstractTetrahedralMesh::CalculateMinMaxEdgeLengths</a></div><div class="ttdeci">virtual c_vector&lt; double, 2 &gt; CalculateMinMaxEdgeLengths()</div><div class="ttdef"><b>Definition</b> <a href="AbstractTetrahedralMesh_8cpp_source.html#l00966">AbstractTetrahedralMesh.cpp:966</a></div></div>
 <div class="ttc" id="aclassAbstractTetrahedralMesh_html_aba2123e7207733df01141d1821e5033c"><div class="ttname"><a href="classAbstractTetrahedralMesh.html#aba2123e7207733df01141d1821e5033c">AbstractTetrahedralMesh::ConstructRectangularMesh</a></div><div class="ttdeci">virtual void ConstructRectangularMesh(unsigned width, unsigned height, bool stagger=true)</div><div class="ttdef"><b>Definition</b> <a href="AbstractTetrahedralMesh_8cpp_source.html#l00278">AbstractTetrahedralMesh.cpp:278</a></div></div>
 <div class="ttc" id="aclassAbstractTetrahedralMesh_html_abd940176093a585d3dade0772f0ae60e"><div class="ttname"><a href="classAbstractTetrahedralMesh.html#abd940176093a585d3dade0772f0ae60e">AbstractTetrahedralMesh::GetBoundaryElementIteratorBegin</a></div><div class="ttdeci">BoundaryElementIterator GetBoundaryElementIteratorBegin() const</div><div class="ttdef"><b>Definition</b> <a href="AbstractTetrahedralMesh_8cpp_source.html#l00156">AbstractTetrahedralMesh.cpp:156</a></div></div>
 <div class="ttc" id="aclassAbstractTetrahedralMesh_html_abfc4f3ee1ebd134844fe3fda84efd25d"><div class="ttname"><a href="classAbstractTetrahedralMesh.html#abfc4f3ee1ebd134844fe3fda84efd25d">AbstractTetrahedralMesh::GetBoundaryElement</a></div><div class="ttdeci">BoundaryElement&lt; ELEMENT_DIM-1, SPACE_DIM &gt; * GetBoundaryElement(unsigned index) const</div><div class="ttdef"><b>Definition</b> <a href="AbstractTetrahedralMesh_8cpp_source.html#l00149">AbstractTetrahedralMesh.cpp:149</a></div></div>

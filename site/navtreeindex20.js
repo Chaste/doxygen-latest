@@ -1,5 +1,7 @@
 var NAVTREEINDEX20 =
 {
+"classCitations.html":[1,0,245],
+"classCitations.html#a271ddc989d90fde129e88b509b1f445d":[1,0,245,3],
 "classCitations.html#abd0d28aa5967bbd72e24449f30458301":[1,0,245,1],
 "classCitations.html#ae15a8c6a2c953916db06ff0590aea505":[1,0,245,0],
 "classCitations.html#aed7440b6d301860a2df3d5703cb29501":[1,0,245,2],
@@ -247,7 +249,5 @@ var NAVTREEINDEX20 =
 "classContinuumMechanicsProblemDefinition.html#a18185b41eb6fa8fed886654555e7cb40":[1,0,263,24],
 "classContinuumMechanicsProblemDefinition.html#a195494fbd615a6fc7bba9b22e519ef5e":[1,0,263,32],
 "classContinuumMechanicsProblemDefinition.html#a22d95880b0a14fc1f2cf11d5964e3ea6":[1,0,263,26],
-"classContinuumMechanicsProblemDefinition.html#a27649c328e816d7a8e1545ff24d1cd34":[1,0,263,19],
-"classContinuumMechanicsProblemDefinition.html#a28052d9d143e33e599cb68bd7ff4833e":[1,0,263,17],
-"classContinuumMechanicsProblemDefinition.html#a28166ec74e728b855d701caaea3cd09c":[1,0,263,30]
+"classContinuumMechanicsProblemDefinition.html#a27649c328e816d7a8e1545ff24d1cd34":[1,0,263,19]
 };
