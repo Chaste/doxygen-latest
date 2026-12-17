@@ -1,7 +1,7 @@
 var classAbstractBoundaryConditionsContainer =
 [
-    [ "DirichletIteratorType", "classAbstractBoundaryConditionsContainer.html#a77f4d3219f6b93036be445bb228f7cf7", null ],
-    [ "DirichletMapType", "classAbstractBoundaryConditionsContainer.html#a2e7ae1465348da446d37aca11f98b2f3", null ],
+    [ "DirichletIteratorType", "classAbstractBoundaryConditionsContainer.html#a4e11e1b841a3f98e62135fd0320c3c7e", null ],
+    [ "DirichletMapType", "classAbstractBoundaryConditionsContainer.html#abb3a734749d3a0c46dd4a43da80619d7", null ],
     [ "AbstractBoundaryConditionsContainer", "classAbstractBoundaryConditionsContainer.html#a5010446fde36086567bd68274cb0346f", null ],
     [ "~AbstractBoundaryConditionsContainer", "classAbstractBoundaryConditionsContainer.html#ae8ea1a53420a34d4ead3412b162e03d5", null ],
     [ "DeleteDirichletBoundaryConditions", "classAbstractBoundaryConditionsContainer.html#a675708846bfcc188e57813d384a92955", null ],

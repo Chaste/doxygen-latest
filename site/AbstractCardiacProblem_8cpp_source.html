@@ -23,7 +23,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="chaste-logo-60x60.jpg"/></td>
   <td id="projectalign">
-   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::09699d852e9758cb28881be1297ba7df964d3f2f</span>
+   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::1d651ff36ffffd331f400979132398cfce8b5856</span>
    </div>
   </td>
  </tr>
@@ -126,14 +126,14 @@ $(document).ready(function(){initNavTree('AbstractCardiacProblem_8cpp_source.htm
 <div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>          mAllocatedMemoryForMesh(false),</div>
 <div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>          mWriteInfo(false),</div>
 <div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>          mPrintOutput(true),</div>
-<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>          mpCardiacTissue(NULL),</div>
-<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>          mpSolver(NULL),</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>          mpCardiacTissue(nullptr),</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>          mpSolver(nullptr),</div>
 <div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>          mpCellFactory(pCellFactory),</div>
-<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>          mpMesh(NULL),</div>
-<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>          mSolution(NULL),</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>          mpMesh(nullptr),</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>          mSolution(nullptr),</div>
 <div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>          mCurrentTime(0.0),</div>
-<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>          mpTimeAdaptivityController(NULL),</div>
-<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>          mpWriter(NULL),</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>          mpTimeAdaptivityController(nullptr),</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>          mpWriter(nullptr),</div>
 <div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>          mUseHdf5DataWriterCache(false),</div>
 <div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>          mHdf5DataWriterChunkSizeAndAlignment(0)</div>
 <div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>{</div>
@@ -158,14 +158,14 @@ $(document).ready(function(){initNavTree('AbstractCardiacProblem_8cpp_source.htm
 <div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>          mVoltageColumnId(UINT_MAX),</div>
 <div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span>          mTimeColumnId(UINT_MAX),</div>
 <div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>          mNodeColumnId(UINT_MAX),</div>
-<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>          mpCardiacTissue(NULL),</div>
-<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>          mpSolver(NULL),</div>
-<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>          mpCellFactory(NULL),</div>
-<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>          mpMesh(NULL),</div>
-<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>          mSolution(NULL),</div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>          mpCardiacTissue(nullptr),</div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>          mpSolver(nullptr),</div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>          mpCellFactory(nullptr),</div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>          mpMesh(nullptr),</div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>          mSolution(nullptr),</div>
 <div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>          mCurrentTime(0.0),</div>
-<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>          mpTimeAdaptivityController(NULL),</div>
-<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>          mpWriter(NULL),</div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>          mpTimeAdaptivityController(nullptr),</div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>          mpWriter(nullptr),</div>
 <div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>          mUseHdf5DataWriterCache(false),</div>
 <div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>          mHdf5DataWriterChunkSizeAndAlignment(0)</div>
 <div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>{</div>
@@ -278,7 +278,7 @@ $(document).ready(function(){initNavTree('AbstractCardiacProblem_8cpp_source.htm
 <div class="line"><a id="l00201" name="l00201"></a><span class="lineno">  201</span>    {</div>
 <div class="line"><a id="l00202" name="l00202"></a><span class="lineno">  202</span>        <a class="code hl_function" href="classGenericEventHandler.html#a3831e17de92577513958f2e283762943">HeartEventHandler::BeginEvent</a>(HeartEventHandler::COMMUNICATION);</div>
 <div class="line"><a id="l00203" name="l00203"></a><span class="lineno">  203</span>        <a class="code hl_function" href="classPetscTools.html#a0d218276d49e4605dc5b9272317b4e76">PetscTools::Destroy</a>(mSolution);</div>
-<div class="line"><a id="l00204" name="l00204"></a><span class="lineno">  204</span>        mSolution = NULL;</div>
+<div class="line"><a id="l00204" name="l00204"></a><span class="lineno">  204</span>        mSolution = <span class="keyword">nullptr</span>;</div>
 <div class="line"><a id="l00205" name="l00205"></a><span class="lineno">  205</span>        <a class="code hl_function" href="classGenericEventHandler.html#acce06123878935c93c6069dbbdfe713d">HeartEventHandler::EndEvent</a>(HeartEventHandler::COMMUNICATION);</div>
 <div class="line"><a id="l00206" name="l00206"></a><span class="lineno">  206</span>    }</div>
 <div class="line"><a id="l00207" name="l00207"></a><span class="lineno">  207</span> </div>
@@ -310,7 +310,7 @@ $(document).ready(function(){initNavTree('AbstractCardiacProblem_8cpp_source.htm
 <div class="foldopen" id="foldopen00228" data-start="{" data-end="}">
 <div class="line"><a id="l00228" name="l00228"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#aaa92ade5eda1e9a297ea249d7975b9c3">  228</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classAbstractCardiacProblem.html#aaa92ade5eda1e9a297ea249d7975b9c3">AbstractCardiacProblem&lt;ELEMENT_DIM, SPACE_DIM, PROBLEM_DIM&gt;::PreSolveChecks</a>()</div>
 <div class="line"><a id="l00229" name="l00229"></a><span class="lineno">  229</span>{</div>
-<div class="line"><a id="l00230" name="l00230"></a><span class="lineno">  230</span>    <span class="keywordflow">if</span> (mpCardiacTissue == NULL) <span class="comment">// if tissue is NULL, Initialise() probably hasn&#39;t been called</span></div>
+<div class="line"><a id="l00230" name="l00230"></a><span class="lineno">  230</span>    <span class="keywordflow">if</span> (mpCardiacTissue == <span class="keyword">nullptr</span>) <span class="comment">// if tissue is nullptr, Initialise() probably hasn&#39;t been called</span></div>
 <div class="line"><a id="l00231" name="l00231"></a><span class="lineno">  231</span>    {</div>
 <div class="line"><a id="l00232" name="l00232"></a><span class="lineno">  232</span>        <a class="code hl_define" href="Exception_8hpp.html#aa49c727f91093a79c46ee6ecd83548bb">EXCEPTION</a>(<span class="stringliteral">&quot;Cardiac tissue is null, Initialise() probably hasn&#39;t been called&quot;</span>);</div>
 <div class="line"><a id="l00233" name="l00233"></a><span class="lineno">  233</span>    }</div>
@@ -383,8 +383,8 @@ $(document).ready(function(){initNavTree('AbstractCardiacProblem_8cpp_source.htm
 <div class="line"><a id="l00297" name="l00297"></a><span class="lineno">  297</span><span class="comment">     * If this fails the mesh has already been set. We assert rather throw</span></div>
 <div class="line"><a id="l00298" name="l00298"></a><span class="lineno">  298</span><span class="comment">     * an exception to avoid a memory leak when checking it throws correctly.</span></div>
 <div class="line"><a id="l00299" name="l00299"></a><span class="lineno">  299</span><span class="comment">     */</span></div>
-<div class="line"><a id="l00300" name="l00300"></a><span class="lineno">  300</span>    assert(mpMesh == NULL);</div>
-<div class="line"><a id="l00301" name="l00301"></a><span class="lineno">  301</span>    assert(pMesh != NULL);</div>
+<div class="line"><a id="l00300" name="l00300"></a><span class="lineno">  300</span>    assert(mpMesh == <span class="keyword">nullptr</span>);</div>
+<div class="line"><a id="l00301" name="l00301"></a><span class="lineno">  301</span>    assert(pMesh != <span class="keyword">nullptr</span>);</div>
 <div class="line"><a id="l00302" name="l00302"></a><span class="lineno">  302</span>    mAllocatedMemoryForMesh = <span class="keyword">false</span>;</div>
 <div class="line"><a id="l00303" name="l00303"></a><span class="lineno">  303</span>    mpMesh = pMesh;</div>
 <div class="line"><a id="l00304" name="l00304"></a><span class="lineno">  304</span>}</div>
@@ -443,7 +443,7 @@ $(document).ready(function(){initNavTree('AbstractCardiacProblem_8cpp_source.htm
 <div class="foldopen" id="foldopen00344" data-start="{" data-end="}">
 <div class="line"><a id="l00344" name="l00344"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#ade13f4639214f4aea5c338f0bc959ca4">  344</a></span><a class="code hl_class" href="classAbstractCardiacTissue.html">AbstractCardiacTissue&lt;ELEMENT_DIM, SPACE_DIM&gt;</a>* <a class="code hl_function" href="classAbstractCardiacProblem.html#ade13f4639214f4aea5c338f0bc959ca4">AbstractCardiacProblem&lt;ELEMENT_DIM, SPACE_DIM, PROBLEM_DIM&gt;::GetTissue</a>()</div>
 <div class="line"><a id="l00345" name="l00345"></a><span class="lineno">  345</span>{</div>
-<div class="line"><a id="l00346" name="l00346"></a><span class="lineno">  346</span>    <span class="keywordflow">if</span> (mpCardiacTissue == NULL)</div>
+<div class="line"><a id="l00346" name="l00346"></a><span class="lineno">  346</span>    <span class="keywordflow">if</span> (mpCardiacTissue == <span class="keyword">nullptr</span>)</div>
 <div class="line"><a id="l00347" name="l00347"></a><span class="lineno">  347</span>    {</div>
 <div class="line"><a id="l00348" name="l00348"></a><span class="lineno">  348</span>        <a class="code hl_define" href="Exception_8hpp.html#aa49c727f91093a79c46ee6ecd83548bb">EXCEPTION</a>(<span class="stringliteral">&quot;Tissue not yet set up, you may need to call Initialise() before GetTissue().&quot;</span>);</div>
 <div class="line"><a id="l00349" name="l00349"></a><span class="lineno">  349</span>    }</div>
@@ -453,7 +453,7 @@ $(document).ready(function(){initNavTree('AbstractCardiacProblem_8cpp_source.htm
 <div class="line"><a id="l00352" name="l00352"></a><span class="lineno">  352</span> </div>
 <div class="line"><a id="l00353" name="l00353"></a><span class="lineno">  353</span><span class="keyword">template</span> &lt;<span class="keywordtype">unsigned</span> ELEMENT_DIM, <span class="keywordtype">unsigned</span> SPACE_DIM, <span class="keywordtype">unsigned</span> PROBLEM_DIM&gt;</div>
 <div class="foldopen" id="foldopen00354" data-start="{" data-end="}">
-<div class="line"><a id="l00354" name="l00354"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#a9072928a689e540e66085911b1c3d393">  354</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classAbstractCardiacProblem.html#a9072928a689e540e66085911b1c3d393">AbstractCardiacProblem&lt;ELEMENT_DIM, SPACE_DIM, PROBLEM_DIM&gt;::SetUseTimeAdaptivityController</a>(</div>
+<div class="line"><a id="l00354" name="l00354"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#a38022f3d0d93936f2f61fb731b8cfbd0">  354</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classAbstractCardiacProblem.html#a38022f3d0d93936f2f61fb731b8cfbd0">AbstractCardiacProblem&lt;ELEMENT_DIM, SPACE_DIM, PROBLEM_DIM&gt;::SetUseTimeAdaptivityController</a>(</div>
 <div class="line"><a id="l00355" name="l00355"></a><span class="lineno">  355</span>    <span class="keywordtype">bool</span> useAdaptivity,</div>
 <div class="line"><a id="l00356" name="l00356"></a><span class="lineno">  356</span>    <a class="code hl_class" href="classAbstractTimeAdaptivityController.html">AbstractTimeAdaptivityController</a>* pController)</div>
 <div class="line"><a id="l00357" name="l00357"></a><span class="lineno">  357</span>{</div>
@@ -464,7 +464,7 @@ $(document).ready(function(){initNavTree('AbstractCardiacProblem_8cpp_source.htm
 <div class="line"><a id="l00362" name="l00362"></a><span class="lineno">  362</span>    }</div>
 <div class="line"><a id="l00363" name="l00363"></a><span class="lineno">  363</span>    <span class="keywordflow">else</span></div>
 <div class="line"><a id="l00364" name="l00364"></a><span class="lineno">  364</span>    {</div>
-<div class="line"><a id="l00365" name="l00365"></a><span class="lineno">  365</span>        mpTimeAdaptivityController = NULL;</div>
+<div class="line"><a id="l00365" name="l00365"></a><span class="lineno">  365</span>        mpTimeAdaptivityController = <span class="keyword">nullptr</span>;</div>
 <div class="line"><a id="l00366" name="l00366"></a><span class="lineno">  366</span>    }</div>
 <div class="line"><a id="l00367" name="l00367"></a><span class="lineno">  367</span>}</div>
 </div>
@@ -498,7 +498,7 @@ $(document).ready(function(){initNavTree('AbstractCardiacProblem_8cpp_source.htm
 <div class="line"><a id="l00394" name="l00394"></a><span class="lineno">  394</span>        mpBoundaryConditionsContainer = mpDefaultBoundaryConditionsContainer;</div>
 <div class="line"><a id="l00395" name="l00395"></a><span class="lineno">  395</span>    }</div>
 <div class="line"><a id="l00396" name="l00396"></a><span class="lineno">  396</span> </div>
-<div class="line"><a id="l00397" name="l00397"></a><span class="lineno">  397</span>    assert(mpSolver == NULL);</div>
+<div class="line"><a id="l00397" name="l00397"></a><span class="lineno">  397</span>    assert(mpSolver == <span class="keyword">nullptr</span>);</div>
 <div class="line"><a id="l00398" name="l00398"></a><span class="lineno">  398</span>    mpSolver = CreateSolver(); <span class="comment">// passes mpBoundaryConditionsContainer to solver</span></div>
 <div class="line"><a id="l00399" name="l00399"></a><span class="lineno">  399</span> </div>
 <div class="line"><a id="l00400" name="l00400"></a><span class="lineno">  400</span>    <span class="comment">// If we have already run a simulation, use the old solution as initial condition</span></div>
@@ -525,7 +525,7 @@ $(document).ready(function(){initNavTree('AbstractCardiacProblem_8cpp_source.htm
 <div class="line"><a id="l00421" name="l00421"></a><span class="lineno">  421</span>        <span class="keywordflow">catch</span> (<a class="code hl_class" href="classException.html">Exception</a>&amp; e)</div>
 <div class="line"><a id="l00422" name="l00422"></a><span class="lineno">  422</span>        {</div>
 <div class="line"><a id="l00423" name="l00423"></a><span class="lineno">  423</span>            <span class="keyword">delete</span> mpWriter;</div>
-<div class="line"><a id="l00424" name="l00424"></a><span class="lineno">  424</span>            mpWriter = NULL;</div>
+<div class="line"><a id="l00424" name="l00424"></a><span class="lineno">  424</span>            mpWriter = <span class="keyword">nullptr</span>;</div>
 <div class="line"><a id="l00425" name="l00425"></a><span class="lineno">  425</span>            <span class="keyword">delete</span> mpSolver;</div>
 <div class="line"><a id="l00426" name="l00426"></a><span class="lineno">  426</span>            <span class="keywordflow">if</span> (mSolution != initial_condition)</div>
 <div class="line"><a id="l00427" name="l00427"></a><span class="lineno">  427</span>            {</div>
@@ -562,9 +562,9 @@ $(document).ready(function(){initNavTree('AbstractCardiacProblem_8cpp_source.htm
 <div class="line"><a id="l00458" name="l00458"></a><span class="lineno">  458</span>    }</div>
 <div class="line"><a id="l00459" name="l00459"></a><span class="lineno">  459</span>    <span class="keywordflow">for</span> (boost::shared_ptr&lt;AbstractOutputModifier&gt; p_output_modifier : mOutputModifiers)</div>
 <div class="line"><a id="l00460" name="l00460"></a><span class="lineno">  460</span>    {</div>
-<div class="foldopen" id="foldopen00461" data-start="{" data-end="}">
-<div class="line"><a id="l00461" name="l00461"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#a65e07485be337ec452dad5737ba0f807">  461</a></span>        p_output_modifier-&gt;InitialiseAtStart(this-&gt;mpMesh-&gt;GetDistributedVectorFactory(), this-&gt;mpMesh-&gt;rGetNodePermutation());</div>
-<div class="line"><a id="l00462" name="l00462"></a><span class="lineno">  462</span>        p_output_modifier-&gt;ProcessSolutionAtTimeStep(stepper.<a class="code hl_function" href="classTimeStepper.html#aac70f5396b4538a137af9374436c1c86">GetTime</a>(), initial_condition, PROBLEM_DIM);</div>
+<div class="line"><a id="l00461" name="l00461"></a><span class="lineno">  461</span>        p_output_modifier-&gt;InitialiseAtStart(this-&gt;mpMesh-&gt;GetDistributedVectorFactory(), this-&gt;mpMesh-&gt;rGetNodePermutation());</div>
+<div class="foldopen" id="foldopen00462" data-start="{" data-end="}">
+<div class="line"><a id="l00462" name="l00462"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#a65e07485be337ec452dad5737ba0f807">  462</a></span>        p_output_modifier-&gt;ProcessSolutionAtTimeStep(stepper.<a class="code hl_function" href="classTimeStepper.html#aac70f5396b4538a137af9374436c1c86">GetTime</a>(), initial_condition, PROBLEM_DIM);</div>
 <div class="line"><a id="l00463" name="l00463"></a><span class="lineno">  463</span>    }</div>
 <div class="line"><a id="l00464" name="l00464"></a><span class="lineno">  464</span> </div>
 <div class="line"><a id="l00465" name="l00465"></a><span class="lineno">  465</span>    <span class="comment">/*</span></div>
@@ -597,31 +597,31 @@ $(document).ready(function(){initNavTree('AbstractCardiacProblem_8cpp_source.htm
 <div class="line"><a id="l00492" name="l00492"></a><span class="lineno">  492</span>            {</div>
 <div class="line"><a id="l00493" name="l00493"></a><span class="lineno">  493</span>                mSolution = mpSolver-&gt;Solve();</div>
 <div class="line"><a id="l00494" name="l00494"></a><span class="lineno">  494</span>            }</div>
-<div class="foldopen" id="foldopen00495" data-start="{" data-end="}">
-<div class="line"><a id="l00495" name="l00495"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#ab9331d47f2dbdcb6c9942d1a4d37ea64">  495</a></span>            <span class="keywordflow">catch</span> (<span class="keyword">const</span> <a class="code hl_class" href="classException.html">Exception</a>&amp; e)</div>
-<div class="line"><a id="l00496" name="l00496"></a><span class="lineno">  496</span>            {</div>
+<div class="line"><a id="l00495" name="l00495"></a><span class="lineno">  495</span>            <span class="keywordflow">catch</span> (<span class="keyword">const</span> <a class="code hl_class" href="classException.html">Exception</a>&amp; e)</div>
+<div class="foldopen" id="foldopen00496" data-start="{" data-end="}">
+<div class="line"><a id="l00496" name="l00496"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#ab9331d47f2dbdcb6c9942d1a4d37ea64">  496</a></span>            {</div>
 <div class="line"><a id="l00497" name="l00497"></a><span class="lineno">  497</span><span class="preprocessor">#ifndef NDEBUG</span></div>
 <div class="line"><a id="l00498" name="l00498"></a><span class="lineno">  498</span>                <a class="code hl_function" href="classPetscTools.html#ab8ed2dc3898ac75fb99def14d8a5af16">PetscTools::ReplicateException</a>(<span class="keyword">true</span>);</div>
 <div class="line"><a id="l00499" name="l00499"></a><span class="lineno">  499</span><span class="preprocessor">#endif</span></div>
-<div class="foldopen" id="foldopen00500" data-start="{" data-end="}">
-<div class="line"><a id="l00500" name="l00500"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#a1674696ef3daf02d559a70e2d6fe27b4">  500</a></span>                <span class="keywordflow">throw</span> e;</div>
-<div class="line"><a id="l00501" name="l00501"></a><span class="lineno">  501</span>            }</div>
+<div class="line"><a id="l00500" name="l00500"></a><span class="lineno">  500</span>                <span class="keywordflow">throw</span> e;</div>
+<div class="foldopen" id="foldopen00501" data-start="{" data-end="}">
+<div class="line"><a id="l00501" name="l00501"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#a1674696ef3daf02d559a70e2d6fe27b4">  501</a></span>            }</div>
 <div class="line"><a id="l00502" name="l00502"></a><span class="lineno">  502</span><span class="preprocessor">#ifndef NDEBUG</span></div>
 <div class="line"><a id="l00503" name="l00503"></a><span class="lineno">  503</span>            <a class="code hl_function" href="classPetscTools.html#ab8ed2dc3898ac75fb99def14d8a5af16">PetscTools::ReplicateException</a>(<span class="keyword">false</span>);</div>
 <div class="line"><a id="l00504" name="l00504"></a><span class="lineno">  504</span><span class="preprocessor">#endif</span></div>
-<div class="foldopen" id="foldopen00505" data-start="{" data-end="}">
-<div class="line"><a id="l00505" name="l00505"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#a3386720a102c8b219111e9ef807189a3">  505</a></span>        }</div>
-<div class="line"><a id="l00506" name="l00506"></a><span class="lineno">  506</span>        <span class="keywordflow">catch</span> (<span class="keyword">const</span> <a class="code hl_class" href="classException.html">Exception</a>&amp; e)</div>
+<div class="line"><a id="l00505" name="l00505"></a><span class="lineno">  505</span>        }</div>
+<div class="foldopen" id="foldopen00506" data-start="{" data-end="}">
+<div class="line"><a id="l00506" name="l00506"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#a3386720a102c8b219111e9ef807189a3">  506</a></span>        <span class="keywordflow">catch</span> (<span class="keyword">const</span> <a class="code hl_class" href="classException.html">Exception</a>&amp; e)</div>
 <div class="line"><a id="l00507" name="l00507"></a><span class="lineno">  507</span>        {</div>
 <div class="line"><a id="l00508" name="l00508"></a><span class="lineno">  508</span>            <span class="comment">// Free memory</span></div>
 <div class="line"><a id="l00509" name="l00509"></a><span class="lineno">  509</span>            <span class="keyword">delete</span> mpSolver;</div>
-<div class="line"><a id="l00510" name="l00510"></a><span class="lineno">  510</span>            mpSolver = NULL;</div>
+<div class="line"><a id="l00510" name="l00510"></a><span class="lineno">  510</span>            mpSolver = <span class="keyword">nullptr</span>;</div>
 <div class="line"><a id="l00511" name="l00511"></a><span class="lineno">  511</span>            <span class="keywordflow">if</span> (initial_condition != mSolution)</div>
 <div class="line"><a id="l00512" name="l00512"></a><span class="lineno">  512</span>            {</div>
 <div class="line"><a id="l00513" name="l00513"></a><span class="lineno">  513</span>                <span class="comment">/*</span></div>
-<div class="foldopen" id="foldopen00514" data-start="{" data-end="}">
-<div class="line"><a id="l00514" name="l00514"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#ae41f6ee3c98d8de7298488e195a69523">  514</a></span><span class="comment">                 * A PETSc Vec is a pointer, so we *don&#39;t* need to free the memory if it is</span></div>
-<div class="line"><a id="l00515" name="l00515"></a><span class="lineno">  515</span><span class="comment">                 * freed somewhere else (e.g. in the destructor). Later, in this while loop</span></div>
+<div class="line"><a id="l00514" name="l00514"></a><span class="lineno">  514</span><span class="comment">                 * A PETSc Vec is a pointer, so we *don&#39;t* need to free the memory if it is</span></div>
+<div class="foldopen" id="foldopen00515" data-start="{" data-end="}">
+<div class="line"><a id="l00515" name="l00515"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#ae41f6ee3c98d8de7298488e195a69523">  515</a></span><span class="comment">                 * freed somewhere else (e.g. in the destructor). Later, in this while loop</span></div>
 <div class="line"><a id="l00516" name="l00516"></a><span class="lineno">  516</span><span class="comment">                 * we will set initial_condition = mSolution (or, if this is a resumed solution</span></div>
 <div class="line"><a id="l00517" name="l00517"></a><span class="lineno">  517</span><span class="comment">                 * it may also have been done when initial_condition was created). mSolution</span></div>
 <div class="line"><a id="l00518" name="l00518"></a><span class="lineno">  518</span><span class="comment">                 * is going to be cleaned up in the destructor. So, only PetscTools::Destroy()</span></div>
@@ -633,9 +633,9 @@ $(document).ready(function(){initNavTree('AbstractCardiacProblem_8cpp_source.htm
 <div class="line"><a id="l00524" name="l00524"></a><span class="lineno">  524</span>            <span class="comment">// Re-throw</span></div>
 <div class="line"><a id="l00525" name="l00525"></a><span class="lineno">  525</span>            <a class="code hl_function" href="classGenericEventHandler.html#ad23e833debe66f44075355bfd338e637">HeartEventHandler::Reset</a>();</div>
 <div class="line"><a id="l00526" name="l00526"></a><span class="lineno">  526</span>            CloseFilesAndPostProcess();</div>
-<div class="foldopen" id="foldopen00527" data-start="{" data-end="}">
-<div class="line"><a id="l00527" name="l00527"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#ac61b983708b2b2d80ab6ca18a9449db1">  527</a></span> </div>
-<div class="line"><a id="l00528" name="l00528"></a><span class="lineno">  528</span>            <span class="keywordflow">throw</span> e;</div>
+<div class="line"><a id="l00527" name="l00527"></a><span class="lineno">  527</span> </div>
+<div class="foldopen" id="foldopen00528" data-start="{" data-end="}">
+<div class="line"><a id="l00528" name="l00528"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#ac61b983708b2b2d80ab6ca18a9449db1">  528</a></span>            <span class="keywordflow">throw</span> e;</div>
 <div class="line"><a id="l00529" name="l00529"></a><span class="lineno">  529</span>        }</div>
 <div class="line"><a id="l00530" name="l00530"></a><span class="lineno">  530</span> </div>
 <div class="line"><a id="l00531" name="l00531"></a><span class="lineno">  531</span>        <span class="comment">// Free old initial condition</span></div>
@@ -643,9 +643,9 @@ $(document).ready(function(){initNavTree('AbstractCardiacProblem_8cpp_source.htm
 <div class="line"><a id="l00533" name="l00533"></a><span class="lineno">  533</span>        <a class="code hl_function" href="classPetscTools.html#a0d218276d49e4605dc5b9272317b4e76">PetscTools::Destroy</a>(initial_condition);</div>
 <div class="line"><a id="l00534" name="l00534"></a><span class="lineno">  534</span>        <a class="code hl_function" href="classGenericEventHandler.html#acce06123878935c93c6069dbbdfe713d">HeartEventHandler::EndEvent</a>(HeartEventHandler::COMMUNICATION);</div>
 <div class="line"><a id="l00535" name="l00535"></a><span class="lineno">  535</span> </div>
-<div class="foldopen" id="foldopen00536" data-start="{" data-end="}">
-<div class="line"><a id="l00536" name="l00536"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#aaa92ade5eda1e9a297ea249d7975b9c3">  536</a></span>        <span class="comment">// Initial condition for next loop is current solution</span></div>
-<div class="line"><a id="l00537" name="l00537"></a><span class="lineno">  537</span>        initial_condition = mSolution;</div>
+<div class="line"><a id="l00536" name="l00536"></a><span class="lineno">  536</span>        <span class="comment">// Initial condition for next loop is current solution</span></div>
+<div class="foldopen" id="foldopen00537" data-start="{" data-end="}">
+<div class="line"><a id="l00537" name="l00537"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#aaa92ade5eda1e9a297ea249d7975b9c3">  537</a></span>        initial_condition = mSolution;</div>
 <div class="line"><a id="l00538" name="l00538"></a><span class="lineno">  538</span> </div>
 <div class="line"><a id="l00539" name="l00539"></a><span class="lineno">  539</span>        <span class="comment">// Update the current time</span></div>
 <div class="line"><a id="l00540" name="l00540"></a><span class="lineno">  540</span>        stepper.<a class="code hl_function" href="classTimeStepper.html#ad84f3d460cbd27d30a753ea8f26b3fd8">AdvanceOneTimeStep</a>();</div>
@@ -659,33 +659,33 @@ $(document).ready(function(){initNavTree('AbstractCardiacProblem_8cpp_source.htm
 <div class="line"><a id="l00548" name="l00548"></a><span class="lineno">  548</span>            <a class="code hl_function" href="classGenericEventHandler.html#acce06123878935c93c6069dbbdfe713d">HeartEventHandler::EndEvent</a>(HeartEventHandler::WRITE_OUTPUT);</div>
 <div class="line"><a id="l00549" name="l00549"></a><span class="lineno">  549</span>        }</div>
 <div class="line"><a id="l00550" name="l00550"></a><span class="lineno">  550</span> </div>
-<div class="foldopen" id="foldopen00551" data-start="{" data-end="}">
-<div class="line"><a id="l00551" name="l00551"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#a084734adbdecbbc58e6379fe1ba4b5ef">  551</a></span>        <span class="keywordflow">for</span> (boost::shared_ptr&lt;AbstractOutputModifier&gt; p_output_modifier : mOutputModifiers)</div>
-<div class="line"><a id="l00552" name="l00552"></a><span class="lineno">  552</span>        {</div>
+<div class="line"><a id="l00551" name="l00551"></a><span class="lineno">  551</span>        <span class="keywordflow">for</span> (boost::shared_ptr&lt;AbstractOutputModifier&gt; p_output_modifier : mOutputModifiers)</div>
+<div class="foldopen" id="foldopen00552" data-start="{" data-end="}">
+<div class="line"><a id="l00552" name="l00552"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#a084734adbdecbbc58e6379fe1ba4b5ef">  552</a></span>        {</div>
 <div class="line"><a id="l00553" name="l00553"></a><span class="lineno">  553</span>            p_output_modifier-&gt;ProcessSolutionAtTimeStep(stepper.<a class="code hl_function" href="classTimeStepper.html#aac70f5396b4538a137af9374436c1c86">GetTime</a>(), mSolution, PROBLEM_DIM);</div>
 <div class="line"><a id="l00554" name="l00554"></a><span class="lineno">  554</span>        }</div>
 <div class="line"><a id="l00555" name="l00555"></a><span class="lineno">  555</span>        <span class="keywordflow">if</span> (mPrintOutput)</div>
 <div class="line"><a id="l00556" name="l00556"></a><span class="lineno">  556</span>        {</div>
 <div class="line"><a id="l00557" name="l00557"></a><span class="lineno">  557</span>            <span class="comment">// Writing data out to the file &lt;FilenamePrefix&gt;.dat</span></div>
-<div class="foldopen" id="foldopen00558" data-start="{" data-end="}">
-<div class="line"><a id="l00558" name="l00558"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#a919b32f62b690850ff31ec7c66927f90">  558</a></span>            <a class="code hl_function" href="classGenericEventHandler.html#a3831e17de92577513958f2e283762943">HeartEventHandler::BeginEvent</a>(HeartEventHandler::WRITE_OUTPUT);</div>
-<div class="line"><a id="l00559" name="l00559"></a><span class="lineno">  559</span>            WriteOneStep(stepper.<a class="code hl_function" href="classTimeStepper.html#aac70f5396b4538a137af9374436c1c86">GetTime</a>(), mSolution);</div>
+<div class="line"><a id="l00558" name="l00558"></a><span class="lineno">  558</span>            <a class="code hl_function" href="classGenericEventHandler.html#a3831e17de92577513958f2e283762943">HeartEventHandler::BeginEvent</a>(HeartEventHandler::WRITE_OUTPUT);</div>
+<div class="foldopen" id="foldopen00559" data-start="{" data-end="}">
+<div class="line"><a id="l00559" name="l00559"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#a919b32f62b690850ff31ec7c66927f90">  559</a></span>            WriteOneStep(stepper.<a class="code hl_function" href="classTimeStepper.html#aac70f5396b4538a137af9374436c1c86">GetTime</a>(), mSolution);</div>
 <div class="line"><a id="l00560" name="l00560"></a><span class="lineno">  560</span>            <span class="comment">// Just flags that we&#39;ve finished a time-step; won&#39;t actually &#39;extend&#39; unless new data is written.</span></div>
 <div class="line"><a id="l00561" name="l00561"></a><span class="lineno">  561</span>            mpWriter-&gt;AdvanceAlongUnlimitedDimension();</div>
 <div class="line"><a id="l00562" name="l00562"></a><span class="lineno">  562</span> </div>
 <div class="line"><a id="l00563" name="l00563"></a><span class="lineno">  563</span>            <a class="code hl_function" href="classGenericEventHandler.html#acce06123878935c93c6069dbbdfe713d">HeartEventHandler::EndEvent</a>(HeartEventHandler::WRITE_OUTPUT);</div>
 <div class="line"><a id="l00564" name="l00564"></a><span class="lineno">  564</span>        }</div>
-<div class="foldopen" id="foldopen00565" data-start="{" data-end="}">
-<div class="line"><a id="l00565" name="l00565"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#aaf90573108d2aced72c88c3fbcad9c8d">  565</a></span> </div>
-<div class="line"><a id="l00566" name="l00566"></a><span class="lineno">  566</span>        progress_reporter.Update(stepper.<a class="code hl_function" href="classTimeStepper.html#aac70f5396b4538a137af9374436c1c86">GetTime</a>());</div>
+<div class="line"><a id="l00565" name="l00565"></a><span class="lineno">  565</span> </div>
+<div class="foldopen" id="foldopen00566" data-start="{" data-end="}">
+<div class="line"><a id="l00566" name="l00566"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#aaf90573108d2aced72c88c3fbcad9c8d">  566</a></span>        progress_reporter.Update(stepper.<a class="code hl_function" href="classTimeStepper.html#aac70f5396b4538a137af9374436c1c86">GetTime</a>());</div>
 <div class="line"><a id="l00567" name="l00567"></a><span class="lineno">  567</span> </div>
 <div class="line"><a id="l00568" name="l00568"></a><span class="lineno">  568</span>        OnEndOfTimestep(stepper.<a class="code hl_function" href="classTimeStepper.html#aac70f5396b4538a137af9374436c1c86">GetTime</a>());</div>
 <div class="line"><a id="l00569" name="l00569"></a><span class="lineno">  569</span>    }</div>
 <div class="line"><a id="l00570" name="l00570"></a><span class="lineno">  570</span> </div>
 <div class="line"><a id="l00571" name="l00571"></a><span class="lineno">  571</span>    <span class="comment">// Free solver</span></div>
-<div class="foldopen" id="foldopen00572" data-start="{" data-end="}">
-<div class="line"><a id="l00572" name="l00572"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#a53367e2dc15b8314e70e0d53cb593b94">  572</a></span>    <span class="keyword">delete</span> mpSolver;</div>
-<div class="line"><a id="l00573" name="l00573"></a><span class="lineno">  573</span>    mpSolver = NULL;</div>
+<div class="line"><a id="l00572" name="l00572"></a><span class="lineno">  572</span>    <span class="keyword">delete</span> mpSolver;</div>
+<div class="foldopen" id="foldopen00573" data-start="{" data-end="}">
+<div class="line"><a id="l00573" name="l00573"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#a53367e2dc15b8314e70e0d53cb593b94">  573</a></span>    mpSolver = <span class="keyword">nullptr</span>;</div>
 <div class="line"><a id="l00574" name="l00574"></a><span class="lineno">  574</span> </div>
 <div class="line"><a id="l00575" name="l00575"></a><span class="lineno">  575</span>    <span class="comment">// Close the file that stores voltage values</span></div>
 <div class="line"><a id="l00576" name="l00576"></a><span class="lineno">  576</span>    progress_reporter.PrintFinalising();</div>
@@ -696,36 +696,36 @@ $(document).ready(function(){initNavTree('AbstractCardiacProblem_8cpp_source.htm
 <div class="line"><a id="l00581" name="l00581"></a><span class="lineno">  581</span>    CloseFilesAndPostProcess();</div>
 <div class="line"><a id="l00582" name="l00582"></a><span class="lineno">  582</span>    <a class="code hl_function" href="classGenericEventHandler.html#acce06123878935c93c6069dbbdfe713d">HeartEventHandler::EndEvent</a>(HeartEventHandler::EVERYTHING);</div>
 <div class="line"><a id="l00583" name="l00583"></a><span class="lineno">  583</span>}</div>
-<div class="foldopen" id="foldopen00584" data-start="{" data-end="}">
-<div class="line"><a id="l00584" name="l00584"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#afee259ce793e7d48f7641ee4130ad4a7">  584</a></span> </div>
-<div class="line"><a id="l00585" name="l00585"></a><span class="lineno">  585</span><span class="keyword">template</span> &lt;<span class="keywordtype">unsigned</span> ELEMENT_DIM, <span class="keywordtype">unsigned</span> SPACE_DIM, <span class="keywordtype">unsigned</span> PROBLEM_DIM&gt;</div>
+<div class="line"><a id="l00584" name="l00584"></a><span class="lineno">  584</span> </div>
+<div class="foldopen" id="foldopen00585" data-start="{" data-end="}">
+<div class="line"><a id="l00585" name="l00585"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#afee259ce793e7d48f7641ee4130ad4a7">  585</a></span><span class="keyword">template</span> &lt;<span class="keywordtype">unsigned</span> ELEMENT_DIM, <span class="keywordtype">unsigned</span> SPACE_DIM, <span class="keywordtype">unsigned</span> PROBLEM_DIM&gt;</div>
 <div class="foldopen" id="foldopen00586" data-start="{" data-end="}">
 <div class="line"><a id="l00586" name="l00586"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#aa032bb49d9190f81d030d1590d57b3d4">  586</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classAbstractCardiacProblem.html#aa032bb49d9190f81d030d1590d57b3d4">AbstractCardiacProblem&lt;ELEMENT_DIM, SPACE_DIM, PROBLEM_DIM&gt;::CloseFilesAndPostProcess</a>()</div>
 <div class="line"><a id="l00587" name="l00587"></a><span class="lineno">  587</span>{</div>
 <div class="line"><a id="l00588" name="l00588"></a><span class="lineno">  588</span>    <span class="comment">// Close files</span></div>
 <div class="line"><a id="l00589" name="l00589"></a><span class="lineno">  589</span>    <span class="keywordflow">if</span> (!mPrintOutput)</div>
 <div class="line"><a id="l00590" name="l00590"></a><span class="lineno">  590</span>    {</div>
-<div class="foldopen" id="foldopen00591" data-start="{" data-end="}">
-<div class="line"><a id="l00591" name="l00591"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#a7bb1b93c33ffab1cacfc598df574f476">  591</a></span>        <span class="comment">// Nothing to do</span></div>
-<div class="line"><a id="l00592" name="l00592"></a><span class="lineno">  592</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l00591" name="l00591"></a><span class="lineno">  591</span>        <span class="comment">// Nothing to do</span></div>
+<div class="foldopen" id="foldopen00592" data-start="{" data-end="}">
+<div class="line"><a id="l00592" name="l00592"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#a7bb1b93c33ffab1cacfc598df574f476">  592</a></span>        <span class="keywordflow">return</span>;</div>
 <div class="line"><a id="l00593" name="l00593"></a><span class="lineno">  593</span>    }</div>
 <div class="line"><a id="l00594" name="l00594"></a><span class="lineno">  594</span>    <a class="code hl_function" href="classGenericEventHandler.html#a3831e17de92577513958f2e283762943">HeartEventHandler::BeginEvent</a>(HeartEventHandler::WRITE_OUTPUT);</div>
 <div class="line"><a id="l00595" name="l00595"></a><span class="lineno">  595</span>    <span class="comment">// If write caching is on, the next line might actually take a significant amount of time.</span></div>
-<div class="foldopen" id="foldopen00596" data-start="{" data-end="}">
-<div class="line"><a id="l00596" name="l00596"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#a8e1ec8e3eac414052e098ff395e5f154">  596</a></span>    <span class="keyword">delete</span> mpWriter;</div>
-<div class="line"><a id="l00597" name="l00597"></a><span class="lineno">  597</span>    mpWriter = NULL;</div>
+<div class="line"><a id="l00596" name="l00596"></a><span class="lineno">  596</span>    <span class="keyword">delete</span> mpWriter;</div>
+<div class="foldopen" id="foldopen00597" data-start="{" data-end="}">
+<div class="line"><a id="l00597" name="l00597"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#a8e1ec8e3eac414052e098ff395e5f154">  597</a></span>    mpWriter = <span class="keyword">nullptr</span>;</div>
 <div class="line"><a id="l00598" name="l00598"></a><span class="lineno">  598</span>    <a class="code hl_function" href="classGenericEventHandler.html#acce06123878935c93c6069dbbdfe713d">HeartEventHandler::EndEvent</a>(HeartEventHandler::WRITE_OUTPUT);</div>
 <div class="line"><a id="l00599" name="l00599"></a><span class="lineno">  599</span> </div>
 <div class="line"><a id="l00600" name="l00600"></a><span class="lineno">  600</span>    <a class="code hl_class" href="classFileFinder.html">FileFinder</a> test_output(<a class="code hl_function" href="classHeartConfig.html#af8ab048189a76d46bbec0ff541449b89">HeartConfig::Instance</a>()-&gt;GetOutputDirectory(), <a class="code hl_enumvalue" href="structRelativeTo.html#a71205f16f6ffbf2c354beb369d8b996ca81f5194dcff6b32216b335025dfa34e2">RelativeTo::ChasteTestOutput</a>);</div>
-<div class="foldopen" id="foldopen00601" data-start="{" data-end="}">
-<div class="line"><a id="l00601" name="l00601"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#a91b88ce3653b6a6a6d8168c07a02b3bb">  601</a></span> </div>
-<div class="line"><a id="l00602" name="l00602"></a><span class="lineno">  602</span><span class="comment">    /********************************************************************************</span></div>
+<div class="line"><a id="l00601" name="l00601"></a><span class="lineno">  601</span> </div>
+<div class="foldopen" id="foldopen00602" data-start="{" data-end="}">
+<div class="line"><a id="l00602" name="l00602"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#a91b88ce3653b6a6a6d8168c07a02b3bb">  602</a></span><span class="comment">    /********************************************************************************</span></div>
 <div class="line"><a id="l00603" name="l00603"></a><span class="lineno">  603</span><span class="comment">     * Run all post processing.</span></div>
 <div class="line"><a id="l00604" name="l00604"></a><span class="lineno">  604</span><span class="comment">     *</span></div>
 <div class="line"><a id="l00605" name="l00605"></a><span class="lineno">  605</span><span class="comment">     * The PostProcessingWriter class examines what is requested in HeartConfig and</span></div>
-<div class="foldopen" id="foldopen00606" data-start="{" data-end="}">
-<div class="line"><a id="l00606" name="l00606"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#ade13f4639214f4aea5c338f0bc959ca4">  606</a></span><span class="comment">     * adds the relevant data to the HDF5 file.</span></div>
-<div class="line"><a id="l00607" name="l00607"></a><span class="lineno">  607</span><span class="comment">     * This is converted to different visualizer formats along with the solution</span></div>
+<div class="line"><a id="l00606" name="l00606"></a><span class="lineno">  606</span><span class="comment">     * adds the relevant data to the HDF5 file.</span></div>
+<div class="foldopen" id="foldopen00607" data-start="{" data-end="}">
+<div class="line"><a id="l00607" name="l00607"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#ade13f4639214f4aea5c338f0bc959ca4">  607</a></span><span class="comment">     * This is converted to different visualizer formats along with the solution</span></div>
 <div class="line"><a id="l00608" name="l00608"></a><span class="lineno">  608</span><span class="comment">     * in the DATA_CONVERSION block below.</span></div>
 <div class="line"><a id="l00609" name="l00609"></a><span class="lineno">  609</span><span class="comment">     *********************************************************************************/</span></div>
 <div class="line"><a id="l00610" name="l00610"></a><span class="lineno">  610</span> </div>
@@ -735,9 +735,9 @@ $(document).ready(function(){initNavTree('AbstractCardiacProblem_8cpp_source.htm
 <div class="line"><a id="l00614" name="l00614"></a><span class="lineno">  614</span>        <a class="code hl_class" href="classPostProcessingWriter.html">PostProcessingWriter&lt;ELEMENT_DIM, SPACE_DIM&gt;</a> post_writer(*mpMesh,</div>
 <div class="line"><a id="l00615" name="l00615"></a><span class="lineno">  615</span>                                                                 test_output,</div>
 <div class="line"><a id="l00616" name="l00616"></a><span class="lineno">  616</span>                                                                 <a class="code hl_function" href="classHeartConfig.html#af8ab048189a76d46bbec0ff541449b89">HeartConfig::Instance</a>()-&gt;GetOutputFilenamePrefix(),</div>
-<div class="foldopen" id="foldopen00617" data-start="{" data-end="}">
-<div class="line"><a id="l00617" name="l00617"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#a7a72dc8f2ed3834792e92675130f7952">  617</a></span>                                                                 <span class="stringliteral">&quot;V&quot;</span>,</div>
-<div class="line"><a id="l00618" name="l00618"></a><span class="lineno">  618</span>                                                                 mHdf5DataWriterChunkSizeAndAlignment);</div>
+<div class="line"><a id="l00617" name="l00617"></a><span class="lineno">  617</span>                                                                 <span class="stringliteral">&quot;V&quot;</span>,</div>
+<div class="foldopen" id="foldopen00618" data-start="{" data-end="}">
+<div class="line"><a id="l00618" name="l00618"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#a7a72dc8f2ed3834792e92675130f7952">  618</a></span>                                                                 mHdf5DataWriterChunkSizeAndAlignment);</div>
 <div class="line"><a id="l00619" name="l00619"></a><span class="lineno">  619</span>        post_writer.WritePostProcessingFiles();</div>
 <div class="line"><a id="l00620" name="l00620"></a><span class="lineno">  620</span>    }</div>
 <div class="line"><a id="l00621" name="l00621"></a><span class="lineno">  621</span>    <a class="code hl_function" href="classGenericEventHandler.html#acce06123878935c93c6069dbbdfe713d">HeartEventHandler::EndEvent</a>(HeartEventHandler::POST_PROC);</div>
@@ -745,9 +745,9 @@ $(document).ready(function(){initNavTree('AbstractCardiacProblem_8cpp_source.htm
 <div class="line"><a id="l00623" name="l00623"></a><span class="lineno">  623</span><span class="comment">    /********************************************************************************************</span></div>
 <div class="line"><a id="l00624" name="l00624"></a><span class="lineno">  624</span><span class="comment">     * Convert HDF5 datasets (solution and postprocessing maps) to different visualizer formats</span></div>
 <div class="line"><a id="l00625" name="l00625"></a><span class="lineno">  625</span><span class="comment">     ********************************************************************************************/</span></div>
-<div class="foldopen" id="foldopen00626" data-start="{" data-end="}">
-<div class="line"><a id="l00626" name="l00626"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#aa032bb49d9190f81d030d1590d57b3d4">  626</a></span> </div>
-<div class="line"><a id="l00627" name="l00627"></a><span class="lineno">  627</span>    <a class="code hl_function" href="classGenericEventHandler.html#a3831e17de92577513958f2e283762943">HeartEventHandler::BeginEvent</a>(HeartEventHandler::DATA_CONVERSION);</div>
+<div class="line"><a id="l00626" name="l00626"></a><span class="lineno">  626</span> </div>
+<div class="foldopen" id="foldopen00627" data-start="{" data-end="}">
+<div class="line"><a id="l00627" name="l00627"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#aa032bb49d9190f81d030d1590d57b3d4">  627</a></span>    <a class="code hl_function" href="classGenericEventHandler.html#a3831e17de92577513958f2e283762943">HeartEventHandler::BeginEvent</a>(HeartEventHandler::DATA_CONVERSION);</div>
 <div class="line"><a id="l00628" name="l00628"></a><span class="lineno">  628</span>    <span class="comment">// Only if results files were written and we are outputting all nodes</span></div>
 <div class="line"><a id="l00629" name="l00629"></a><span class="lineno">  629</span>    <span class="keywordflow">if</span> (mNodesToOutput.empty())</div>
 <div class="line"><a id="l00630" name="l00630"></a><span class="lineno">  630</span>    {</div>
@@ -761,16 +761,16 @@ $(document).ready(function(){initNavTree('AbstractCardiacProblem_8cpp_source.htm
 <div class="line"><a id="l00638" name="l00638"></a><span class="lineno">  638</span>                                                                        <a class="code hl_function" href="classHeartConfig.html#af8ab048189a76d46bbec0ff541449b89">HeartConfig::Instance</a>()-&gt;GetVisualizerOutputPrecision());</div>
 <div class="line"><a id="l00639" name="l00639"></a><span class="lineno">  639</span>            std::string subdirectory_name = converter.GetSubdirectory();</div>
 <div class="line"><a id="l00640" name="l00640"></a><span class="lineno">  640</span>            <a class="code hl_function" href="classHeartConfig.html#af8ab048189a76d46bbec0ff541449b89">HeartConfig::Instance</a>()-&gt;<a class="code hl_function" href="classHeartConfig.html#ac432ab6bce14059d6e18e92dbec89b74">Write</a>(<span class="keyword">false</span>, subdirectory_name);</div>
-<div class="foldopen" id="foldopen00641" data-start="{" data-end="}">
-<div class="line"><a id="l00641" name="l00641"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#afa6a6c9f8ceba1af0b9be788c07f0864">  641</a></span>        }</div>
-<div class="line"><a id="l00642" name="l00642"></a><span class="lineno">  642</span> </div>
+<div class="line"><a id="l00641" name="l00641"></a><span class="lineno">  641</span>        }</div>
+<div class="foldopen" id="foldopen00642" data-start="{" data-end="}">
+<div class="line"><a id="l00642" name="l00642"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#afa6a6c9f8ceba1af0b9be788c07f0864">  642</a></span> </div>
 <div class="line"><a id="l00643" name="l00643"></a><span class="lineno">  643</span>        <span class="keywordflow">if</span> (<a class="code hl_function" href="classHeartConfig.html#af8ab048189a76d46bbec0ff541449b89">HeartConfig::Instance</a>()-&gt;GetVisualizeWithCmgui())</div>
 <div class="line"><a id="l00644" name="l00644"></a><span class="lineno">  644</span>        {</div>
 <div class="line"><a id="l00645" name="l00645"></a><span class="lineno">  645</span>            <span class="comment">// Convert simulation data to Cmgui format</span></div>
 <div class="line"><a id="l00646" name="l00646"></a><span class="lineno">  646</span>            <a class="code hl_class" href="classHdf5ToCmguiConverter.html">Hdf5ToCmguiConverter&lt;ELEMENT_DIM, SPACE_DIM&gt;</a> converter(test_output,</div>
-<div class="foldopen" id="foldopen00647" data-start="{" data-end="}">
-<div class="line"><a id="l00647" name="l00647"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#a706bee5916317386113429dc2bd65915">  647</a></span>                                                                   <a class="code hl_function" href="classHeartConfig.html#af8ab048189a76d46bbec0ff541449b89">HeartConfig::Instance</a>()-&gt;GetOutputFilenamePrefix(),</div>
-<div class="line"><a id="l00648" name="l00648"></a><span class="lineno">  648</span>                                                                   mpMesh,</div>
+<div class="line"><a id="l00647" name="l00647"></a><span class="lineno">  647</span>                                                                   <a class="code hl_function" href="classHeartConfig.html#af8ab048189a76d46bbec0ff541449b89">HeartConfig::Instance</a>()-&gt;GetOutputFilenamePrefix(),</div>
+<div class="foldopen" id="foldopen00648" data-start="{" data-end="}">
+<div class="line"><a id="l00648" name="l00648"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#a706bee5916317386113429dc2bd65915">  648</a></span>                                                                   mpMesh,</div>
 <div class="line"><a id="l00649" name="l00649"></a><span class="lineno">  649</span>                                                                   GetHasBath(),</div>
 <div class="line"><a id="l00650" name="l00650"></a><span class="lineno">  650</span>                                                                   <a class="code hl_function" href="classHeartConfig.html#af8ab048189a76d46bbec0ff541449b89">HeartConfig::Instance</a>()-&gt;GetVisualizerOutputPrecision());</div>
 <div class="line"><a id="l00651" name="l00651"></a><span class="lineno">  651</span>            std::string subdirectory_name = converter.GetSubdirectory();</div>
@@ -782,9 +782,9 @@ $(document).ready(function(){initNavTree('AbstractCardiacProblem_8cpp_source.htm
 <div class="line"><a id="l00657" name="l00657"></a><span class="lineno">  657</span>            <span class="comment">// Convert simulation data to VTK format</span></div>
 <div class="line"><a id="l00658" name="l00658"></a><span class="lineno">  658</span>            <a class="code hl_class" href="classHdf5ToVtkConverter.html">Hdf5ToVtkConverter&lt;ELEMENT_DIM, SPACE_DIM&gt;</a> converter(test_output,</div>
 <div class="line"><a id="l00659" name="l00659"></a><span class="lineno">  659</span>                                                                 <a class="code hl_function" href="classHeartConfig.html#af8ab048189a76d46bbec0ff541449b89">HeartConfig::Instance</a>()-&gt;GetOutputFilenamePrefix(),</div>
-<div class="foldopen" id="foldopen00660" data-start="{" data-end="}">
-<div class="line"><a id="l00660" name="l00660"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#af646113f434c87dbee6cef4eb82d87a8">  660</a></span>                                                                 mpMesh,</div>
-<div class="line"><a id="l00661" name="l00661"></a><span class="lineno">  661</span>                                                                 <span class="keyword">false</span>,</div>
+<div class="line"><a id="l00660" name="l00660"></a><span class="lineno">  660</span>                                                                 mpMesh,</div>
+<div class="foldopen" id="foldopen00661" data-start="{" data-end="}">
+<div class="line"><a id="l00661" name="l00661"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#af646113f434c87dbee6cef4eb82d87a8">  661</a></span>                                                                 <span class="keyword">false</span>,</div>
 <div class="line"><a id="l00662" name="l00662"></a><span class="lineno">  662</span>                                                                 <a class="code hl_function" href="classHeartConfig.html#af8ab048189a76d46bbec0ff541449b89">HeartConfig::Instance</a>()-&gt;GetOutputUsingOriginalNodeOrdering());</div>
 <div class="line"><a id="l00663" name="l00663"></a><span class="lineno">  663</span>            std::string subdirectory_name = converter.GetSubdirectory();</div>
 <div class="line"><a id="l00664" name="l00664"></a><span class="lineno">  664</span>            <a class="code hl_function" href="classHeartConfig.html#af8ab048189a76d46bbec0ff541449b89">HeartConfig::Instance</a>()-&gt;<a class="code hl_function" href="classHeartConfig.html#ac432ab6bce14059d6e18e92dbec89b74">Write</a>(<span class="keyword">false</span>, subdirectory_name);</div>
@@ -795,18 +795,18 @@ $(document).ready(function(){initNavTree('AbstractCardiacProblem_8cpp_source.htm
 <div class="line"><a id="l00669" name="l00669"></a><span class="lineno">  669</span>            <span class="comment">// Convert simulation data to parallel VTK (pvtu) format</span></div>
 <div class="line"><a id="l00670" name="l00670"></a><span class="lineno">  670</span>            <a class="code hl_class" href="classHdf5ToVtkConverter.html">Hdf5ToVtkConverter&lt;ELEMENT_DIM, SPACE_DIM&gt;</a> converter(test_output,</div>
 <div class="line"><a id="l00671" name="l00671"></a><span class="lineno">  671</span>                                                                 <a class="code hl_function" href="classHeartConfig.html#af8ab048189a76d46bbec0ff541449b89">HeartConfig::Instance</a>()-&gt;GetOutputFilenamePrefix(),</div>
-<div class="foldopen" id="foldopen00672" data-start="{" data-end="}">
-<div class="line"><a id="l00672" name="l00672"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#a8acbf6952fb46a6e777f8d984d9db1c8">  672</a></span>                                                                 mpMesh,</div>
-<div class="line"><a id="l00673" name="l00673"></a><span class="lineno">  673</span>                                                                 <span class="keyword">true</span>,</div>
+<div class="line"><a id="l00672" name="l00672"></a><span class="lineno">  672</span>                                                                 mpMesh,</div>
+<div class="foldopen" id="foldopen00673" data-start="{" data-end="}">
+<div class="line"><a id="l00673" name="l00673"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#a8acbf6952fb46a6e777f8d984d9db1c8">  673</a></span>                                                                 <span class="keyword">true</span>,</div>
 <div class="line"><a id="l00674" name="l00674"></a><span class="lineno">  674</span>                                                                 <a class="code hl_function" href="classHeartConfig.html#af8ab048189a76d46bbec0ff541449b89">HeartConfig::Instance</a>()-&gt;GetOutputUsingOriginalNodeOrdering());</div>
 <div class="line"><a id="l00675" name="l00675"></a><span class="lineno">  675</span>            std::string subdirectory_name = converter.GetSubdirectory();</div>
 <div class="line"><a id="l00676" name="l00676"></a><span class="lineno">  676</span>            <a class="code hl_function" href="classHeartConfig.html#af8ab048189a76d46bbec0ff541449b89">HeartConfig::Instance</a>()-&gt;<a class="code hl_function" href="classHeartConfig.html#ac432ab6bce14059d6e18e92dbec89b74">Write</a>(<span class="keyword">false</span>, subdirectory_name);</div>
 <div class="line"><a id="l00677" name="l00677"></a><span class="lineno">  677</span>        }</div>
 <div class="line"><a id="l00678" name="l00678"></a><span class="lineno">  678</span>    }</div>
 <div class="line"><a id="l00679" name="l00679"></a><span class="lineno">  679</span>    <a class="code hl_function" href="classGenericEventHandler.html#acce06123878935c93c6069dbbdfe713d">HeartEventHandler::EndEvent</a>(HeartEventHandler::DATA_CONVERSION);</div>
-<div class="foldopen" id="foldopen00680" data-start="{" data-end="}">
-<div class="line"><a id="l00680" name="l00680"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#ae15aee29bd13c74ed89662ebc4321ae5">  680</a></span>}</div>
-<div class="line"><a id="l00681" name="l00681"></a><span class="lineno">  681</span> </div>
+<div class="line"><a id="l00680" name="l00680"></a><span class="lineno">  680</span>}</div>
+<div class="foldopen" id="foldopen00681" data-start="{" data-end="}">
+<div class="line"><a id="l00681" name="l00681"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#ae15aee29bd13c74ed89662ebc4321ae5">  681</a></span> </div>
 <div class="line"><a id="l00682" name="l00682"></a><span class="lineno">  682</span><span class="keyword">template</span> &lt;<span class="keywordtype">unsigned</span> ELEMENT_DIM, <span class="keywordtype">unsigned</span> SPACE_DIM, <span class="keywordtype">unsigned</span> PROBLEM_DIM&gt;</div>
 <div class="foldopen" id="foldopen00683" data-start="{" data-end="}">
 <div class="line"><a id="l00683" name="l00683"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#afa6a6c9f8ceba1af0b9be788c07f0864">  683</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classAbstractCardiacProblem.html#afa6a6c9f8ceba1af0b9be788c07f0864">AbstractCardiacProblem&lt;ELEMENT_DIM, SPACE_DIM, PROBLEM_DIM&gt;::DefineWriterColumns</a>(<span class="keywordtype">bool</span> extending)</div>
@@ -827,9 +827,9 @@ $(document).ready(function(){initNavTree('AbstractCardiacProblem_8cpp_source.htm
 <div class="line"><a id="l00698" name="l00698"></a><span class="lineno">  698</span>                {</div>
 <div class="line"><a id="l00699" name="l00699"></a><span class="lineno">  699</span>                    <a class="code hl_define" href="Exception_8hpp.html#aa49c727f91093a79c46ee6ecd83548bb">EXCEPTION</a>(<span class="stringliteral">&quot;HeartConfig setting `GetOutputUsingOriginalNodeOrdering` is meaningless when outputting particular nodes in parallel. (Nodes are written with their original indices by default).&quot;</span>);</div>
 <div class="line"><a id="l00700" name="l00700"></a><span class="lineno">  700</span>                }</div>
-<div class="foldopen" id="foldopen00701" data-start="{" data-end="}">
-<div class="line"><a id="l00701" name="l00701"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#a84128649389daf570f549914590eb41b">  701</a></span>                std::vector&lt;unsigned&gt; nodes_to_output_permuted(mNodesToOutput.size());</div>
-<div class="line"><a id="l00702" name="l00702"></a><span class="lineno">  702</span>                <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> i = 0; i &lt; mNodesToOutput.size(); i++)</div>
+<div class="line"><a id="l00701" name="l00701"></a><span class="lineno">  701</span>                std::vector&lt;unsigned&gt; nodes_to_output_permuted(mNodesToOutput.size());</div>
+<div class="foldopen" id="foldopen00702" data-start="{" data-end="}">
+<div class="line"><a id="l00702" name="l00702"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#a84128649389daf570f549914590eb41b">  702</a></span>                <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> i = 0; i &lt; mNodesToOutput.size(); i++)</div>
 <div class="line"><a id="l00703" name="l00703"></a><span class="lineno">  703</span>                {</div>
 <div class="line"><a id="l00704" name="l00704"></a><span class="lineno">  704</span>                    nodes_to_output_permuted[i] = mpMesh-&gt;rGetNodePermutation()[mNodesToOutput[i]];</div>
 <div class="line"><a id="l00705" name="l00705"></a><span class="lineno">  705</span>                }</div>
@@ -839,15 +839,15 @@ $(document).ready(function(){initNavTree('AbstractCardiacProblem_8cpp_source.htm
 <div class="line"><a id="l00709" name="l00709"></a><span class="lineno">  709</span>                mpWriter-&gt;DefineFixedDimension(mNodesToOutput, mNodesToOutput, mpMesh-&gt;GetNumNodes());</div>
 <div class="line"><a id="l00710" name="l00710"></a><span class="lineno">  710</span>            }</div>
 <div class="line"><a id="l00711" name="l00711"></a><span class="lineno">  711</span>        }</div>
-<div class="foldopen" id="foldopen00712" data-start="{" data-end="}">
-<div class="line"><a id="l00712" name="l00712"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#a6b27909fe54c0e2478d70c95fc6e32a9">  712</a></span>        <span class="comment">// mNodeColumnId = mpWriter-&gt;DefineVariable(&quot;Node&quot;, &quot;dimensionless&quot;);</span></div>
-<div class="line"><a id="l00713" name="l00713"></a><span class="lineno">  713</span>        mVoltageColumnId = mpWriter-&gt;DefineVariable(<span class="stringliteral">&quot;V&quot;</span>, <span class="stringliteral">&quot;mV&quot;</span>);</div>
+<div class="line"><a id="l00712" name="l00712"></a><span class="lineno">  712</span>        <span class="comment">// mNodeColumnId = mpWriter-&gt;DefineVariable(&quot;Node&quot;, &quot;dimensionless&quot;);</span></div>
+<div class="foldopen" id="foldopen00713" data-start="{" data-end="}">
+<div class="line"><a id="l00713" name="l00713"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#a6b27909fe54c0e2478d70c95fc6e32a9">  713</a></span>        mVoltageColumnId = mpWriter-&gt;DefineVariable(<span class="stringliteral">&quot;V&quot;</span>, <span class="stringliteral">&quot;mV&quot;</span>);</div>
 <div class="line"><a id="l00714" name="l00714"></a><span class="lineno">  714</span> </div>
 <div class="line"><a id="l00715" name="l00715"></a><span class="lineno">  715</span>        <span class="comment">// Only used to get an estimate of the # of timesteps below</span></div>
 <div class="line"><a id="l00716" name="l00716"></a><span class="lineno">  716</span>        <a class="code hl_class" href="classTimeStepper.html">TimeStepper</a> stepper(mCurrentTime,</div>
-<div class="foldopen" id="foldopen00717" data-start="{" data-end="}">
-<div class="line"><a id="l00717" name="l00717"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#a85d2cb323a1f678b2ac373b9d85c1090">  717</a></span>                            <a class="code hl_function" href="classHeartConfig.html#af8ab048189a76d46bbec0ff541449b89">HeartConfig::Instance</a>()-&gt;GetSimulationDuration(),</div>
-<div class="line"><a id="l00718" name="l00718"></a><span class="lineno">  718</span>                            <a class="code hl_function" href="classHeartConfig.html#af8ab048189a76d46bbec0ff541449b89">HeartConfig::Instance</a>()-&gt;GetPrintingTimeStep());</div>
+<div class="line"><a id="l00717" name="l00717"></a><span class="lineno">  717</span>                            <a class="code hl_function" href="classHeartConfig.html#af8ab048189a76d46bbec0ff541449b89">HeartConfig::Instance</a>()-&gt;GetSimulationDuration(),</div>
+<div class="foldopen" id="foldopen00718" data-start="{" data-end="}">
+<div class="line"><a id="l00718" name="l00718"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#a85d2cb323a1f678b2ac373b9d85c1090">  718</a></span>                            <a class="code hl_function" href="classHeartConfig.html#af8ab048189a76d46bbec0ff541449b89">HeartConfig::Instance</a>()-&gt;GetPrintingTimeStep());</div>
 <div class="line"><a id="l00719" name="l00719"></a><span class="lineno">  719</span> </div>
 <div class="line"><a id="l00720" name="l00720"></a><span class="lineno">  720</span>        mpWriter-&gt;DefineUnlimitedDimension(<span class="stringliteral">&quot;Time&quot;</span>, <span class="stringliteral">&quot;msecs&quot;</span>, stepper.<a class="code hl_function" href="classTimeStepper.html#af6477b0a779371c38dc12480791a77a1">EstimateTimeSteps</a>() + 1); <span class="comment">// plus one for start and end points</span></div>
 <div class="line"><a id="l00721" name="l00721"></a><span class="lineno">  721</span>    }</div>
@@ -887,9 +887,9 @@ $(document).ready(function(){initNavTree('AbstractCardiacProblem_8cpp_source.htm
 <div class="line"><a id="l00754" name="l00754"></a><span class="lineno">  754</span>            {</div>
 <div class="line"><a id="l00755" name="l00755"></a><span class="lineno">  755</span>                <span class="comment">// Difficult to specify the units, as different cell models</span></div>
 <div class="line"><a id="l00756" name="l00756"></a><span class="lineno">  756</span>                <span class="comment">// at different points in the mesh could be using different units.</span></div>
-<div class="foldopen" id="foldopen00757" data-start="{" data-end="}">
-<div class="line"><a id="l00757" name="l00757"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#a9072928a689e540e66085911b1c3d393">  757</a></span>                column_id = this-&gt;mpWriter-&gt;DefineVariable(var_name, <span class="stringliteral">&quot;unknown_units&quot;</span>);</div>
-<div class="line"><a id="l00758" name="l00758"></a><span class="lineno">  758</span>            }</div>
+<div class="line"><a id="l00757" name="l00757"></a><span class="lineno">  757</span>                column_id = this-&gt;mpWriter-&gt;DefineVariable(var_name, <span class="stringliteral">&quot;unknown_units&quot;</span>);</div>
+<div class="foldopen" id="foldopen00758" data-start="{" data-end="}">
+<div class="line"><a id="l00758" name="l00758"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#a38022f3d0d93936f2f61fb731b8cfbd0">  758</a></span>            }</div>
 <div class="line"><a id="l00759" name="l00759"></a><span class="lineno">  759</span> </div>
 <div class="line"><a id="l00760" name="l00760"></a><span class="lineno">  760</span>            <span class="comment">// Store column id</span></div>
 <div class="line"><a id="l00761" name="l00761"></a><span class="lineno">  761</span>            mExtraVariablesId.push_back(column_id);</div>
@@ -918,16 +918,16 @@ $(document).ready(function(){initNavTree('AbstractCardiacProblem_8cpp_source.htm
 <div class="line"><a id="l00783" name="l00783"></a><span class="lineno">  783</span>        <a class="code hl_class" href="classDistributedVector.html">DistributedVector</a> distributed_var_data = this-&gt;mpMesh-&gt;GetDistributedVectorFactory()-&gt;CreateDistributedVector(variable_data);</div>
 <div class="line"><a id="l00784" name="l00784"></a><span class="lineno">  784</span> </div>
 <div class="line"><a id="l00785" name="l00785"></a><span class="lineno">  785</span>        <span class="comment">// Loop over the local nodes and gather the data</span></div>
-<div class="foldopen" id="foldopen00786" data-start="{" data-end="}">
-<div class="line"><a id="l00786" name="l00786"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#abe43e2bde626a25996486a79eb34090a">  786</a></span>        <span class="keywordflow">for</span> (<a class="code hl_class" href="classDistributedVector_1_1Iterator.html">DistributedVector::Iterator</a> index = distributed_var_data.<a class="code hl_function" href="classDistributedVector.html#a27a1d62e20606b29326cc55bf23e1c99">Begin</a>();</div>
-<div class="line"><a id="l00787" name="l00787"></a><span class="lineno">  787</span>             index != distributed_var_data.<a class="code hl_function" href="classDistributedVector.html#a5c3524b64b6536a36973dd41a1ccfdd5">End</a>();</div>
+<div class="line"><a id="l00786" name="l00786"></a><span class="lineno">  786</span>        <span class="keywordflow">for</span> (<a class="code hl_class" href="classDistributedVector_1_1Iterator.html">DistributedVector::Iterator</a> index = distributed_var_data.<a class="code hl_function" href="classDistributedVector.html#a27a1d62e20606b29326cc55bf23e1c99">Begin</a>();</div>
+<div class="foldopen" id="foldopen00787" data-start="{" data-end="}">
+<div class="line"><a id="l00787" name="l00787"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#abe43e2bde626a25996486a79eb34090a">  787</a></span>             index != distributed_var_data.<a class="code hl_function" href="classDistributedVector.html#a5c3524b64b6536a36973dd41a1ccfdd5">End</a>();</div>
 <div class="line"><a id="l00788" name="l00788"></a><span class="lineno">  788</span>             ++index)</div>
 <div class="line"><a id="l00789" name="l00789"></a><span class="lineno">  789</span>        {</div>
 <div class="line"><a id="l00790" name="l00790"></a><span class="lineno">  790</span>            <span class="comment">// If the region is in the bath</span></div>
 <div class="line"><a id="l00791" name="l00791"></a><span class="lineno">  791</span>            <span class="keywordflow">if</span> (<a class="code hl_function" href="classHeartRegionCode.html#aad3b24c50cea20f387e7bfeee6163560">HeartRegionCode::IsRegionBath</a>(this-&gt;mpMesh-&gt;GetNode(index.Global)-&gt;GetRegion()))</div>
-<div class="foldopen" id="foldopen00792" data-start="{" data-end="}">
-<div class="line"><a id="l00792" name="l00792"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#a56e4b6a099568c783755082832ce40f8">  792</a></span>            {</div>
-<div class="line"><a id="l00793" name="l00793"></a><span class="lineno">  793</span>                <span class="comment">// Then we just pad the output with zeros, user currently needs to find a nice</span></div>
+<div class="line"><a id="l00792" name="l00792"></a><span class="lineno">  792</span>            {</div>
+<div class="foldopen" id="foldopen00793" data-start="{" data-end="}">
+<div class="line"><a id="l00793" name="l00793"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#a56e4b6a099568c783755082832ce40f8">  793</a></span>                <span class="comment">// Then we just pad the output with zeros, user currently needs to find a nice</span></div>
 <div class="line"><a id="l00794" name="l00794"></a><span class="lineno">  794</span>                <span class="comment">// way to deal with this in processing and visualization.</span></div>
 <div class="line"><a id="l00795" name="l00795"></a><span class="lineno">  795</span>                distributed_var_data[index] = 0.0;</div>
 <div class="line"><a id="l00796" name="l00796"></a><span class="lineno">  796</span>            }</div>
@@ -950,7 +950,7 @@ $(document).ready(function(){initNavTree('AbstractCardiacProblem_8cpp_source.htm
 <div class="foldopen" id="foldopen00813" data-start="{" data-end="}">
 <div class="line"><a id="l00813" name="l00813"></a><span class="lineno"><a class="line" href="classAbstractCardiacProblem.html#a8acbf6952fb46a6e777f8d984d9db1c8">  813</a></span><span class="keywordtype">bool</span> <a class="code hl_function" href="classAbstractCardiacProblem.html#a8acbf6952fb46a6e777f8d984d9db1c8">AbstractCardiacProblem&lt;ELEMENT_DIM, SPACE_DIM, PROBLEM_DIM&gt;::InitialiseWriter</a>()</div>
 <div class="line"><a id="l00814" name="l00814"></a><span class="lineno">  814</span>{</div>
-<div class="line"><a id="l00815" name="l00815"></a><span class="lineno">  815</span>    <span class="keywordtype">bool</span> extend_file = (mSolution != NULL);</div>
+<div class="line"><a id="l00815" name="l00815"></a><span class="lineno">  815</span>    <span class="keywordtype">bool</span> extend_file = (mSolution != <span class="keyword">nullptr</span>);</div>
 <div class="line"><a id="l00816" name="l00816"></a><span class="lineno">  816</span> </div>
 <div class="line"><a id="l00817" name="l00817"></a><span class="lineno">  817</span>    <span class="comment">// I think this is impossible to trip; certainly it&#39;s very difficult!</span></div>
 <div class="line"><a id="l00818" name="l00818"></a><span class="lineno">  818</span>    assert(!mpWriter);</div>
@@ -1139,6 +1139,7 @@ $(document).ready(function(){initNavTree('AbstractCardiacProblem_8cpp_source.htm
 <div class="ttc" id="aclassAbstractCardiacProblem_html_a084734adbdecbbc58e6379fe1ba4b5ef"><div class="ttname"><a href="classAbstractCardiacProblem.html#a084734adbdecbbc58e6379fe1ba4b5ef">AbstractCardiacProblem::CreateInitialCondition</a></div><div class="ttdeci">virtual Vec CreateInitialCondition()</div><div class="ttdef"><b>Definition</b> <a href="AbstractCardiacProblem_8cpp_source.html#l00264">AbstractCardiacProblem.cpp:264</a></div></div>
 <div class="ttc" id="aclassAbstractCardiacProblem_html_a1674696ef3daf02d559a70e2d6fe27b4"><div class="ttname"><a href="classAbstractCardiacProblem.html#a1674696ef3daf02d559a70e2d6fe27b4">AbstractCardiacProblem::AbstractCardiacProblem</a></div><div class="ttdeci">AbstractCardiacProblem()</div><div class="ttdef"><b>Definition</b> <a href="AbstractCardiacProblem_8cpp_source.html#l00078">AbstractCardiacProblem.cpp:78</a></div></div>
 <div class="ttc" id="aclassAbstractCardiacProblem_html_a3386720a102c8b219111e9ef807189a3"><div class="ttname"><a href="classAbstractCardiacProblem.html#a3386720a102c8b219111e9ef807189a3">AbstractCardiacProblem::~AbstractCardiacProblem</a></div><div class="ttdeci">virtual ~AbstractCardiacProblem()</div><div class="ttdef"><b>Definition</b> <a href="AbstractCardiacProblem_8cpp_source.html#l00102">AbstractCardiacProblem.cpp:102</a></div></div>
+<div class="ttc" id="aclassAbstractCardiacProblem_html_a38022f3d0d93936f2f61fb731b8cfbd0"><div class="ttname"><a href="classAbstractCardiacProblem.html#a38022f3d0d93936f2f61fb731b8cfbd0">AbstractCardiacProblem::SetUseTimeAdaptivityController</a></div><div class="ttdeci">void SetUseTimeAdaptivityController(bool useAdaptivity, AbstractTimeAdaptivityController *pController=nullptr)</div><div class="ttdef"><b>Definition</b> <a href="AbstractCardiacProblem_8cpp_source.html#l00354">AbstractCardiacProblem.cpp:354</a></div></div>
 <div class="ttc" id="aclassAbstractCardiacProblem_html_a53367e2dc15b8314e70e0d53cb593b94"><div class="ttname"><a href="classAbstractCardiacProblem.html#a53367e2dc15b8314e70e0d53cb593b94">AbstractCardiacProblem::SetWriteInfo</a></div><div class="ttdeci">void SetWriteInfo(bool writeInfo=true)</div><div class="ttdef"><b>Definition</b> <a href="AbstractCardiacProblem_8cpp_source.html#l00313">AbstractCardiacProblem.cpp:313</a></div></div>
 <div class="ttc" id="aclassAbstractCardiacProblem_html_a56e4b6a099568c783755082832ce40f8"><div class="ttname"><a href="classAbstractCardiacProblem.html#a56e4b6a099568c783755082832ce40f8">AbstractCardiacProblem::SetElectrodes</a></div><div class="ttdeci">virtual void SetElectrodes()</div><div class="ttdef"><b>Definition</b> <a href="AbstractCardiacProblem_8cpp_source.html#l00926">AbstractCardiacProblem.cpp:926</a></div></div>
 <div class="ttc" id="aclassAbstractCardiacProblem_html_a65e07485be337ec452dad5737ba0f807"><div class="ttname"><a href="classAbstractCardiacProblem.html#a65e07485be337ec452dad5737ba0f807">AbstractCardiacProblem::CreateMeshFromHeartConfig</a></div><div class="ttdeci">virtual void CreateMeshFromHeartConfig()</div><div class="ttdef"><b>Definition</b> <a href="AbstractCardiacProblem_8cpp_source.html#l00216">AbstractCardiacProblem.cpp:216</a></div></div>
@@ -1150,7 +1151,6 @@ $(document).ready(function(){initNavTree('AbstractCardiacProblem_8cpp_source.htm
 <div class="ttc" id="aclassAbstractCardiacProblem_html_a85d2cb323a1f678b2ac373b9d85c1090"><div class="ttname"><a href="classAbstractCardiacProblem.html#a85d2cb323a1f678b2ac373b9d85c1090">AbstractCardiacProblem::GetDataReader</a></div><div class="ttdeci">Hdf5DataReader GetDataReader()</div><div class="ttdef"><b>Definition</b> <a href="AbstractCardiacProblem_8cpp_source.html#l00910">AbstractCardiacProblem.cpp:910</a></div></div>
 <div class="ttc" id="aclassAbstractCardiacProblem_html_a8acbf6952fb46a6e777f8d984d9db1c8"><div class="ttname"><a href="classAbstractCardiacProblem.html#a8acbf6952fb46a6e777f8d984d9db1c8">AbstractCardiacProblem::InitialiseWriter</a></div><div class="ttdeci">bool InitialiseWriter()</div><div class="ttdef"><b>Definition</b> <a href="AbstractCardiacProblem_8cpp_source.html#l00813">AbstractCardiacProblem.cpp:813</a></div></div>
 <div class="ttc" id="aclassAbstractCardiacProblem_html_a8e1ec8e3eac414052e098ff395e5f154"><div class="ttname"><a href="classAbstractCardiacProblem.html#a8e1ec8e3eac414052e098ff395e5f154">AbstractCardiacProblem::GetCurrentTime</a></div><div class="ttdeci">double GetCurrentTime()</div><div class="ttdef"><b>Definition</b> <a href="AbstractCardiacProblem_8cpp_source.html#l00331">AbstractCardiacProblem.cpp:331</a></div></div>
-<div class="ttc" id="aclassAbstractCardiacProblem_html_a9072928a689e540e66085911b1c3d393"><div class="ttname"><a href="classAbstractCardiacProblem.html#a9072928a689e540e66085911b1c3d393">AbstractCardiacProblem::SetUseTimeAdaptivityController</a></div><div class="ttdeci">void SetUseTimeAdaptivityController(bool useAdaptivity, AbstractTimeAdaptivityController *pController=NULL)</div><div class="ttdef"><b>Definition</b> <a href="AbstractCardiacProblem_8cpp_source.html#l00354">AbstractCardiacProblem.cpp:354</a></div></div>
 <div class="ttc" id="aclassAbstractCardiacProblem_html_a919b32f62b690850ff31ec7c66927f90"><div class="ttname"><a href="classAbstractCardiacProblem.html#a919b32f62b690850ff31ec7c66927f90">AbstractCardiacProblem::SetMesh</a></div><div class="ttdeci">void SetMesh(AbstractTetrahedralMesh&lt; ELEMENT_DIM, SPACE_DIM &gt; *pMesh)</div><div class="ttdef"><b>Definition</b> <a href="AbstractCardiacProblem_8cpp_source.html#l00294">AbstractCardiacProblem.cpp:294</a></div></div>
 <div class="ttc" id="aclassAbstractCardiacProblem_html_a91b88ce3653b6a6a6d8168c07a02b3bb"><div class="ttname"><a href="classAbstractCardiacProblem.html#a91b88ce3653b6a6a6d8168c07a02b3bb">AbstractCardiacProblem::rGetMesh</a></div><div class="ttdeci">AbstractTetrahedralMesh&lt; ELEMENT_DIM, SPACE_DIM &gt; &amp; rGetMesh()</div><div class="ttdef"><b>Definition</b> <a href="AbstractCardiacProblem_8cpp_source.html#l00337">AbstractCardiacProblem.cpp:337</a></div></div>
 <div class="ttc" id="aclassAbstractCardiacProblem_html_aa032bb49d9190f81d030d1590d57b3d4"><div class="ttname"><a href="classAbstractCardiacProblem.html#aa032bb49d9190f81d030d1590d57b3d4">AbstractCardiacProblem::CloseFilesAndPostProcess</a></div><div class="ttdeci">void CloseFilesAndPostProcess()</div><div class="ttdef"><b>Definition</b> <a href="AbstractCardiacProblem_8cpp_source.html#l00586">AbstractCardiacProblem.cpp:586</a></div></div>
@@ -1158,8 +1158,8 @@ $(document).ready(function(){initNavTree('AbstractCardiacProblem_8cpp_source.htm
 <div class="ttc" id="aclassAbstractCardiacProblem_html_aaf90573108d2aced72c88c3fbcad9c8d"><div class="ttname"><a href="classAbstractCardiacProblem.html#aaf90573108d2aced72c88c3fbcad9c8d">AbstractCardiacProblem::PrintOutput</a></div><div class="ttdeci">void PrintOutput(bool rPrintOutput)</div><div class="ttdef"><b>Definition</b> <a href="AbstractCardiacProblem_8cpp_source.html#l00307">AbstractCardiacProblem.cpp:307</a></div></div>
 <div class="ttc" id="aclassAbstractCardiacProblem_html_abe43e2bde626a25996486a79eb34090a"><div class="ttname"><a href="classAbstractCardiacProblem.html#abe43e2bde626a25996486a79eb34090a">AbstractCardiacProblem::GetHasBath</a></div><div class="ttdeci">virtual bool GetHasBath()</div><div class="ttdef"><b>Definition</b> <a href="AbstractCardiacProblem_8cpp_source.html#l00920">AbstractCardiacProblem.cpp:920</a></div></div>
 <div class="ttc" id="aclassAbstractCardiacProblem_html_ac61b983708b2b2d80ab6ca18a9449db1"><div class="ttname"><a href="classAbstractCardiacProblem.html#ac61b983708b2b2d80ab6ca18a9449db1">AbstractCardiacProblem::SetBoundaryConditionsContainer</a></div><div class="ttdeci">void SetBoundaryConditionsContainer(BccType pBcc)</div><div class="ttdef"><b>Definition</b> <a href="AbstractCardiacProblem_8cpp_source.html#l00222">AbstractCardiacProblem.cpp:222</a></div></div>
-<div class="ttc" id="aclassAbstractCardiacProblem_html_acd10ce91c54884d64ffb243081f5c8d4"><div class="ttname"><a href="classAbstractCardiacProblem.html#acd10ce91c54884d64ffb243081f5c8d4">AbstractCardiacProblem::mpCellFactory</a></div><div class="ttdeci">AbstractCardiacCellFactory&lt; ELEMENT_DIM, SPACE_DIM &gt; * mpCellFactory</div><div class="ttdef"><b>Definition</b> <a href="AbstractCardiacProblem_8hpp_source.html#l00418">AbstractCardiacProblem.hpp:418</a></div></div>
-<div class="ttc" id="aclassAbstractCardiacProblem_html_ad6e76787021444a3c07eb584b9ca6b6c"><div class="ttname"><a href="classAbstractCardiacProblem.html#ad6e76787021444a3c07eb584b9ca6b6c">AbstractCardiacProblem::mNodesToOutput</a></div><div class="ttdeci">std::vector&lt; unsigned &gt; mNodesToOutput</div><div class="ttdef"><b>Definition</b> <a href="AbstractCardiacProblem_8hpp_source.html#l00397">AbstractCardiacProblem.hpp:397</a></div></div>
+<div class="ttc" id="aclassAbstractCardiacProblem_html_acd10ce91c54884d64ffb243081f5c8d4"><div class="ttname"><a href="classAbstractCardiacProblem.html#acd10ce91c54884d64ffb243081f5c8d4">AbstractCardiacProblem::mpCellFactory</a></div><div class="ttdeci">AbstractCardiacCellFactory&lt; ELEMENT_DIM, SPACE_DIM &gt; * mpCellFactory</div><div class="ttdef"><b>Definition</b> <a href="AbstractCardiacProblem_8hpp_source.html#l00419">AbstractCardiacProblem.hpp:419</a></div></div>
+<div class="ttc" id="aclassAbstractCardiacProblem_html_ad6e76787021444a3c07eb584b9ca6b6c"><div class="ttname"><a href="classAbstractCardiacProblem.html#ad6e76787021444a3c07eb584b9ca6b6c">AbstractCardiacProblem::mNodesToOutput</a></div><div class="ttdeci">std::vector&lt; unsigned &gt; mNodesToOutput</div><div class="ttdef"><b>Definition</b> <a href="AbstractCardiacProblem_8hpp_source.html#l00398">AbstractCardiacProblem.hpp:398</a></div></div>
 <div class="ttc" id="aclassAbstractCardiacProblem_html_ade13f4639214f4aea5c338f0bc959ca4"><div class="ttname"><a href="classAbstractCardiacProblem.html#ade13f4639214f4aea5c338f0bc959ca4">AbstractCardiacProblem::GetTissue</a></div><div class="ttdeci">AbstractCardiacTissue&lt; ELEMENT_DIM, SPACE_DIM &gt; * GetTissue()</div><div class="ttdef"><b>Definition</b> <a href="AbstractCardiacProblem_8cpp_source.html#l00344">AbstractCardiacProblem.cpp:344</a></div></div>
 <div class="ttc" id="aclassAbstractCardiacProblem_html_ae15aee29bd13c74ed89662ebc4321ae5"><div class="ttname"><a href="classAbstractCardiacProblem.html#ae15aee29bd13c74ed89662ebc4321ae5">AbstractCardiacProblem::SetUseHdf5DataWriterCache</a></div><div class="ttdeci">void SetUseHdf5DataWriterCache(bool useCache=true)</div><div class="ttdef"><b>Definition</b> <a href="AbstractCardiacProblem_8cpp_source.html#l00892">AbstractCardiacProblem.cpp:892</a></div></div>
 <div class="ttc" id="aclassAbstractCardiacProblem_html_ae41f6ee3c98d8de7298488e195a69523"><div class="ttname"><a href="classAbstractCardiacProblem.html#ae41f6ee3c98d8de7298488e195a69523">AbstractCardiacProblem::Initialise</a></div><div class="ttdeci">void Initialise()</div><div class="ttdef"><b>Definition</b> <a href="AbstractCardiacProblem_8cpp_source.html#l00117">AbstractCardiacProblem.cpp:117</a></div></div>

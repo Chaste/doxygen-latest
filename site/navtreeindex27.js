@@ -242,12 +242,12 @@ var NAVTREEINDEX27 =
 "classHeartConfig.html#a0583522bc60f5a205da64e0ee2a6b9e2":[1,0,388,51],
 "classHeartConfig.html#a05a43dba4479aecdba22e537105934ce":[1,0,388,3],
 "classHeartConfig.html#a05d8e1e57790328c662d230186135565":[1,0,388,48],
-"classHeartConfig.html#a068245b955a8ea88bcdfd793ec3327b0":[1,0,388,0],
 "classHeartConfig.html#a09443de60ace31894f2d3f6e6cfb8050":[1,0,388,103],
 "classHeartConfig.html#a0bb5eed0f7c8fe023ae423e60fdf70b8":[1,0,388,47],
 "classHeartConfig.html#a0d1a94db0e34ed8795d59ac46944fe17":[1,0,388,166],
 "classHeartConfig.html#a0e141c92e1f34c89d3f397027fcbaf4f":[1,0,388,134],
 "classHeartConfig.html#a0e77e4b547c919484fa1aaa622a87e2e":[1,0,388,69],
 "classHeartConfig.html#a10257ae31f93d346a60f5cd5961e99fc":[1,0,388,160],
-"classHeartConfig.html#a1114f2fa865659f7db8045196ab0a85f":[1,0,388,90]
+"classHeartConfig.html#a1114f2fa865659f7db8045196ab0a85f":[1,0,388,90],
+"classHeartConfig.html#a112431be958325705878c7d2fd26d4a2":[1,0,388,50]
 };

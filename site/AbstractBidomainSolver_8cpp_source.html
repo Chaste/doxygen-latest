@@ -23,7 +23,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="chaste-logo-60x60.jpg"/></td>
   <td id="projectalign">
-   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::09699d852e9758cb28881be1297ba7df964d3f2f</span>
+   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::1d651ff36ffffd331f400979132398cfce8b5856</span>
    </div>
   </td>
  </tr>
@@ -114,7 +114,7 @@ $(document).ready(function(){initNavTree('AbstractBidomainSolver_8cpp_source.htm
 <div class="line"><a id="l00043" name="l00043"></a><span class="lineno"><a class="line" href="classAbstractBidomainSolver.html#a1e7706fc4a50566ee314066451597818">   43</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classAbstractBidomainSolver.html#a1e7706fc4a50566ee314066451597818">AbstractBidomainSolver&lt;ELEMENT_DIM,SPACE_DIM&gt;::InitialiseForSolve</a>(<a class="code hl_class" href="classVec.html">Vec</a> initialSolution)</div>
 <div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>{</div>
 <div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>    <span class="comment">// The base class method that calls this function will only call it with a null linear system</span></div>
-<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>    assert(this-&gt;mpLinearSystem == NULL);</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>    assert(this-&gt;mpLinearSystem == <span class="keyword">nullptr</span>);</div>
 <div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span> </div>
 <div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>    <span class="comment">// linear system created here</span></div>
 <div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    <a class="code hl_function" href="classAbstractLinearPdeSolver.html#a15f4b6c679a9d3981f43e4bc18f54f22">AbstractDynamicLinearPdeSolver&lt;ELEMENT_DIM, SPACE_DIM, 2&gt;::InitialiseForSolve</a>(initialSolution);</div>
@@ -331,8 +331,8 @@ $(document).ready(function(){initNavTree('AbstractBidomainSolver_8cpp_source.htm
 <div class="line"><a id="l00241" name="l00241"></a><span class="lineno">  241</span>      mpBidomainTissue(pTissue),</div>
 <div class="line"><a id="l00242" name="l00242"></a><span class="lineno">  242</span>      mpBoundaryConditions(pBoundaryConditions)</div>
 <div class="line"><a id="l00243" name="l00243"></a><span class="lineno">  243</span>{</div>
-<div class="line"><a id="l00244" name="l00244"></a><span class="lineno">  244</span>    assert(pTissue != NULL);</div>
-<div class="line"><a id="l00245" name="l00245"></a><span class="lineno">  245</span>    assert(pBoundaryConditions != NULL);</div>
+<div class="line"><a id="l00244" name="l00244"></a><span class="lineno">  244</span>    assert(pTissue != <span class="keyword">nullptr</span>);</div>
+<div class="line"><a id="l00245" name="l00245"></a><span class="lineno">  245</span>    assert(pBoundaryConditions != <span class="keyword">nullptr</span>);</div>
 <div class="line"><a id="l00246" name="l00246"></a><span class="lineno">  246</span> </div>
 <div class="line"><a id="l00247" name="l00247"></a><span class="lineno">  247</span>    <a class="code hl_variable" href="classAbstractBidomainSolver.html#a3de6d2b2cf9b7178efb864f012bd1444">mNullSpaceCreated</a> = <span class="keyword">false</span>;</div>
 <div class="line"><a id="l00248" name="l00248"></a><span class="lineno">  248</span> </div>

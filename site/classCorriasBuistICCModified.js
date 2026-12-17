@@ -4,7 +4,7 @@ var classCorriasBuistICCModified =
     [ "~CorriasBuistICCModified", "classCorriasBuistICCModified.html#ad315e8f19b9a0eec88e7b4162ee44473", null ],
     [ "EvaluateYDerivatives", "classCorriasBuistICCModified.html#af63ca20c4ee115d864ee4f4e53b5b9a3", null ],
     [ "GetCarbonMonoxideScaleFactor", "classCorriasBuistICCModified.html#a191fcd55851daf052df0685819fa0428", null ],
-    [ "GetIIonic", "classCorriasBuistICCModified.html#a77e5aa7bb89609af76a94bc4d1ec51f5", null ],
+    [ "GetIIonic", "classCorriasBuistICCModified.html#a6dc7e7c1b3c8ee926eebf0a7300d8a9d", null ],
     [ "serialize", "classCorriasBuistICCModified.html#ad9cba2cb7db0f3c2e7c23c8f54feff2c", null ],
     [ "SetCarbonMonoxideScaleFactor", "classCorriasBuistICCModified.html#a5d3c871169f226838b1aae310d296eaf", null ],
     [ "SetFractionOfVDDRInPU", "classCorriasBuistICCModified.html#acfcd0b3d2be3d9bfa1666f3a16fb3053", null ],

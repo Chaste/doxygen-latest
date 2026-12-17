@@ -1,6 +1,6 @@
 var classAbstractCardiacProblem =
 [
-    [ "BccType", "classAbstractCardiacProblem.html#a9dda204193f7aa5e965c01298930c125", null ],
+    [ "BccType", "classAbstractCardiacProblem.html#a6ae1d82c28142875d1d87dfa05f949dd", null ],
     [ "AbstractCardiacProblem", "classAbstractCardiacProblem.html#ab9331d47f2dbdcb6c9942d1a4d37ea64", null ],
     [ "AbstractCardiacProblem", "classAbstractCardiacProblem.html#a1674696ef3daf02d559a70e2d6fe27b4", null ],
     [ "~AbstractCardiacProblem", "classAbstractCardiacProblem.html#a3386720a102c8b219111e9ef807189a3", null ],
@@ -38,7 +38,7 @@ var classAbstractCardiacProblem =
     [ "SetOutputNodes", "classAbstractCardiacProblem.html#a6b27909fe54c0e2478d70c95fc6e32a9", null ],
     [ "SetUpAdditionalStoppingTimes", "classAbstractCardiacProblem.html#a9055c5255b87198ec1ea51135a50bf23", null ],
     [ "SetUseHdf5DataWriterCache", "classAbstractCardiacProblem.html#ae15aee29bd13c74ed89662ebc4321ae5", null ],
-    [ "SetUseTimeAdaptivityController", "classAbstractCardiacProblem.html#a9072928a689e540e66085911b1c3d393", null ],
+    [ "SetUseTimeAdaptivityController", "classAbstractCardiacProblem.html#a38022f3d0d93936f2f61fb731b8cfbd0", null ],
     [ "SetWriteInfo", "classAbstractCardiacProblem.html#a53367e2dc15b8314e70e0d53cb593b94", null ],
     [ "Solve", "classAbstractCardiacProblem.html#a7a72dc8f2ed3834792e92675130f7952", null ],
     [ "WriteExtraVariablesOneStep", "classAbstractCardiacProblem.html#af646113f434c87dbee6cef4eb82d87a8", null ],

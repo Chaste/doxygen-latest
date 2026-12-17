@@ -23,7 +23,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="chaste-logo-60x60.jpg"/></td>
   <td id="projectalign">
-   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::09699d852e9758cb28881be1297ba7df964d3f2f</span>
+   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::1d651ff36ffffd331f400979132398cfce8b5856</span>
    </div>
   </td>
  </tr>
@@ -1135,19 +1135,19 @@ $(document).ready(function(){initNavTree('VertexBasedCellPopulation_8cpp_source.
 <div class="line"><a id="l00989" name="l00989"></a><span class="lineno">  989</span>         edge_iter != tetrahedral_edges.end();</div>
 <div class="line"><a id="l00990" name="l00990"></a><span class="lineno">  990</span>         ++edge_iter)</div>
 <div class="line"><a id="l00991" name="l00991"></a><span class="lineno">  991</span>    {</div>
-<div class="line"><a id="l00992" name="l00992"></a><span class="lineno">  992</span>        std::pair&lt;unsigned, unsigned&gt; this_edge = *edge_iter;</div>
+<div class="line"><a id="l00992" name="l00992"></a><span class="lineno">  992</span>        <span class="keyword">auto</span> [node_first, node_second] = *edge_iter;</div>
 <div class="line"><a id="l00993" name="l00993"></a><span class="lineno">  993</span> </div>
 <div class="line"><a id="l00994" name="l00994"></a><span class="lineno">  994</span>        <span class="comment">// To be a boundary edge both nodes need to be boundary nodes.</span></div>
 <div class="line"><a id="l00995" name="l00995"></a><span class="lineno">  995</span>        <span class="keywordtype">bool</span> is_boundary_edge = <span class="keyword">false</span>;</div>
-<div class="line"><a id="l00996" name="l00996"></a><span class="lineno">  996</span>        <span class="keywordflow">if</span> (this_edge.first  &lt; mpMutableVertexMesh-&gt;GetNumNodes() &amp;&amp;</div>
-<div class="line"><a id="l00997" name="l00997"></a><span class="lineno">  997</span>            this_edge.second  &lt; mpMutableVertexMesh-&gt;GetNumNodes())</div>
+<div class="line"><a id="l00996" name="l00996"></a><span class="lineno">  996</span>        <span class="keywordflow">if</span> (node_first  &lt; mpMutableVertexMesh-&gt;GetNumNodes() &amp;&amp;</div>
+<div class="line"><a id="l00997" name="l00997"></a><span class="lineno">  997</span>            node_second  &lt; mpMutableVertexMesh-&gt;GetNumNodes())</div>
 <div class="line"><a id="l00998" name="l00998"></a><span class="lineno">  998</span>        {</div>
-<div class="line"><a id="l00999" name="l00999"></a><span class="lineno">  999</span>            is_boundary_edge = (mpMutableVertexMesh-&gt;GetNode(this_edge.first)-&gt;IsBoundaryNode() &amp;&amp;</div>
-<div class="line"><a id="l01000" name="l01000"></a><span class="lineno"> 1000</span>                                mpMutableVertexMesh-&gt;GetNode(this_edge.second)-&gt;IsBoundaryNode() );</div>
+<div class="line"><a id="l00999" name="l00999"></a><span class="lineno">  999</span>            is_boundary_edge = (mpMutableVertexMesh-&gt;GetNode(node_first)-&gt;IsBoundaryNode() &amp;&amp;</div>
+<div class="line"><a id="l01000" name="l01000"></a><span class="lineno"> 1000</span>                                mpMutableVertexMesh-&gt;GetNode(node_second)-&gt;IsBoundaryNode() );</div>
 <div class="line"><a id="l01001" name="l01001"></a><span class="lineno"> 1001</span>        }</div>
 <div class="line"><a id="l01002" name="l01002"></a><span class="lineno"> 1002</span>        <span class="keywordtype">unsigned</span> is_boundary_edge_unsigned = is_boundary_edge ? 1 : 0;</div>
 <div class="line"><a id="l01003" name="l01003"></a><span class="lineno"> 1003</span> </div>
-<div class="line"><a id="l01004" name="l01004"></a><span class="lineno"> 1004</span>        (*p_edge_file) &lt;&lt; edge_index++ &lt;&lt; <span class="stringliteral">&quot;\t&quot;</span> &lt;&lt; this_edge.first &lt;&lt; <span class="stringliteral">&quot;\t&quot;</span> &lt;&lt; this_edge.second &lt;&lt; <span class="stringliteral">&quot;\t&quot;</span> &lt;&lt; is_boundary_edge_unsigned &lt;&lt; std::endl;</div>
+<div class="line"><a id="l01004" name="l01004"></a><span class="lineno"> 1004</span>        (*p_edge_file) &lt;&lt; edge_index++ &lt;&lt; <span class="stringliteral">&quot;\t&quot;</span> &lt;&lt; node_first &lt;&lt; <span class="stringliteral">&quot;\t&quot;</span> &lt;&lt; node_second &lt;&lt; <span class="stringliteral">&quot;\t&quot;</span> &lt;&lt; is_boundary_edge_unsigned &lt;&lt; std::endl;</div>
 <div class="line"><a id="l01005" name="l01005"></a><span class="lineno"> 1005</span>    }</div>
 <div class="line"><a id="l01006" name="l01006"></a><span class="lineno"> 1006</span>    p_edge_file-&gt;close();</div>
 <div class="line"><a id="l01007" name="l01007"></a><span class="lineno"> 1007</span> </div>

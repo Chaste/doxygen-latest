@@ -23,7 +23,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="chaste-logo-60x60.jpg"/></td>
   <td id="projectalign">
-   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::09699d852e9758cb28881be1297ba7df964d3f2f</span>
+   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::1d651ff36ffffd331f400979132398cfce8b5856</span>
    </div>
   </td>
  </tr>
@@ -317,23 +317,23 @@ $(document).ready(function(){initNavTree('CardiacElectroMechanicsProblem_8cpp_so
 <div class="line"><a id="l00262" name="l00262"></a><span class="lineno">  262</span>            <a class="code hl_class" href="classElectroMechanicsProblemDefinition.html">ElectroMechanicsProblemDefinition&lt;DIM&gt;</a>* pProblemDefinition,</div>
 <div class="line"><a id="l00263" name="l00263"></a><span class="lineno">  263</span>            std::string outputDirectory)</div>
 <div class="line"><a id="l00264" name="l00264"></a><span class="lineno">  264</span>      : mCompressibilityType(compressibilityType),</div>
-<div class="line"><a id="l00265" name="l00265"></a><span class="lineno">  265</span>        mpCardiacMechSolver(NULL),</div>
-<div class="line"><a id="l00266" name="l00266"></a><span class="lineno">  266</span>        mpMechanicsSolver(NULL),</div>
+<div class="line"><a id="l00265" name="l00265"></a><span class="lineno">  265</span>        mpCardiacMechSolver(nullptr),</div>
+<div class="line"><a id="l00266" name="l00266"></a><span class="lineno">  266</span>        mpMechanicsSolver(nullptr),</div>
 <div class="line"><a id="l00267" name="l00267"></a><span class="lineno">  267</span>        mpElectricsMesh(pElectricsMesh),</div>
 <div class="line"><a id="l00268" name="l00268"></a><span class="lineno">  268</span>        mpMechanicsMesh(pMechanicsMesh),</div>
 <div class="line"><a id="l00269" name="l00269"></a><span class="lineno">  269</span>        mpProblemDefinition(pProblemDefinition),</div>
 <div class="line"><a id="l00270" name="l00270"></a><span class="lineno">  270</span>        mHasBath(false),</div>
-<div class="line"><a id="l00271" name="l00271"></a><span class="lineno">  271</span>        mpMeshPair(NULL),</div>
+<div class="line"><a id="l00271" name="l00271"></a><span class="lineno">  271</span>        mpMeshPair(nullptr),</div>
 <div class="line"><a id="l00272" name="l00272"></a><span class="lineno">  272</span>        mNoElectricsOutput(false),</div>
 <div class="line"><a id="l00273" name="l00273"></a><span class="lineno">  273</span>        mIsWatchedLocation(false),</div>
 <div class="line"><a id="l00274" name="l00274"></a><span class="lineno">  274</span>        mWatchedElectricsNodeIndex(<a class="code hl_variable" href="Exception_8hpp.html#af2b42ae36ede1d9c8f7c20de69d07106">UNSIGNED_UNSET</a>),</div>
 <div class="line"><a id="l00275" name="l00275"></a><span class="lineno">  275</span>        mWatchedMechanicsNodeIndex(<a class="code hl_variable" href="Exception_8hpp.html#af2b42ae36ede1d9c8f7c20de69d07106">UNSIGNED_UNSET</a>),</div>
 <div class="line"><a id="l00276" name="l00276"></a><span class="lineno">  276</span>        mNumTimestepsToOutputDeformationGradientsAndStress(<a class="code hl_variable" href="Exception_8hpp.html#af2b42ae36ede1d9c8f7c20de69d07106">UNSIGNED_UNSET</a>),</div>
-<div class="line"><a id="l00277" name="l00277"></a><span class="lineno">  277</span>        mpCardiacVtkWriter(NULL)</div>
+<div class="line"><a id="l00277" name="l00277"></a><span class="lineno">  277</span>        mpCardiacVtkWriter(nullptr)</div>
 <div class="line"><a id="l00278" name="l00278"></a><span class="lineno">  278</span>{</div>
 <div class="line"><a id="l00279" name="l00279"></a><span class="lineno">  279</span>    <span class="comment">// Do some initial set up...</span></div>
 <div class="line"><a id="l00280" name="l00280"></a><span class="lineno">  280</span>    <span class="comment">// However, NOTE, we don&#39;t use either the passed in meshes or the problem_definition.</span></div>
-<div class="line"><a id="l00281" name="l00281"></a><span class="lineno">  281</span>    <span class="comment">// These pointers are allowed to be NULL, in case a child constructor wants to set</span></div>
+<div class="line"><a id="l00281" name="l00281"></a><span class="lineno">  281</span>    <span class="comment">// These pointers are allowed to be nullptr, in case a child constructor wants to set</span></div>
 <div class="line"><a id="l00282" name="l00282"></a><span class="lineno">  282</span>    <span class="comment">// them up (eg CardiacElectroMechProbRegularGeom).</span></div>
 <div class="line"><a id="l00283" name="l00283"></a><span class="lineno">  283</span>    <span class="comment">// The meshes and problem_defn are used for the first time in Initialise().</span></div>
 <div class="line"><a id="l00284" name="l00284"></a><span class="lineno">  284</span> </div>
@@ -353,7 +353,7 @@ $(document).ready(function(){initNavTree('CardiacElectroMechanicsProblem_8cpp_so
 <div class="line"><a id="l00298" name="l00298"></a><span class="lineno">  298</span>    <span class="comment">// Create the monodomain problem.</span></div>
 <div class="line"><a id="l00299" name="l00299"></a><span class="lineno">  299</span>    <span class="comment">// **NOTE** WE ONLY USE THIS TO: set up the cells, get an initial condition</span></div>
 <div class="line"><a id="l00300" name="l00300"></a><span class="lineno">  300</span>    <span class="comment">// (voltage) vector, and get a solver. We won&#39;t ever call Solve on the cardiac problem class</span></div>
-<div class="line"><a id="l00301" name="l00301"></a><span class="lineno">  301</span>    assert(pCellFactory != NULL);</div>
+<div class="line"><a id="l00301" name="l00301"></a><span class="lineno">  301</span>    assert(pCellFactory != <span class="keyword">nullptr</span>);</div>
 <div class="line"><a id="l00302" name="l00302"></a><span class="lineno">  302</span>    <a class="code hl_variable" href="classCardiacElectroMechanicsProblem.html#af3b5edfa3478fea7127c1f7cec772f42">mpElectricsProblem</a> = <a class="code hl_function" href="classCreateElectricsProblem.html#a79054f6491cf322ce487dfbc5e7e3dc6">CreateElectricsProblem&lt;DIM,ELEC_PROB_DIM&gt;::Create</a>(electricsProblemType, pCellFactory);</div>
 <div class="line"><a id="l00303" name="l00303"></a><span class="lineno">  303</span> </div>
 <div class="line"><a id="l00304" name="l00304"></a><span class="lineno">  304</span>    <span class="keywordflow">if</span> (electricsProblemType == BIDOMAIN_WITH_BATH)</div>
@@ -405,10 +405,10 @@ $(document).ready(function(){initNavTree('CardiacElectroMechanicsProblem_8cpp_so
 <div class="foldopen" id="foldopen00347" data-start="{" data-end="}">
 <div class="line"><a id="l00347" name="l00347"></a><span class="lineno"><a class="line" href="classCardiacElectroMechanicsProblem.html#a36f370f8e03572c6780e9c8d0b204bae">  347</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classCardiacElectroMechanicsProblem.html#a36f370f8e03572c6780e9c8d0b204bae">CardiacElectroMechanicsProblem&lt;DIM,ELEC_PROB_DIM&gt;::Initialise</a>()</div>
 <div class="line"><a id="l00348" name="l00348"></a><span class="lineno">  348</span>{</div>
-<div class="line"><a id="l00349" name="l00349"></a><span class="lineno">  349</span>    assert(mpElectricsMesh!=NULL);</div>
-<div class="line"><a id="l00350" name="l00350"></a><span class="lineno">  350</span>    assert(mpMechanicsMesh!=NULL);</div>
-<div class="line"><a id="l00351" name="l00351"></a><span class="lineno">  351</span>    assert(mpProblemDefinition!=NULL);</div>
-<div class="line"><a id="l00352" name="l00352"></a><span class="lineno">  352</span>    assert(mpCardiacMechSolver==NULL);</div>
+<div class="line"><a id="l00349" name="l00349"></a><span class="lineno">  349</span>    assert(mpElectricsMesh!=<span class="keyword">nullptr</span>);</div>
+<div class="line"><a id="l00350" name="l00350"></a><span class="lineno">  350</span>    assert(mpMechanicsMesh!=<span class="keyword">nullptr</span>);</div>
+<div class="line"><a id="l00351" name="l00351"></a><span class="lineno">  351</span>    assert(mpProblemDefinition!=<span class="keyword">nullptr</span>);</div>
+<div class="line"><a id="l00352" name="l00352"></a><span class="lineno">  352</span>    assert(mpCardiacMechSolver==<span class="keyword">nullptr</span>);</div>
 <div class="line"><a id="l00353" name="l00353"></a><span class="lineno">  353</span> </div>
 <div class="line"><a id="l00356" name="l00356"></a><span class="lineno">  356</span>    mNumElecTimestepsPerMechTimestep = (<a class="code hl_class" href="classunsigned.html">unsigned</a>) floor((mpProblemDefinition-&gt;GetMechanicsSolveTimestep()/<a class="code hl_function" href="classHeartConfig.html#af8ab048189a76d46bbec0ff541449b89">HeartConfig::Instance</a>()-&gt;<a class="code hl_function" href="classHeartConfig.html#a27b5646e49cd6c7d9b5e69bac374b660">GetPdeTimeStep</a>())+0.5);</div>
 <div class="line"><a id="l00357" name="l00357"></a><span class="lineno">  357</span>    <span class="keywordflow">if</span> (fabs(mNumElecTimestepsPerMechTimestep*<a class="code hl_function" href="classHeartConfig.html#af8ab048189a76d46bbec0ff541449b89">HeartConfig::Instance</a>()-&gt;GetPdeTimeStep() - mpProblemDefinition-&gt;GetMechanicsSolveTimestep()) &gt; 1e-6)</div>
@@ -549,7 +549,7 @@ $(document).ready(function(){initNavTree('CardiacElectroMechanicsProblem_8cpp_so
 <div class="line"><a id="l00490" name="l00490"></a><span class="lineno"><a class="line" href="classCardiacElectroMechanicsProblem.html#a7b0bceb87085896104110c20b7f9149c">  490</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classCardiacElectroMechanicsProblem.html#a7b0bceb87085896104110c20b7f9149c">CardiacElectroMechanicsProblem&lt;DIM,ELEC_PROB_DIM&gt;::Solve</a>()</div>
 <div class="line"><a id="l00491" name="l00491"></a><span class="lineno">  491</span>{</div>
 <div class="line"><a id="l00492" name="l00492"></a><span class="lineno">  492</span>    <span class="comment">// initialise the meshes and mechanics solver</span></div>
-<div class="line"><a id="l00493" name="l00493"></a><span class="lineno">  493</span>    <span class="keywordflow">if</span> (mpCardiacMechSolver==NULL)</div>
+<div class="line"><a id="l00493" name="l00493"></a><span class="lineno">  493</span>    <span class="keywordflow">if</span> (mpCardiacMechSolver==<span class="keyword">nullptr</span>)</div>
 <div class="line"><a id="l00494" name="l00494"></a><span class="lineno">  494</span>    {</div>
 <div class="line"><a id="l00495" name="l00495"></a><span class="lineno">  495</span>        Initialise();</div>
 <div class="line"><a id="l00496" name="l00496"></a><span class="lineno">  496</span>    }</div>
@@ -570,7 +570,7 @@ $(document).ready(function(){initNavTree('CardiacElectroMechanicsProblem_8cpp_so
 <div class="line"><a id="l00511" name="l00511"></a><span class="lineno">  511</span>    <a class="code hl_class" href="classAbstractDynamicLinearPdeSolver.html">AbstractDynamicLinearPdeSolver&lt;DIM,DIM,ELEC_PROB_DIM&gt;</a>* p_electrics_solver = mpElectricsProblem-&gt;CreateSolver();</div>
 <div class="line"><a id="l00512" name="l00512"></a><span class="lineno">  512</span> </div>
 <div class="line"><a id="l00513" name="l00513"></a><span class="lineno">  513</span>    <span class="comment">// set up initial voltage etc</span></div>
-<div class="line"><a id="l00514" name="l00514"></a><span class="lineno">  514</span>    <a class="code hl_class" href="classVec.html">Vec</a> electrics_solution=NULL; <span class="comment">//This will be set and used later</span></div>
+<div class="line"><a id="l00514" name="l00514"></a><span class="lineno">  514</span>    <a class="code hl_class" href="classVec.html">Vec</a> electrics_solution=<span class="keyword">nullptr</span>; <span class="comment">//This will be set and used later</span></div>
 <div class="line"><a id="l00515" name="l00515"></a><span class="lineno">  515</span>    <a class="code hl_class" href="classVec.html">Vec</a> calcium_data= mpElectricsMesh-&gt;GetDistributedVectorFactory()-&gt;CreateVec();</div>
 <div class="line"><a id="l00516" name="l00516"></a><span class="lineno">  516</span>    <a class="code hl_class" href="classVec.html">Vec</a> initial_voltage = mpElectricsProblem-&gt;CreateInitialCondition();</div>
 <div class="line"><a id="l00517" name="l00517"></a><span class="lineno">  517</span> </div>
@@ -579,7 +579,7 @@ $(document).ready(function(){initNavTree('CardiacElectroMechanicsProblem_8cpp_so
 <div class="line"><a id="l00520" name="l00520"></a><span class="lineno">  520</span> </div>
 <div class="line"><a id="l00521" name="l00521"></a><span class="lineno">  521</span>    <a class="code hl_class" href="classTimeStepper.html">TimeStepper</a> stepper(0.0, <a class="code hl_function" href="classHeartConfig.html#af8ab048189a76d46bbec0ff541449b89">HeartConfig::Instance</a>()-&gt;GetSimulationDuration(), mpProblemDefinition-&gt;GetMechanicsSolveTimestep());</div>
 <div class="line"><a id="l00522" name="l00522"></a><span class="lineno">  522</span> </div>
-<div class="line"><a id="l00523" name="l00523"></a><span class="lineno">  523</span>    <a class="code hl_class" href="classCmguiDeformedSolutionsWriter.html">CmguiDeformedSolutionsWriter&lt;DIM&gt;</a>* p_cmgui_writer = NULL;</div>
+<div class="line"><a id="l00523" name="l00523"></a><span class="lineno">  523</span>    <a class="code hl_class" href="classCmguiDeformedSolutionsWriter.html">CmguiDeformedSolutionsWriter&lt;DIM&gt;</a>* p_cmgui_writer = <span class="keyword">nullptr</span>;</div>
 <div class="line"><a id="l00524" name="l00524"></a><span class="lineno">  524</span> </div>
 <div class="line"><a id="l00525" name="l00525"></a><span class="lineno">  525</span>    std::vector&lt;std::string&gt; variable_names;</div>
 <div class="line"><a id="l00526" name="l00526"></a><span class="lineno">  526</span> </div>

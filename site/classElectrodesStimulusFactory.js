@@ -1,6 +1,6 @@
 var classElectrodesStimulusFactory =
 [
-    [ "BasisFunction", "classElectrodesStimulusFactory.html#aa338a69a3b2fb8a77155b9c209e4e2cf", null ],
+    [ "BasisFunction", "classElectrodesStimulusFactory.html#ab939885da59b339705f574a95fdd6f31", null ],
     [ "ElectrodesStimulusFactory", "classElectrodesStimulusFactory.html#a8b9f0de2a992c3a80e628c4f7a1442bf", null ],
     [ "~ElectrodesStimulusFactory", "classElectrodesStimulusFactory.html#a3c9a460cbcce761f5fc6c322b2d21149", null ],
     [ "CheckForElectrodesIntersection", "classElectrodesStimulusFactory.html#a091a83080d85b5a6fd9bc5786dd9bf11", null ],

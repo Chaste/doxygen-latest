@@ -23,7 +23,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="chaste-logo-60x60.jpg"/></td>
   <td id="projectalign">
-   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::09699d852e9758cb28881be1297ba7df964d3f2f</span>
+   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::1d651ff36ffffd331f400979132398cfce8b5856</span>
    </div>
   </td>
  </tr>
@@ -91,8 +91,8 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a596e9f4f5507798c91bb4d49629c1ec3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a904d7e8ba4e4d922d62382ae02df8296" id="r_a904d7e8ba4e4d922d62382ae02df8296"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="classdouble.html">double</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classAbstractLinearParabolicPdeSystemForCoupledOdeSystem.html#a904d7e8ba4e4d922d62382ae02df8296">ComputeSourceTermAtNode</a> (const <a class="el" href="classNode.html">Node</a>&lt; SPACE_DIM &gt; &amp;rNode, c_vector&lt; <a class="el" href="classdouble.html">double</a>, PROBLEM_DIM &gt; &amp;rU, std::vector&lt; <a class="el" href="classdouble.html">double</a> &gt; &amp;rOdeSolution, <a class="el" href="classunsigned.html">unsigned</a> pdeIndex)</td></tr>
 <tr class="separator:a904d7e8ba4e4d922d62382ae02df8296"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a61873cc223d13e273e0604edaf0c2497" id="r_a61873cc223d13e273e0604edaf0c2497"><td class="memItemLeft" align="right" valign="top">virtual c_matrix&lt; <a class="el" href="classdouble.html">double</a>, SPACE_DIM, SPACE_DIM &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classAbstractLinearParabolicPdeSystemForCoupledOdeSystem.html#a61873cc223d13e273e0604edaf0c2497">ComputeDiffusionTerm</a> (const <a class="el" href="classChastePoint.html">ChastePoint</a>&lt; SPACE_DIM &gt; &amp;rX, <a class="el" href="classunsigned.html">unsigned</a> pdeIndex, <a class="el" href="classElement.html">Element</a>&lt; ELEMENT_DIM, SPACE_DIM &gt; *pElement=NULL)=0</td></tr>
-<tr class="separator:a61873cc223d13e273e0604edaf0c2497"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3d3f1234c3b7ec54f9438bc881bec058" id="r_a3d3f1234c3b7ec54f9438bc881bec058"><td class="memItemLeft" align="right" valign="top">virtual c_matrix&lt; <a class="el" href="classdouble.html">double</a>, SPACE_DIM, SPACE_DIM &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classAbstractLinearParabolicPdeSystemForCoupledOdeSystem.html#a3d3f1234c3b7ec54f9438bc881bec058">ComputeDiffusionTerm</a> (const <a class="el" href="classChastePoint.html">ChastePoint</a>&lt; SPACE_DIM &gt; &amp;rX, <a class="el" href="classunsigned.html">unsigned</a> pdeIndex, <a class="el" href="classElement.html">Element</a>&lt; ELEMENT_DIM, SPACE_DIM &gt; *pElement=nullptr)=0</td></tr>
+<tr class="separator:a3d3f1234c3b7ec54f9438bc881bec058"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a86b21827b2418166a197730afea1f4fa" id="r_a86b21827b2418166a197730afea1f4fa"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classAbstractLinearParabolicPdeSystemForCoupledOdeSystem.html#a86b21827b2418166a197730afea1f4fa">~AbstractLinearParabolicPdeSystemForCoupledOdeSystem</a> ()</td></tr>
 <tr class="separator:a86b21827b2418166a197730afea1f4fa"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
@@ -138,8 +138,8 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> ELEMENT_DIM, <a
 </div>
 </div>
 <h2 class="groupheader">Member Function Documentation</h2>
-<a id="a61873cc223d13e273e0604edaf0c2497" name="a61873cc223d13e273e0604edaf0c2497"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a61873cc223d13e273e0604edaf0c2497">&#9670;&#160;</a></span>ComputeDiffusionTerm()</h2>
+<a id="a3d3f1234c3b7ec54f9438bc881bec058" name="a3d3f1234c3b7ec54f9438bc881bec058"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3d3f1234c3b7ec54f9438bc881bec058">&#9670;&#160;</a></span>ComputeDiffusionTerm()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -165,7 +165,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> ELEMENT_DIM, <a
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype"><a class="el" href="classElement.html">Element</a>&lt; ELEMENT_DIM, SPACE_DIM &gt; *&#160;</td>
-          <td class="paramname"><em>pElement</em> = <code>NULL</code>&#160;</td>
+          <td class="paramname"><em>pElement</em> = <code>nullptr</code>&#160;</td>
         </tr>
         <tr>
           <td></td>

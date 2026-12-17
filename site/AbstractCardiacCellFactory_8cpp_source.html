@@ -23,7 +23,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="chaste-logo-60x60.jpg"/></td>
   <td id="projectalign">
-   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::09699d852e9758cb28881be1297ba7df964d3f2f</span>
+   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::1d651ff36ffffd331f400979132398cfce8b5856</span>
    </div>
   </td>
  </tr>
@@ -156,7 +156,7 @@ $(document).ready(function(){initNavTree('AbstractCardiacCellFactory_8cpp_source
 <div class="foldopen" id="foldopen00080" data-start="{" data-end="}">
 <div class="line"><a id="l00080" name="l00080"></a><span class="lineno"><a class="line" href="classAbstractCardiacCellFactory.html#ac3c31acd0f070b18117c8b565eef1922">   80</a></span><span class="keywordtype">unsigned</span> <a class="code hl_function" href="classAbstractCardiacCellFactory.html#ac3c31acd0f070b18117c8b565eef1922">AbstractCardiacCellFactory&lt;ELEMENT_DIM,SPACE_DIM&gt;::GetNumberOfCells</a>()</div>
 <div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>{</div>
-<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>    assert(mpMesh != NULL);</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>    assert(mpMesh != <span class="keyword">nullptr</span>);</div>
 <div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>    <span class="keywordflow">return</span> mpMesh-&gt;GetNumNodes();</div>
 <div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>}</div>
 </div>
@@ -165,8 +165,8 @@ $(document).ready(function(){initNavTree('AbstractCardiacCellFactory_8cpp_source
 <div class="foldopen" id="foldopen00087" data-start="{" data-end="}">
 <div class="line"><a id="l00087" name="l00087"></a><span class="lineno"><a class="line" href="classAbstractCardiacCellFactory.html#a71678911fc96372a17e8d6951376cacb">   87</a></span><a class="code hl_function" href="classAbstractCardiacCellFactory.html#a71678911fc96372a17e8d6951376cacb">AbstractCardiacCellFactory&lt;ELEMENT_DIM,SPACE_DIM&gt;::AbstractCardiacCellFactory</a>(</div>
 <div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>        boost::shared_ptr&lt;AbstractIvpOdeSolver&gt; pSolver)</div>
-<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>    : mpMesh(NULL),</div>
-<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>      mpHeartGeometryInformation(NULL),</div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>    : mpMesh(nullptr),</div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>      mpHeartGeometryInformation(nullptr),</div>
 <div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>      mpZeroStimulus(new <a class="code hl_class" href="classZeroStimulus.html">ZeroStimulus</a>),</div>
 <div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>      mpSolver(pSolver)</div>
 <div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>{</div>
@@ -193,7 +193,7 @@ $(document).ready(function(){initNavTree('AbstractCardiacCellFactory_8cpp_source
 <div class="foldopen" id="foldopen00108" data-start="{" data-end="}">
 <div class="line"><a id="l00108" name="l00108"></a><span class="lineno"><a class="line" href="classAbstractCardiacCellFactory.html#a15d094537f2b1a2b68f1b5df04095040">  108</a></span><a class="code hl_class" href="classAbstractTetrahedralMesh.html">AbstractTetrahedralMesh&lt;ELEMENT_DIM,SPACE_DIM&gt;</a>* <a class="code hl_function" href="classAbstractCardiacCellFactory.html#a15d094537f2b1a2b68f1b5df04095040">AbstractCardiacCellFactory&lt;ELEMENT_DIM,SPACE_DIM&gt;::GetMesh</a>()</div>
 <div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>{</div>
-<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>    <span class="keywordflow">if</span> (mpMesh == NULL)</div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>    <span class="keywordflow">if</span> (mpMesh == <span class="keyword">nullptr</span>)</div>
 <div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>    {</div>
 <div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>        <a class="code hl_define" href="Exception_8hpp.html#aa49c727f91093a79c46ee6ecd83548bb">EXCEPTION</a>(<span class="stringliteral">&quot;The mesh object has not been set in the cell factory&quot;</span>);</div>
 <div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span>    }</div>
@@ -213,7 +213,7 @@ $(document).ready(function(){initNavTree('AbstractCardiacCellFactory_8cpp_source
 <div class="line"><a id="l00124" name="l00124"></a><span class="lineno"><a class="line" href="classAbstractCardiacCellFactory.html#ae34239798a2c1741477319c824770e4d">  124</a></span><a class="code hl_class" href="classHeartGeometryInformation.html">HeartGeometryInformation&lt;SPACE_DIM&gt;</a>* <a class="code hl_function" href="classAbstractCardiacCellFactory.html#ae34239798a2c1741477319c824770e4d">AbstractCardiacCellFactory&lt;ELEMENT_DIM,SPACE_DIM&gt;::GetHeartGeometryInformation</a>()</div>
 <div class="foldopen" id="foldopen00125" data-start="{" data-end="}">
 <div class="line"><a id="l00125" name="l00125"></a><span class="lineno"><a class="line" href="classAbstractCardiacCellFactory.html#a0f0888101451f8a85f5722c6ae8a5e28">  125</a></span>{</div>
-<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span>    <span class="keywordflow">if</span> (mpHeartGeometryInformation == NULL)</div>
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span>    <span class="keywordflow">if</span> (mpHeartGeometryInformation == <span class="keyword">nullptr</span>)</div>
 <div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span>    {</div>
 <div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span>        <a class="code hl_define" href="Exception_8hpp.html#aa49c727f91093a79c46ee6ecd83548bb">EXCEPTION</a>(<span class="stringliteral">&quot;HeartGeometryInformation object has not been set in the cell factory&quot;</span>);</div>
 <div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span>    }</div>

@@ -23,7 +23,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="chaste-logo-60x60.jpg"/></td>
   <td id="projectalign">
-   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::09699d852e9758cb28881be1297ba7df964d3f2f</span>
+   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::1d651ff36ffffd331f400979132398cfce8b5856</span>
    </div>
   </td>
  </tr>
@@ -216,7 +216,7 @@ $(document).ready(function(){initNavTree('AbstractContinuumMechanicsAssembler_8h
 <div class="line"><a id="l00301" name="l00301"></a><span class="lineno">  301</span>        <a class="code hl_class" href="classQuadraticMesh.html">QuadraticMesh&lt;DIM&gt;</a>* p_quad_mesh = <span class="keyword">dynamic_cast&lt;</span><a class="code hl_class" href="classQuadraticMesh.html">QuadraticMesh&lt;DIM&gt;</a>* <span class="keyword">&gt;</span>(pMesh);</div>
 <div class="line"><a id="l00302" name="l00302"></a><span class="lineno">  302</span>        <a class="code hl_class" href="classDistributedQuadraticMesh.html">DistributedQuadraticMesh&lt;DIM&gt;</a>* p_distributed_quad_mesh = <span class="keyword">dynamic_cast&lt;</span><a class="code hl_class" href="classDistributedQuadraticMesh.html">DistributedQuadraticMesh&lt;DIM&gt;</a>* <span class="keyword">&gt;</span>(pMesh);</div>
 <div class="line"><a id="l00303" name="l00303"></a><span class="lineno">  303</span> </div>
-<div class="line"><a id="l00304" name="l00304"></a><span class="lineno">  304</span>        <span class="keywordflow">if</span> ((p_quad_mesh == NULL) &amp;&amp; (p_distributed_quad_mesh == NULL))</div>
+<div class="line"><a id="l00304" name="l00304"></a><span class="lineno">  304</span>        <span class="keywordflow">if</span> ((p_quad_mesh == <span class="keyword">nullptr</span>) &amp;&amp; (p_distributed_quad_mesh == <span class="keyword">nullptr</span>))</div>
 <div class="line"><a id="l00305" name="l00305"></a><span class="lineno">  305</span>        {</div>
 <div class="line"><a id="l00306" name="l00306"></a><span class="lineno">  306</span>            <a class="code hl_define" href="Exception_8hpp.html#aa49c727f91093a79c46ee6ecd83548bb">EXCEPTION</a>(<span class="stringliteral">&quot;Continuum mechanics assemblers require a quadratic mesh&quot;</span>);</div>
 <div class="line"><a id="l00307" name="l00307"></a><span class="lineno">  307</span>        }</div>
@@ -241,7 +241,7 @@ $(document).ready(function(){initNavTree('AbstractContinuumMechanicsAssembler_8h
 <div class="line"><a id="l00327" name="l00327"></a><span class="lineno">  327</span><span class="comment">//template&lt;unsigned DIM, bool CAN_ASSEMBLE_VECTOR, bool CAN_ASSEMBLE_MATRIX&gt;</span></div>
 <div class="line"><a id="l00328" name="l00328"></a><span class="lineno">  328</span><span class="comment">//void AbstractContinuumMechanicsAssembler&lt;DIM,CAN_ASSEMBLE_VECTOR,CAN_ASSEMBLE_MATRIX&gt;::SetCurrentSolution(Vec currentSolution)</span></div>
 <div class="line"><a id="l00329" name="l00329"></a><span class="lineno">  329</span><span class="comment">//{</span></div>
-<div class="line"><a id="l00330" name="l00330"></a><span class="lineno">  330</span><span class="comment">//    assert(currentSolution != NULL);</span></div>
+<div class="line"><a id="l00330" name="l00330"></a><span class="lineno">  330</span><span class="comment">//    assert(currentSolution != nullptr);</span></div>
 <div class="line"><a id="l00331" name="l00331"></a><span class="lineno">  331</span><span class="comment">//</span></div>
 <div class="line"><a id="l00332" name="l00332"></a><span class="lineno">  332</span><span class="comment">//    // Replicate the current solution and store so can be used in AssembleOnElement</span></div>
 <div class="line"><a id="l00333" name="l00333"></a><span class="lineno">  333</span><span class="comment">//    HeartEventHandler::BeginEvent(HeartEventHandler::COMMUNICATION);</span></div>
@@ -261,7 +261,7 @@ $(document).ready(function(){initNavTree('AbstractContinuumMechanicsAssembler_8h
 <div class="line"><a id="l00346" name="l00346"></a><span class="lineno">  346</span>    assert(this-&gt;mAssembleMatrix || this-&gt;mAssembleVector);</div>
 <div class="line"><a id="l00347" name="l00347"></a><span class="lineno">  347</span>    <span class="keywordflow">if</span> (this-&gt;mAssembleMatrix)</div>
 <div class="line"><a id="l00348" name="l00348"></a><span class="lineno">  348</span>    {</div>
-<div class="line"><a id="l00349" name="l00349"></a><span class="lineno">  349</span>        <span class="keywordflow">if</span> (this-&gt;mMatrixToAssemble == NULL)</div>
+<div class="line"><a id="l00349" name="l00349"></a><span class="lineno">  349</span>        <span class="keywordflow">if</span> (this-&gt;mMatrixToAssemble == <span class="keyword">nullptr</span>)</div>
 <div class="line"><a id="l00350" name="l00350"></a><span class="lineno">  350</span>        {</div>
 <div class="line"><a id="l00351" name="l00351"></a><span class="lineno">  351</span>            <a class="code hl_define" href="Exception_8hpp.html#aa49c727f91093a79c46ee6ecd83548bb">EXCEPTION</a>(<span class="stringliteral">&quot;Matrix to be assembled has not been set&quot;</span>);</div>
 <div class="line"><a id="l00352" name="l00352"></a><span class="lineno">  352</span>        }</div>
@@ -273,7 +273,7 @@ $(document).ready(function(){initNavTree('AbstractContinuumMechanicsAssembler_8h
 <div class="line"><a id="l00358" name="l00358"></a><span class="lineno">  358</span> </div>
 <div class="line"><a id="l00359" name="l00359"></a><span class="lineno">  359</span>    <span class="keywordflow">if</span> (this-&gt;mAssembleVector)</div>
 <div class="line"><a id="l00360" name="l00360"></a><span class="lineno">  360</span>    {</div>
-<div class="line"><a id="l00361" name="l00361"></a><span class="lineno">  361</span>        <span class="keywordflow">if</span> (this-&gt;mVectorToAssemble == NULL)</div>
+<div class="line"><a id="l00361" name="l00361"></a><span class="lineno">  361</span>        <span class="keywordflow">if</span> (this-&gt;mVectorToAssemble == <span class="keyword">nullptr</span>)</div>
 <div class="line"><a id="l00362" name="l00362"></a><span class="lineno">  362</span>        {</div>
 <div class="line"><a id="l00363" name="l00363"></a><span class="lineno">  363</span>            <a class="code hl_define" href="Exception_8hpp.html#aa49c727f91093a79c46ee6ecd83548bb">EXCEPTION</a>(<span class="stringliteral">&quot;Vector to be assembled has not been set&quot;</span>);</div>
 <div class="line"><a id="l00364" name="l00364"></a><span class="lineno">  364</span>        }</div>

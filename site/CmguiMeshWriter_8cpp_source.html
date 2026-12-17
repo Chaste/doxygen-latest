@@ -23,7 +23,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="chaste-logo-60x60.jpg"/></td>
   <td id="projectalign">
-   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::09699d852e9758cb28881be1297ba7df964d3f2f</span>
+   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::1d651ff36ffffd331f400979132398cfce8b5856</span>
    </div>
   </td>
  </tr>
@@ -389,7 +389,7 @@ $(document).ready(function(){initNavTree('CmguiMeshWriter_8cpp_source.html','');
 <div class="line"><a id="l00305" name="l00305"></a><span class="lineno">  305</span>    <span class="comment">//Nodes first</span></div>
 <div class="line"><a id="l00306" name="l00306"></a><span class="lineno">  306</span>    out_stream p_node_file = OpenNodeFile(<span class="keyword">true</span>);</div>
 <div class="line"><a id="l00307" name="l00307"></a><span class="lineno">  307</span> </div>
-<div class="line"><a id="l00308" name="l00308"></a><span class="lineno">  308</span>    <span class="keyword">typedef</span> <span class="keyword">typename</span> <a class="code hl_class" href="classAbstractMesh_1_1NodeIterator.html">AbstractMesh&lt;ELEMENT_DIM,SPACE_DIM&gt;::NodeIterator</a> NodeIterType;</div>
+<div class="line"><a id="l00308" name="l00308"></a><span class="lineno">  308</span>    <span class="keyword">using </span>NodeIterType = <span class="keyword">typename</span> <a class="code hl_class" href="classAbstractMesh_1_1NodeIterator.html">AbstractMesh&lt;ELEMENT_DIM,SPACE_DIM&gt;::NodeIterator</a>;</div>
 <div class="line"><a id="l00309" name="l00309"></a><span class="lineno">  309</span> </div>
 <div class="line"><a id="l00310" name="l00310"></a><span class="lineno">  310</span>    <span class="keywordflow">for</span> (NodeIterType iter = this-&gt;mpDistributedMesh-&gt;GetNodeIteratorBegin();</div>
 <div class="line"><a id="l00311" name="l00311"></a><span class="lineno">  311</span>         iter != this-&gt;mpDistributedMesh-&gt;GetNodeIteratorEnd();</div>
@@ -410,7 +410,7 @@ $(document).ready(function(){initNavTree('CmguiMeshWriter_8cpp_source.html','');
 <div class="line"><a id="l00326" name="l00326"></a><span class="lineno">  326</span>    <span class="comment">//Now Element files</span></div>
 <div class="line"><a id="l00327" name="l00327"></a><span class="lineno">  327</span> </div>
 <div class="line"><a id="l00328" name="l00328"></a><span class="lineno">  328</span>    std::vector&lt;boost::shared_ptr&lt;std::ofstream&gt; &gt; elem_files = OpenElementFiles(<span class="keyword">true</span>);</div>
-<div class="line"><a id="l00329" name="l00329"></a><span class="lineno">  329</span>    <span class="keyword">typedef</span> <span class="keyword">typename</span> <a class="code hl_class" href="classAbstractTetrahedralMesh_1_1ElementIterator.html">AbstractTetrahedralMesh&lt;ELEMENT_DIM,SPACE_DIM&gt;::ElementIterator</a> ElemIterType;</div>
+<div class="line"><a id="l00329" name="l00329"></a><span class="lineno">  329</span>    <span class="keyword">using </span>ElemIterType = <span class="keyword">typename</span> <a class="code hl_class" href="classAbstractTetrahedralMesh_1_1ElementIterator.html">AbstractTetrahedralMesh&lt;ELEMENT_DIM,SPACE_DIM&gt;::ElementIterator</a>;</div>
 <div class="line"><a id="l00330" name="l00330"></a><span class="lineno">  330</span> </div>
 <div class="line"><a id="l00331" name="l00331"></a><span class="lineno">  331</span>    <span class="keywordflow">for</span> (ElemIterType iter = this-&gt;mpDistributedMesh-&gt;GetElementIteratorBegin();</div>
 <div class="line"><a id="l00332" name="l00332"></a><span class="lineno">  332</span>         iter != this-&gt;mpDistributedMesh-&gt;GetElementIteratorEnd();</div>

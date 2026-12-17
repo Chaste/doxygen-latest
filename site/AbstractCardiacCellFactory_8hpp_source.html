@@ -23,7 +23,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="chaste-logo-60x60.jpg"/></td>
   <td id="projectalign">
-   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::09699d852e9758cb28881be1297ba7df964d3f2f</span>
+   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::1d651ff36ffffd331f400979132398cfce8b5856</span>
    </div>
   </td>
  </tr>
@@ -135,9 +135,9 @@ $(document).ready(function(){initNavTree('AbstractCardiacCellFactory_8hpp_source
 <div class="line"><a id="l00088" name="l00088"></a><span class="lineno"><a class="line" href="classAbstractCardiacCellFactory.html#a358c3e8c625f22111bbea327d0962d84">   88</a></span>    boost::shared_ptr&lt;AbstractIvpOdeSolver&gt; <a class="code hl_variable" href="classAbstractCardiacCellFactory.html#a358c3e8c625f22111bbea327d0962d84">mpSolver</a>;</div>
 <div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span> </div>
 <div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span><span class="keyword">public</span>:</div>
-<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>    <span class="keyword">virtual</span> <a class="code hl_class" href="classAbstractCardiacCellInterface.html">AbstractCardiacCellInterface</a>* <a class="code hl_function" href="classAbstractCardiacCellFactory.html#a06e2d8e80adaa83ec7cd1d0f0e54d9be">CreateCardiacCellForNode</a>(<a class="code hl_class" href="classNode.html">Node&lt;SPACE_DIM&gt;</a>* pNode);</div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>    [[nodiscard]] <span class="keyword">virtual</span> <a class="code hl_class" href="classAbstractCardiacCellInterface.html">AbstractCardiacCellInterface</a>* <a class="code hl_function" href="classAbstractCardiacCellFactory.html#a06e2d8e80adaa83ec7cd1d0f0e54d9be">CreateCardiacCellForNode</a>(<a class="code hl_class" href="classNode.html">Node&lt;SPACE_DIM&gt;</a>* pNode);</div>
 <div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span> </div>
-<div class="line"><a id="l00108" name="l00108"></a><span class="lineno"><a class="line" href="classAbstractCardiacCellFactory.html#ad929c1d43813e8872c5b2809c8d48570">  108</a></span>    <span class="keyword">virtual</span> <a class="code hl_class" href="classAbstractCardiacCellInterface.html">AbstractCardiacCellInterface</a>* <a class="code hl_function" href="classAbstractCardiacCellFactory.html#ad929c1d43813e8872c5b2809c8d48570">CreateCardiacCellForTissueNode</a>(<a class="code hl_class" href="classNode.html">Node&lt;SPACE_DIM&gt;</a>* pNode)=0;</div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno"><a class="line" href="classAbstractCardiacCellFactory.html#ad929c1d43813e8872c5b2809c8d48570">  108</a></span>    [[nodiscard]] <span class="keyword">virtual</span> <a class="code hl_class" href="classAbstractCardiacCellInterface.html">AbstractCardiacCellInterface</a>* <a class="code hl_function" href="classAbstractCardiacCellFactory.html#ad929c1d43813e8872c5b2809c8d48570">CreateCardiacCellForTissueNode</a>(<a class="code hl_class" href="classNode.html">Node&lt;SPACE_DIM&gt;</a>* pNode) = 0;</div>
 <div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span> </div>
 <div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span>    <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classAbstractCardiacCellFactory.html#a185695379ae5e123d901e3d4b574764a">FinaliseCellCreation</a>(std::vector&lt; AbstractCardiacCellInterface* &gt;* pCellsDistributed,</div>
 <div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span>                                      <span class="keywordtype">unsigned</span> lo, <span class="keywordtype">unsigned</span> hi);</div>

@@ -23,7 +23,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="chaste-logo-60x60.jpg"/></td>
   <td id="projectalign">
-   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::09699d852e9758cb28881be1297ba7df964d3f2f</span>
+   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::1d651ff36ffffd331f400979132398cfce8b5856</span>
    </div>
   </td>
  </tr>
@@ -121,7 +121,7 @@ $(document).ready(function(){initNavTree('AbstractStimulusFactory_8cpp_source.ht
 <div class="foldopen" id="foldopen00049" data-start="{" data-end="}">
 <div class="line"><a id="l00049" name="l00049"></a><span class="lineno"><a class="line" href="classAbstractStimulusFactory.html#a5183db40d2ec3409b9a449dc2a5a3e07">   49</a></span><span class="keywordtype">unsigned</span> <a class="code hl_function" href="classAbstractStimulusFactory.html#a5183db40d2ec3409b9a449dc2a5a3e07">AbstractStimulusFactory&lt;ELEMENT_DIM,SPACE_DIM&gt;::GetNumberOfCells</a>()</div>
 <div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>{</div>
-<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>    assert(mpMesh != NULL);</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>    assert(mpMesh != <span class="keyword">nullptr</span>);</div>
 <div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>    <span class="keywordflow">return</span> mpMesh-&gt;GetNumNodes();</div>
 <div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>}</div>
 </div>
@@ -129,7 +129,7 @@ $(document).ready(function(){initNavTree('AbstractStimulusFactory_8cpp_source.ht
 <div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span><span class="keyword">template</span>&lt;<span class="keywordtype">unsigned</span> ELEMENT_DIM, <span class="keywordtype">unsigned</span> SPACE_DIM&gt;</div>
 <div class="foldopen" id="foldopen00056" data-start="{" data-end="}">
 <div class="line"><a id="l00056" name="l00056"></a><span class="lineno"><a class="line" href="classAbstractStimulusFactory.html#a9e097b52de7306ee8313e0f7ee0d1c89">   56</a></span><a class="code hl_function" href="classAbstractStimulusFactory.html#a9e097b52de7306ee8313e0f7ee0d1c89">AbstractStimulusFactory&lt;ELEMENT_DIM,SPACE_DIM&gt;::AbstractStimulusFactory</a>()</div>
-<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>    : mpMesh(NULL)</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>    : mpMesh(nullptr)</div>
 <div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>{</div>
 <div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span> </div>
 <div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>}</div>
@@ -163,7 +163,7 @@ $(document).ready(function(){initNavTree('AbstractStimulusFactory_8cpp_source.ht
 <div class="line"><a id="l00080" name="l00080"></a><span class="lineno"><a class="line" href="classAbstractStimulusFactory.html#abbdfd5e000977f5f54da97e4954f68a9">   80</a></span><a class="code hl_class" href="classAbstractTetrahedralMesh.html">AbstractTetrahedralMesh&lt;ELEMENT_DIM,SPACE_DIM&gt;</a>* <a class="code hl_function" href="classAbstractStimulusFactory.html#abbdfd5e000977f5f54da97e4954f68a9">AbstractStimulusFactory&lt;ELEMENT_DIM,SPACE_DIM&gt;::GetMesh</a>()</div>
 <div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>{</div>
 <div class="foldopen" id="foldopen00082" data-start="{" data-end="}">
-<div class="line"><a id="l00082" name="l00082"></a><span class="lineno"><a class="line" href="classAbstractStimulusFactory.html#a93a7323f6f1ea95e975a1090f08f63c3">   82</a></span>    <span class="keywordflow">if</span> (mpMesh == NULL)</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno"><a class="line" href="classAbstractStimulusFactory.html#a93a7323f6f1ea95e975a1090f08f63c3">   82</a></span>    <span class="keywordflow">if</span> (mpMesh == <span class="keyword">nullptr</span>)</div>
 <div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>    {</div>
 <div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>        <a class="code hl_define" href="Exception_8hpp.html#aa49c727f91093a79c46ee6ecd83548bb">EXCEPTION</a>(<span class="stringliteral">&quot;The mesh object has not been set in the stimulus factory&quot;</span>);</div>
 <div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>    }</div>

@@ -23,7 +23,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="chaste-logo-60x60.jpg"/></td>
   <td id="projectalign">
-   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::09699d852e9758cb28881be1297ba7df964d3f2f</span>
+   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::1d651ff36ffffd331f400979132398cfce8b5856</span>
    </div>
   </td>
  </tr>
@@ -278,7 +278,7 @@ $(document).ready(function(){initNavTree('ExtendedBidomainTissue_8hpp_source.htm
 <div class="line"><a id="l00435" name="l00435"></a><span class="lineno">  435</span>         <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> i=0; i&lt;num_cells; i++)</div>
 <div class="line"><a id="l00436" name="l00436"></a><span class="lineno">  436</span>         {</div>
 <div class="line"><a id="l00437" name="l00437"></a><span class="lineno">  437</span>             <a class="code hl_class" href="classAbstractDynamicallyLoadableEntity.html">AbstractDynamicallyLoadableEntity</a>* p_entity = <span class="keyword">dynamic_cast&lt;</span><a class="code hl_class" href="classAbstractDynamicallyLoadableEntity.html">AbstractDynamicallyLoadableEntity</a>*<span class="keyword">&gt;</span>(r_cells_distributed[i]);</div>
-<div class="line"><a id="l00438" name="l00438"></a><span class="lineno">  438</span>             <span class="keywordtype">bool</span> is_dynamic = (p_entity != NULL);</div>
+<div class="line"><a id="l00438" name="l00438"></a><span class="lineno">  438</span>             <span class="keywordtype">bool</span> is_dynamic = (p_entity != <span class="keyword">nullptr</span>);</div>
 <div class="line"><a id="l00439" name="l00439"></a><span class="lineno">  439</span>             r_archive &amp; is_dynamic;</div>
 <div class="line"><a id="l00440" name="l00440"></a><span class="lineno">  440</span>             <span class="keywordflow">if</span> (is_dynamic)</div>
 <div class="line"><a id="l00441" name="l00441"></a><span class="lineno">  441</span>             {</div>
@@ -305,7 +305,7 @@ $(document).ready(function(){initNavTree('ExtendedBidomainTissue_8hpp_source.htm
 <div class="line"><a id="l00475" name="l00475"></a><span class="lineno">  475</span>                                  std::vector&lt;double&gt;&amp; rGgaps,</div>
 <div class="line"><a id="l00476" name="l00476"></a><span class="lineno">  476</span>                                  <a class="code hl_class" href="classAbstractTetrahedralMesh.html">AbstractTetrahedralMesh&lt;SPACE_DIM,SPACE_DIM&gt;</a>* pMesh)</div>
 <div class="line"><a id="l00477" name="l00477"></a><span class="lineno">  477</span>     {</div>
-<div class="line"><a id="l00478" name="l00478"></a><span class="lineno">  478</span>         assert(pMesh!=NULL);</div>
+<div class="line"><a id="l00478" name="l00478"></a><span class="lineno">  478</span>         assert(pMesh!=<span class="keyword">nullptr</span>);</div>
 <div class="line"><a id="l00479" name="l00479"></a><span class="lineno">  479</span>         <a class="code hl_class" href="classDistributedVectorFactory.html">DistributedVectorFactory</a>* p_factory;</div>
 <div class="line"><a id="l00480" name="l00480"></a><span class="lineno">  480</span>         archive &amp; p_factory;</div>
 <div class="line"><a id="l00481" name="l00481"></a><span class="lineno">  481</span>         <span class="keywordtype">unsigned</span> num_cells;</div>
@@ -318,8 +318,8 @@ $(document).ready(function(){initNavTree('ExtendedBidomainTissue_8hpp_source.htm
 <div class="line"><a id="l00488" name="l00488"></a><span class="lineno">  488</span>         assert(rCells.size() == rSecondCells.size());</div>
 <div class="line"><a id="l00489" name="l00489"></a><span class="lineno">  489</span>         <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> i=0; i&lt;rCells.size(); i++)</div>
 <div class="line"><a id="l00490" name="l00490"></a><span class="lineno">  490</span>         {</div>
-<div class="line"><a id="l00491" name="l00491"></a><span class="lineno">  491</span>             assert(rCells[i] == NULL);</div>
-<div class="line"><a id="l00492" name="l00492"></a><span class="lineno">  492</span>             assert(rSecondCells[i] == NULL);</div>
+<div class="line"><a id="l00491" name="l00491"></a><span class="lineno">  491</span>             assert(rCells[i] == <span class="keyword">nullptr</span>);</div>
+<div class="line"><a id="l00492" name="l00492"></a><span class="lineno">  492</span>             assert(rSecondCells[i] == <span class="keyword">nullptr</span>);</div>
 <div class="line"><a id="l00493" name="l00493"></a><span class="lineno">  493</span>         }</div>
 <div class="line"><a id="l00494" name="l00494"></a><span class="lineno">  494</span><span class="preprocessor"> #endif</span></div>
 <div class="line"><a id="l00495" name="l00495"></a><span class="lineno">  495</span> </div>
@@ -410,7 +410,7 @@ $(document).ready(function(){initNavTree('ExtendedBidomainTissue_8hpp_source.htm
 <div class="line"><a id="l00591" name="l00591"></a><span class="lineno">  591</span>          <span class="comment">// Paranoia</span></div>
 <div class="line"><a id="l00592" name="l00592"></a><span class="lineno">  592</span>          <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> i=0; i&lt;rStimuli.size(); i++)</div>
 <div class="line"><a id="l00593" name="l00593"></a><span class="lineno">  593</span>          {</div>
-<div class="line"><a id="l00594" name="l00594"></a><span class="lineno">  594</span>              assert(rStimuli[i] == NULL);</div>
+<div class="line"><a id="l00594" name="l00594"></a><span class="lineno">  594</span>              assert(rStimuli[i] == <span class="keyword">nullptr</span>);</div>
 <div class="line"><a id="l00595" name="l00595"></a><span class="lineno">  595</span>          }</div>
 <div class="line"><a id="l00596" name="l00596"></a><span class="lineno">  596</span><span class="preprocessor">#endif</span></div>
 <div class="line"><a id="l00597" name="l00597"></a><span class="lineno">  597</span> </div>
@@ -420,7 +420,7 @@ $(document).ready(function(){initNavTree('ExtendedBidomainTissue_8hpp_source.htm
 <div class="line"><a id="l00601" name="l00601"></a><span class="lineno">  601</span>        <span class="comment">// low index.</span></div>
 <div class="line"><a id="l00602" name="l00602"></a><span class="lineno">  602</span>        <span class="keywordtype">unsigned</span> index_low = p_factory-&gt;<a class="code hl_function" href="classDistributedVectorFactory.html#a450f637b57cf24d8e0afbdea9f50c65d">GetOriginalFactory</a>() ? p_factory-&gt;<a class="code hl_function" href="classDistributedVectorFactory.html#a450f637b57cf24d8e0afbdea9f50c65d">GetOriginalFactory</a>()-&gt;<a class="code hl_function" href="classDistributedVectorFactory.html#a32b26bc9a9e3be1fad359e4e35c8cd78">GetLow</a>() : p_factory-&gt;<a class="code hl_function" href="classDistributedVectorFactory.html#a32b26bc9a9e3be1fad359e4e35c8cd78">GetLow</a>();</div>
 <div class="line"><a id="l00603" name="l00603"></a><span class="lineno">  603</span> </div>
-<div class="line"><a id="l00604" name="l00604"></a><span class="lineno">  604</span>        assert(pMesh!=NULL);</div>
+<div class="line"><a id="l00604" name="l00604"></a><span class="lineno">  604</span>        assert(pMesh!=<span class="keyword">nullptr</span>);</div>
 <div class="line"><a id="l00605" name="l00605"></a><span class="lineno">  605</span>        <span class="comment">//unsigned num_cells = pMesh-&gt;GetNumNodes();</span></div>
 <div class="line"><a id="l00606" name="l00606"></a><span class="lineno">  606</span>        <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> local_index=0; local_index&lt;num_cells; local_index++)</div>
 <div class="line"><a id="l00607" name="l00607"></a><span class="lineno">  607</span>        {</div>

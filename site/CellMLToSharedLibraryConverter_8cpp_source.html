@@ -23,7 +23,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="chaste-logo-60x60.jpg"/></td>
   <td id="projectalign">
-   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::09699d852e9758cb28881be1297ba7df964d3f2f</span>
+   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::1d651ff36ffffd331f400979132398cfce8b5856</span>
    </div>
   </td>
  </tr>
@@ -240,7 +240,7 @@ $(document).ready(function(){initNavTree('CellMLToSharedLibraryConverter_8cpp_so
 <div class="line"><a id="l00166" name="l00166"></a><span class="lineno">  166</span>        {</div>
 <div class="line"><a id="l00167" name="l00167"></a><span class="lineno">  167</span>            <span class="comment">// Create a temporary folder within heart/dynamic</span></div>
 <div class="line"><a id="l00168" name="l00168"></a><span class="lineno">  168</span>            std::stringstream folder_name;</div>
-<div class="line"><a id="l00169" name="l00169"></a><span class="lineno">  169</span>            folder_name &lt;&lt; <span class="stringliteral">&quot;dynamic/tmp_&quot;</span> &lt;&lt; getpid() &lt;&lt; <span class="stringliteral">&quot;_&quot;</span> &lt;&lt; time(NULL);</div>
+<div class="line"><a id="l00169" name="l00169"></a><span class="lineno">  169</span>            folder_name &lt;&lt; <span class="stringliteral">&quot;dynamic/tmp_&quot;</span> &lt;&lt; getpid() &lt;&lt; <span class="stringliteral">&quot;_&quot;</span> &lt;&lt; time(<span class="keyword">nullptr</span>);</div>
 <div class="line"><a id="l00170" name="l00170"></a><span class="lineno">  170</span> </div>
 <div class="line"><a id="l00171" name="l00171"></a><span class="lineno">  171</span><span class="preprocessor">#ifdef CHASTE_CMAKE</span></div>
 <div class="line"><a id="l00172" name="l00172"></a><span class="lineno">  172</span>            tmp_folder.<a class="code hl_function" href="classFileFinder.html#ad10aa6235c4c4fb24370d3f6675d4b8b">SetPath</a>(component_dir.<a class="code hl_function" href="classFileFinder.html#a2c3045dd214ec8867b698042b46b4359">GetAbsolutePath</a>() + <span class="stringliteral">&quot;/&quot;</span> + folder_name.str(), <a class="code hl_enumvalue" href="structRelativeTo.html#a71205f16f6ffbf2c354beb369d8b996ca79432caa8e303fb2903b65d6fa5f04a8">RelativeTo::Absolute</a>);</div>

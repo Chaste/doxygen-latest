@@ -23,7 +23,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="chaste-logo-60x60.jpg"/></td>
   <td id="projectalign">
-   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::09699d852e9758cb28881be1297ba7df964d3f2f</span>
+   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::1d651ff36ffffd331f400979132398cfce8b5856</span>
    </div>
   </td>
  </tr>
@@ -127,8 +127,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a38405ff7dbdb206207ddadb7eccdd839" id="r_a38405ff7dbdb206207ddadb7eccdd839"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classAbstractBoxDomainPdeModifier.html#a38405ff7dbdb206207ddadb7eccdd839">OutputSimulationModifierParameters</a> (out_stream &amp;rParamsFile) override</td></tr>
 <tr class="separator:a38405ff7dbdb206207ddadb7eccdd839"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pub_methods_classAbstractPdeModifier"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classAbstractPdeModifier')"><img src="closed.png" alt="-"/>&#160;Public Member Functions inherited from <a class="el" href="classAbstractPdeModifier.html">AbstractPdeModifier&lt; DIM &gt;</a></td></tr>
-<tr class="memitem:ada08c054cbf9f9e13aed745ae1fc59be inherit pub_methods_classAbstractPdeModifier" id="r_ada08c054cbf9f9e13aed745ae1fc59be"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classAbstractPdeModifier.html#ada08c054cbf9f9e13aed745ae1fc59be">AbstractPdeModifier</a> (boost::shared_ptr&lt; <a class="el" href="classAbstractLinearPde.html">AbstractLinearPde</a>&lt; DIM, DIM &gt; &gt; pPde=NULL, boost::shared_ptr&lt; <a class="el" href="classAbstractBoundaryCondition.html">AbstractBoundaryCondition</a>&lt; DIM &gt; &gt; pBoundaryCondition=boost::shared_ptr&lt; <a class="el" href="classAbstractBoundaryCondition.html">AbstractBoundaryCondition</a>&lt; DIM &gt; &gt;(), <a class="el" href="classbool.html">bool</a> isNeumannBoundaryCondition=true, <a class="el" href="classVec.html">Vec</a> solution=nullptr)</td></tr>
-<tr class="separator:ada08c054cbf9f9e13aed745ae1fc59be inherit pub_methods_classAbstractPdeModifier"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2aee3dc515e83fa3495ed8753ef0628a inherit pub_methods_classAbstractPdeModifier" id="r_a2aee3dc515e83fa3495ed8753ef0628a"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classAbstractPdeModifier.html#a2aee3dc515e83fa3495ed8753ef0628a">AbstractPdeModifier</a> (boost::shared_ptr&lt; <a class="el" href="classAbstractLinearPde.html">AbstractLinearPde</a>&lt; DIM, DIM &gt; &gt; pPde=nullptr, boost::shared_ptr&lt; <a class="el" href="classAbstractBoundaryCondition.html">AbstractBoundaryCondition</a>&lt; DIM &gt; &gt; pBoundaryCondition=boost::shared_ptr&lt; <a class="el" href="classAbstractBoundaryCondition.html">AbstractBoundaryCondition</a>&lt; DIM &gt; &gt;(), <a class="el" href="classbool.html">bool</a> isNeumannBoundaryCondition=true, <a class="el" href="classVec.html">Vec</a> solution=nullptr)</td></tr>
+<tr class="separator:a2aee3dc515e83fa3495ed8753ef0628a inherit pub_methods_classAbstractPdeModifier"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a50c702a3cb843c68bbd69fa5a32e3f4c inherit pub_methods_classAbstractPdeModifier" id="r_a50c702a3cb843c68bbd69fa5a32e3f4c"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classAbstractPdeModifier.html#a50c702a3cb843c68bbd69fa5a32e3f4c">~AbstractPdeModifier</a> () override</td></tr>
 <tr class="separator:a50c702a3cb843c68bbd69fa5a32e3f4c inherit pub_methods_classAbstractPdeModifier"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a9d6fc54b2b7991c5603505f36cbc0c55 inherit pub_methods_classAbstractPdeModifier" id="r_a9d6fc54b2b7991c5603505f36cbc0c55"><td class="memItemLeft" align="right" valign="top">boost::shared_ptr&lt; <a class="el" href="classAbstractLinearPde.html">AbstractLinearPde</a>&lt; DIM, DIM &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classAbstractPdeModifier.html#a9d6fc54b2b7991c5603505f36cbc0c55">GetPde</a> ()</td></tr>
@@ -307,12 +307,12 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 <p>Constructor.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">pPde</td><td>A shared pointer to a linear PDE object (defaults to NULL) </td></tr>
-    <tr><td class="paramname">pBoundaryCondition</td><td>A shared pointer to an abstract boundary condition (defaults to NULL, corresponding to a constant boundary condition with value zero) </td></tr>
+    <tr><td class="paramname">pPde</td><td>A shared pointer to a linear PDE object (defaults to nullptr) </td></tr>
+    <tr><td class="paramname">pBoundaryCondition</td><td>A shared pointer to an abstract boundary condition (defaults to nullptr, corresponding to a constant boundary condition with value zero) </td></tr>
     <tr><td class="paramname">isNeumannBoundaryCondition</td><td>Whether the boundary condition is Neumann (defaults to true) </td></tr>
-    <tr><td class="paramname">pMeshCuboid</td><td>A shared pointer to a <a class="el" href="classChasteCuboid.html">ChasteCuboid</a> specifying the outer boundary for the FE mesh (defaults to NULL) </td></tr>
+    <tr><td class="paramname">pMeshCuboid</td><td>A shared pointer to a <a class="el" href="classChasteCuboid.html">ChasteCuboid</a> specifying the outer boundary for the FE mesh (defaults to nullptr) </td></tr>
     <tr><td class="paramname">stepSize</td><td>step size to be used in the FE mesh (defaults to 1.0, i.e. the default cell size) </td></tr>
-    <tr><td class="paramname">solution</td><td>solution vector (defaults to NULL) </td></tr>
+    <tr><td class="paramname">solution</td><td>solution vector (defaults to nullptr) </td></tr>
   </table>
   </dd>
 </dl>

@@ -5,7 +5,7 @@ var classCorriasBuistSMCModified =
     [ "EvaluateYDerivatives", "classCorriasBuistSMCModified.html#acb6383fc65c155dec61baeaa848fc0a0", null ],
     [ "GetCarbonMonoxideScaleFactor", "classCorriasBuistSMCModified.html#af7ade9456ba632caa2a22aeba6510af1", null ],
     [ "GetFakeIccStimulusPresent", "classCorriasBuistSMCModified.html#a7099def4bbe11e2acba3196fc85d00f7", null ],
-    [ "GetIIonic", "classCorriasBuistSMCModified.html#a17bee05918307431fbf11658db1d0a26", null ],
+    [ "GetIIonic", "classCorriasBuistSMCModified.html#ac6caa50fe2cf2a8040951c8dfec4f33d", null ],
     [ "serialize", "classCorriasBuistSMCModified.html#a976088736dacfc9a44dfe727e3269b88", null ],
     [ "SetCarbonMonoxideScaleFactor", "classCorriasBuistSMCModified.html#a0b8b4b2658b857fc4f812fbdaf22373a", null ],
     [ "SetCarbonMonoxideScaleFactor", "classCorriasBuistSMCModified.html#a8df3d218c7de5b25051d8bf632d20bfa", null ],

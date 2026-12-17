@@ -23,7 +23,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="chaste-logo-60x60.jpg"/></td>
   <td id="projectalign">
-   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::09699d852e9758cb28881be1297ba7df964d3f2f</span>
+   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::1d651ff36ffffd331f400979132398cfce8b5856</span>
    </div>
   </td>
  </tr>
@@ -88,8 +88,8 @@ $(document).ready(function(){initNavTree('classAbstractPdeModifier.html',''); in
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:ada08c054cbf9f9e13aed745ae1fc59be" id="r_ada08c054cbf9f9e13aed745ae1fc59be"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classAbstractPdeModifier.html#ada08c054cbf9f9e13aed745ae1fc59be">AbstractPdeModifier</a> (boost::shared_ptr&lt; <a class="el" href="classAbstractLinearPde.html">AbstractLinearPde</a>&lt; DIM, DIM &gt; &gt; pPde=NULL, boost::shared_ptr&lt; <a class="el" href="classAbstractBoundaryCondition.html">AbstractBoundaryCondition</a>&lt; DIM &gt; &gt; pBoundaryCondition=boost::shared_ptr&lt; <a class="el" href="classAbstractBoundaryCondition.html">AbstractBoundaryCondition</a>&lt; DIM &gt; &gt;(), <a class="el" href="classbool.html">bool</a> isNeumannBoundaryCondition=true, <a class="el" href="classVec.html">Vec</a> solution=nullptr)</td></tr>
-<tr class="separator:ada08c054cbf9f9e13aed745ae1fc59be"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2aee3dc515e83fa3495ed8753ef0628a" id="r_a2aee3dc515e83fa3495ed8753ef0628a"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classAbstractPdeModifier.html#a2aee3dc515e83fa3495ed8753ef0628a">AbstractPdeModifier</a> (boost::shared_ptr&lt; <a class="el" href="classAbstractLinearPde.html">AbstractLinearPde</a>&lt; DIM, DIM &gt; &gt; pPde=nullptr, boost::shared_ptr&lt; <a class="el" href="classAbstractBoundaryCondition.html">AbstractBoundaryCondition</a>&lt; DIM &gt; &gt; pBoundaryCondition=boost::shared_ptr&lt; <a class="el" href="classAbstractBoundaryCondition.html">AbstractBoundaryCondition</a>&lt; DIM &gt; &gt;(), <a class="el" href="classbool.html">bool</a> isNeumannBoundaryCondition=true, <a class="el" href="classVec.html">Vec</a> solution=nullptr)</td></tr>
+<tr class="separator:a2aee3dc515e83fa3495ed8753ef0628a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a50c702a3cb843c68bbd69fa5a32e3f4c" id="r_a50c702a3cb843c68bbd69fa5a32e3f4c"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classAbstractPdeModifier.html#a50c702a3cb843c68bbd69fa5a32e3f4c">~AbstractPdeModifier</a> () override</td></tr>
 <tr class="separator:a50c702a3cb843c68bbd69fa5a32e3f4c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a9d6fc54b2b7991c5603505f36cbc0c55" id="r_a9d6fc54b2b7991c5603505f36cbc0c55"><td class="memItemLeft" align="right" valign="top">boost::shared_ptr&lt; <a class="el" href="classAbstractLinearPde.html">AbstractLinearPde</a>&lt; DIM, DIM &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classAbstractPdeModifier.html#a9d6fc54b2b7991c5603505f36cbc0c55">GetPde</a> ()</td></tr>
@@ -193,8 +193,8 @@ class AbstractPdeModifier&lt; DIM &gt;</div><p>An abstract modifier class contai
 
 <p class="definition">Definition at line <a class="el" href="AbstractPdeModifier_8hpp_source.html#l00054">54</a> of file <a class="el" href="AbstractPdeModifier_8hpp_source.html">AbstractPdeModifier.hpp</a>.</p>
 </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
-<a id="ada08c054cbf9f9e13aed745ae1fc59be" name="ada08c054cbf9f9e13aed745ae1fc59be"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ada08c054cbf9f9e13aed745ae1fc59be">&#9670;&#160;</a></span>AbstractPdeModifier()</h2>
+<a id="a2aee3dc515e83fa3495ed8753ef0628a" name="a2aee3dc515e83fa3495ed8753ef0628a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2aee3dc515e83fa3495ed8753ef0628a">&#9670;&#160;</a></span>AbstractPdeModifier()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -205,7 +205,7 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
           <td class="memname"><a class="el" href="classAbstractPdeModifier.html">AbstractPdeModifier</a>&lt; DIM &gt;<a class="el" href="classAbstractPdeModifier.html">::AbstractPdeModifier</a> </td>
           <td>(</td>
           <td class="paramtype">boost::shared_ptr&lt; <a class="el" href="classAbstractLinearPde.html">AbstractLinearPde</a>&lt; DIM, DIM &gt; &gt;&#160;</td>
-          <td class="paramname"><em>pPde</em> = <code>NULL</code>, </td>
+          <td class="paramname"><em>pPde</em> = <code>nullptr</code>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -235,10 +235,10 @@ template&lt;<a class="el" href="classunsigned.html">unsigned</a> DIM&gt; </div>
 <p>Constructor.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">pPde</td><td>A shared pointer to a linear PDE object (defaults to NULL) </td></tr>
-    <tr><td class="paramname">pBoundaryCondition</td><td>A shared pointer to an abstract boundary condition (defaults to NULL, corresponding to a constant boundary condition with value zero) </td></tr>
+    <tr><td class="paramname">pPde</td><td>A shared pointer to a linear PDE object (defaults to nullptr) </td></tr>
+    <tr><td class="paramname">pBoundaryCondition</td><td>A shared pointer to an abstract boundary condition (defaults to nullptr, corresponding to a constant boundary condition with value zero) </td></tr>
     <tr><td class="paramname">isNeumannBoundaryCondition</td><td>Whether the boundary condition is Neumann (defaults to true) </td></tr>
-    <tr><td class="paramname">solution</td><td>solution vector (defaults to NULL) </td></tr>
+    <tr><td class="paramname">solution</td><td>solution vector (defaults to nullptr) </td></tr>
   </table>
   </dd>
 </dl>

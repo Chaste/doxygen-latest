@@ -23,7 +23,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="chaste-logo-60x60.jpg"/></td>
   <td id="projectalign">
-   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::09699d852e9758cb28881be1297ba7df964d3f2f</span>
+   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::1d651ff36ffffd331f400979132398cfce8b5856</span>
    </div>
   </td>
  </tr>
@@ -108,8 +108,8 @@ $(document).ready(function(){initNavTree('Boost165IntFloatPair_8hpp_source.html'
 <div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>        <span class="keyword">inline</span> <span class="keyword">typename</span> boost::make_unsigned&lt;typename Engine::result_type&gt;::type</div>
 <div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>        generate_one_digit_v165(Engine&amp; eng, std::size_t bits)</div>
 <div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>        {</div>
-<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>            <span class="keyword">typedef</span> <span class="keyword">typename</span> Engine::result_type base_result;</div>
-<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>            <span class="keyword">typedef</span> <span class="keyword">typename</span> boost::make_unsigned&lt;base_result&gt;::type base_unsigned;</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>            <span class="keyword">using </span>base_result = <span class="keyword">typename</span> Engine::result_type;</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>            <span class="keyword">using </span>base_unsigned = <span class="keyword">typename</span> boost::make_unsigned&lt;base_result&gt;::type;</div>
 <div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span> </div>
 <div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>            base_unsigned range = detail::subtract&lt;base_result&gt;()((eng.max)(), (eng.min)());</div>
 <div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>            base_unsigned y0_mask = (base_unsigned(2) &lt;&lt; (bits - 1)) - 1;</div>
@@ -125,8 +125,8 @@ $(document).ready(function(){initNavTree('Boost165IntFloatPair_8hpp_source.html'
 <div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>        <span class="keyword">template</span> &lt;<span class="keyword">class</span> RealType, std::<span class="keywordtype">size_t</span> w, <span class="keyword">class</span> Engine&gt;</div>
 <div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>        std::pair&lt;RealType, int&gt; generate_int_float_pair_v165(Engine&amp; eng, boost::mpl::true_)</div>
 <div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>        {</div>
-<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>            <span class="keyword">typedef</span> <span class="keyword">typename</span> Engine::result_type base_result;</div>
-<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>            <span class="keyword">typedef</span> <span class="keyword">typename</span> boost::make_unsigned&lt;base_result&gt;::type base_unsigned;</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>            <span class="keyword">using </span>base_result = <span class="keyword">typename</span> Engine::result_type;</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>            <span class="keyword">using </span>base_unsigned = <span class="keyword">typename</span> boost::make_unsigned&lt;base_result&gt;::type;</div>
 <div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span> </div>
 <div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>            base_unsigned range = detail::subtract&lt;base_result&gt;()((eng.max)(), (eng.min)());</div>
 <div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span> </div>
@@ -182,7 +182,7 @@ $(document).ready(function(){initNavTree('Boost165IntFloatPair_8hpp_source.html'
 <div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span>        <span class="keyword">template</span> &lt;<span class="keyword">class</span> RealType, std::<span class="keywordtype">size_t</span> w, <span class="keyword">class</span> Engine&gt;</div>
 <div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span>        <span class="keyword">inline</span> std::pair&lt;RealType, int&gt; generate_int_float_pair_v165(Engine&amp; eng)</div>
 <div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span>        {</div>
-<div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span>            <span class="keyword">typedef</span> <span class="keyword">typename</span> Engine::result_type base_result;</div>
+<div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span>            <span class="keyword">using </span>base_result = <span class="keyword">typename</span> Engine::result_type;</div>
 <div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span>            <span class="keywordflow">return</span> generate_int_float_pair_v165&lt;RealType, w&gt;(eng,</div>
 <div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span>                                                             boost::is_integral&lt;base_result&gt;());</div>
 <div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span>        }</div>

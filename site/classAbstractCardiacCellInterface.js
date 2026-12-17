@@ -5,7 +5,7 @@ var classAbstractCardiacCellInterface =
     [ "Compute", "classAbstractCardiacCellInterface.html#ab97ee3ddec796cd4c587f80952426ab4", null ],
     [ "ComputeExceptVoltage", "classAbstractCardiacCellInterface.html#a2a4866fc58c08a15d28fd985cf189542", null ],
     [ "GetAnyVariable", "classAbstractCardiacCellInterface.html#ad92c4f39a6b4e37b6df09325f98caba3", null ],
-    [ "GetIIonic", "classAbstractCardiacCellInterface.html#a70d5e3fc1d8cd121ee212691c6d8c55c", null ],
+    [ "GetIIonic", "classAbstractCardiacCellInterface.html#ad49376bad90e187a04bf36280fab7a83", null ],
     [ "GetIntracellularAreaStimulus", "classAbstractCardiacCellInterface.html#a27fd7e739f9cd565784a30414ebba4cf", null ],
     [ "GetIntracellularCalciumConcentration", "classAbstractCardiacCellInterface.html#a07791fb01685c880e9f6973c4ff207a0", null ],
     [ "GetIntracellularStimulus", "classAbstractCardiacCellInterface.html#aec4595c52ea397304014d13c200c63a0", null ],

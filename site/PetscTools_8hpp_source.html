@@ -23,7 +23,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="chaste-logo-60x60.jpg"/></td>
   <td id="projectalign">
-   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::09699d852e9758cb28881be1297ba7df964d3f2f</span>
+   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::1d651ff36ffffd331f400979132398cfce8b5856</span>
    </div>
   </td>
  </tr>
@@ -125,7 +125,7 @@ $(document).ready(function(){initNavTree('PetscTools_8hpp_source.html',''); init
 <div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span><span class="preprocessor">#endif</span></div>
 <div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span> </div>
 <div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span><span class="preprocessor">#if (PETSC_VERSION_MAJOR == 3 &amp;&amp; PETSC_VERSION_MINOR &lt; 2 || PETSC_VERSION_MAJOR&lt;3 ) </span><span class="comment">// Before PETSc 3.2</span></div>
-<div class="line"><a id="l00076" name="l00076"></a><span class="lineno"><a class="line" href="PetscTools_8hpp.html#ae2ff00db32a1376e3b6dea97bc390076">   76</a></span>typedef PetscTruth PetscBool;</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno"><a class="line" href="PetscTools_8hpp.html#aea8a6e0510c7ad30ab7408c7f7b2b341">   76</a></span>using PetscBool = PetscTruth;</div>
 <div class="line"><a id="l00084" name="l00084"></a><span class="lineno"><a class="line" href="PetscTools_8hpp.html#ad95ab7dc1ad0630a0e68bc2ee28da4b8">   84</a></span><span class="preprocessor">#define PETSC_DESTROY_PARAM(x) x</span></div>
 <div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span><span class="preprocessor">#else</span></div>
 <div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span><span class="preprocessor">#define PETSC_DESTROY_PARAM(x) &amp;x</span></div>
@@ -264,7 +264,7 @@ $(document).ready(function(){initNavTree('PetscTools_8hpp_source.html',''); init
 <div class="line"><a id="l00410" name="l00410"></a><span class="lineno">  410</span>         }</div>
 <div class="line"><a id="l00411" name="l00411"></a><span class="lineno">  411</span> </div>
 <div class="line"><a id="l00412" name="l00412"></a><span class="lineno">  412</span><span class="preprocessor">#if (PETSC_VERSION_MAJOR == 3 &amp;&amp; PETSC_VERSION_MINOR &gt;= 7) </span><span class="comment">// PETSc 3.7 or later</span></div>
-<div class="line"><a id="l00413" name="l00413"></a><span class="lineno">  413</span>         PetscOptionsSetValue(NULL, pOptionName, pOptionValue);</div>
+<div class="line"><a id="l00413" name="l00413"></a><span class="lineno">  413</span>         PetscOptionsSetValue(<span class="keyword">nullptr</span>, pOptionName, pOptionValue);</div>
 <div class="line"><a id="l00414" name="l00414"></a><span class="lineno">  414</span><span class="preprocessor">#else</span></div>
 <div class="line"><a id="l00415" name="l00415"></a><span class="lineno">  415</span>         PetscOptionsSetValue(pOptionName, pOptionValue);</div>
 <div class="line"><a id="l00416" name="l00416"></a><span class="lineno">  416</span><span class="preprocessor">#endif</span></div>

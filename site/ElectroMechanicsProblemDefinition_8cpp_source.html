@@ -23,7 +23,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="chaste-logo-60x60.jpg"/></td>
   <td id="projectalign">
-   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::09699d852e9758cb28881be1297ba7df964d3f2f</span>
+   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::1d651ff36ffffd331f400979132398cfce8b5856</span>
    </div>
   </td>
  </tr>
@@ -114,13 +114,13 @@ $(document).ready(function(){initNavTree('ElectroMechanicsProblemDefinition_8cpp
 <div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>      mMechanicsSolveTimestep(-1.0),</div>
 <div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>      mDeformationAffectsConductivity(false),</div>
 <div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>      mDeformationAffectsCellModels(false),</div>
-<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>      mpDefaultMaterialLaw(NULL),</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>      mpDefaultMaterialLaw(nullptr),</div>
 <div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>      mReadFibreSheetInformationFromFile(false),</div>
 <div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>      mNumIncrementsForInitialDeformation(1),</div>
 <div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>      mApplyCrossFibreTension(false),</div>
 <div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>      mSheetTensionFraction(<a class="code hl_variable" href="Exception_8hpp.html#a1cf6508cb7890768fd71b5b8ce870be9">DOUBLE_UNSET</a>),</div>
 <div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>      mSheetNormalTensionFraction(<a class="code hl_variable" href="Exception_8hpp.html#a1cf6508cb7890768fd71b5b8ce870be9">DOUBLE_UNSET</a>),</div>
-<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>      mpContractionCellFactory(NULL),</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>      mpContractionCellFactory(nullptr),</div>
 <div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>      mWeMadeCellFactory(false),</div>
 <div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>      mSolverType(IMPLICIT) <span class="comment">// default solver is implicit</span></div>
 <div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>{</div>
@@ -157,7 +157,7 @@ $(document).ready(function(){initNavTree('ElectroMechanicsProblemDefinition_8cpp
 <div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>    }</div>
 <div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span> </div>
 <div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>    <span class="comment">// Make sure we aren&#39;t overwriting a problem that has been set up with a cell factory.</span></div>
-<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>    assert(mpContractionCellFactory==NULL);</div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>    assert(mpContractionCellFactory==<span class="keyword">nullptr</span>);</div>
 <div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span> </div>
 <div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>    <a class="code hl_class" href="classAbstractContractionCellFactory.html">AbstractContractionCellFactory&lt;DIM&gt;</a>* p_factory = <span class="keyword">new</span> <a class="code hl_class" href="classLabelBasedContractionCellFactory.html">LabelBasedContractionCellFactory&lt;DIM&gt;</a>(contractionModel);</div>
 <div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>    mWeMadeCellFactory = <span class="keyword">true</span>;</div>
@@ -244,7 +244,7 @@ $(document).ready(function(){initNavTree('ElectroMechanicsProblemDefinition_8cpp
 <div class="line"><a id="l00155" name="l00155"></a><span class="lineno"><a class="line" href="classElectroMechanicsProblemDefinition.html#af9785b13dd537b157a7ba68065218842">  155</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classElectroMechanicsProblemDefinition.html#af9785b13dd537b157a7ba68065218842">ElectroMechanicsProblemDefinition&lt;DIM&gt;::SetContractionCellFactory</a>(<a class="code hl_class" href="classAbstractContractionCellFactory.html">AbstractContractionCellFactory&lt;DIM&gt;</a>* pCellFactory)</div>
 <div class="line"><a id="l00156" name="l00156"></a><span class="lineno">  156</span>{</div>
 <div class="line"><a id="l00157" name="l00157"></a><span class="lineno">  157</span>    <span class="comment">// Make sure we aren&#39;t overwriting a problem that has been set up with a cell factory already.</span></div>
-<div class="line"><a id="l00158" name="l00158"></a><span class="lineno">  158</span>    assert(mpContractionCellFactory == NULL);</div>
+<div class="line"><a id="l00158" name="l00158"></a><span class="lineno">  158</span>    assert(mpContractionCellFactory == <span class="keyword">nullptr</span>);</div>
 <div class="line"><a id="l00159" name="l00159"></a><span class="lineno">  159</span> </div>
 <div class="line"><a id="l00160" name="l00160"></a><span class="lineno">  160</span>    mpContractionCellFactory = pCellFactory;</div>
 <div class="line"><a id="l00161" name="l00161"></a><span class="lineno">  161</span>    mpContractionCellFactory-&gt;<a class="code hl_function" href="classAbstractContractionCellFactory.html#af0b2d884f738a1797fd8a322e9ea6b52">SetMechanicsMesh</a>(<span class="keyword">static_cast&lt;</span><a class="code hl_class" href="classQuadraticMesh.html">QuadraticMesh&lt;DIM&gt;</a>*<span class="keyword">&gt;</span>(&amp;(this-&gt;mrMesh)));</div>

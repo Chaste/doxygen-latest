@@ -23,7 +23,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="chaste-logo-60x60.jpg"/></td>
   <td id="projectalign">
-   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::09699d852e9758cb28881be1297ba7df964d3f2f</span>
+   <div id="projectname">Chaste<span id="projectnumber">&#160;Commit::1d651ff36ffffd331f400979132398cfce8b5856</span>
    </div>
   </td>
  </tr>
@@ -267,7 +267,7 @@ $(document).ready(function(){initNavTree('AbstractCardiacTissue_8hpp_source.html
 <div class="line"><a id="l00221" name="l00221"></a><span class="lineno">  221</span> </div>
 <div class="line"><a id="l00222" name="l00222"></a><span class="lineno">  222</span>        <span class="comment">// not archiving mpConductivityModifier for the time being (mechanics simulations are only use-case at the moment, and they</span></div>
 <div class="line"><a id="l00223" name="l00223"></a><span class="lineno">  223</span>        <span class="comment">// do not get archived...). mpConductivityModifier has to be reset to NULL upon load.</span></div>
-<div class="line"><a id="l00224" name="l00224"></a><span class="lineno">  224</span>        <a class="code hl_variable" href="classAbstractCardiacTissue.html#ad6c461d2e84a3a9026e8c6bc99c61941">mpConductivityModifier</a> = NULL;</div>
+<div class="line"><a id="l00224" name="l00224"></a><span class="lineno">  224</span>        <a class="code hl_variable" href="classAbstractCardiacTissue.html#ad6c461d2e84a3a9026e8c6bc99c61941">mpConductivityModifier</a> = <span class="keyword">nullptr</span>;</div>
 <div class="line"><a id="l00225" name="l00225"></a><span class="lineno">  225</span>    }</div>
 </div>
 <div class="line"><a id="l00226" name="l00226"></a><span class="lineno">  226</span>    BOOST_SERIALIZATION_SPLIT_MEMBER()</div>
@@ -383,7 +383,7 @@ $(document).ready(function(){initNavTree('AbstractCardiacTissue_8hpp_source.html
 <div class="line"><a id="l00535" name="l00535"></a><span class="lineno">  535</span>        <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> i=0; i&lt;num_cells; i++)</div>
 <div class="line"><a id="l00536" name="l00536"></a><span class="lineno">  536</span>        {</div>
 <div class="line"><a id="l00537" name="l00537"></a><span class="lineno">  537</span>            <a class="code hl_class" href="classAbstractDynamicallyLoadableEntity.html">AbstractDynamicallyLoadableEntity</a>* p_entity = <span class="keyword">dynamic_cast&lt;</span><a class="code hl_class" href="classAbstractDynamicallyLoadableEntity.html">AbstractDynamicallyLoadableEntity</a>*<span class="keyword">&gt;</span>(r_cells_distributed[i]);</div>
-<div class="line"><a id="l00538" name="l00538"></a><span class="lineno">  538</span>            <span class="keywordtype">bool</span> is_dynamic = (p_entity != NULL);</div>
+<div class="line"><a id="l00538" name="l00538"></a><span class="lineno">  538</span>            <span class="keywordtype">bool</span> is_dynamic = (p_entity != <span class="keyword">nullptr</span>);</div>
 <div class="line"><a id="l00539" name="l00539"></a><span class="lineno">  539</span>            archive &amp; is_dynamic;</div>
 <div class="line"><a id="l00540" name="l00540"></a><span class="lineno">  540</span>            <span class="keywordflow">if</span> (is_dynamic)</div>
 <div class="line"><a id="l00541" name="l00541"></a><span class="lineno">  541</span>            {</div>
@@ -424,7 +424,7 @@ $(document).ready(function(){initNavTree('AbstractCardiacTissue_8hpp_source.html
 <div class="line"><a id="l00586" name="l00586"></a><span class="lineno">  586</span>            <span class="comment">// Paranoia</span></div>
 <div class="line"><a id="l00587" name="l00587"></a><span class="lineno">  587</span>            <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> i=0; i&lt;<a class="code hl_variable" href="classAbstractCardiacTissue.html#abdcc6b5f783233ff10f1a382dc18f15b">mCellsDistributed</a>.size(); i++)</div>
 <div class="line"><a id="l00588" name="l00588"></a><span class="lineno">  588</span>            {</div>
-<div class="line"><a id="l00589" name="l00589"></a><span class="lineno">  589</span>                assert(<a class="code hl_variable" href="classAbstractCardiacTissue.html#abdcc6b5f783233ff10f1a382dc18f15b">mCellsDistributed</a>[i] == NULL);</div>
+<div class="line"><a id="l00589" name="l00589"></a><span class="lineno">  589</span>                assert(<a class="code hl_variable" href="classAbstractCardiacTissue.html#abdcc6b5f783233ff10f1a382dc18f15b">mCellsDistributed</a>[i] == <span class="keyword">nullptr</span>);</div>
 <div class="line"><a id="l00590" name="l00590"></a><span class="lineno">  590</span>            }</div>
 <div class="line"><a id="l00591" name="l00591"></a><span class="lineno">  591</span><span class="preprocessor">#endif</span></div>
 <div class="line"><a id="l00592" name="l00592"></a><span class="lineno">  592</span>        }</div>
@@ -493,7 +493,7 @@ $(document).ready(function(){initNavTree('AbstractCardiacTissue_8hpp_source.html
 <div class="line"><a id="l00655" name="l00655"></a><span class="lineno">  655</span>            }</div>
 <div class="line"><a id="l00656" name="l00656"></a><span class="lineno">  656</span>            <a class="code hl_class" href="classAbstractCardiacCellInterface.html">AbstractCardiacCellInterface</a>* p_cell;</div>
 <div class="line"><a id="l00657" name="l00657"></a><span class="lineno">  657</span>            archive &amp; p_cell;</div>
-<div class="line"><a id="l00658" name="l00658"></a><span class="lineno">  658</span>            <a class="code hl_class" href="classAbstractCardiacCellInterface.html">AbstractCardiacCellInterface</a>* p_purkinje_cell = NULL;</div>
+<div class="line"><a id="l00658" name="l00658"></a><span class="lineno">  658</span>            <a class="code hl_class" href="classAbstractCardiacCellInterface.html">AbstractCardiacCellInterface</a>* p_purkinje_cell = <span class="keyword">nullptr</span>;</div>
 <div class="line"><a id="l00659" name="l00659"></a><span class="lineno">  659</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="classAbstractCardiacTissue.html#a97210a0efa5ecb81a26d01a927810042">mHasPurkinje</a>)</div>
 <div class="line"><a id="l00660" name="l00660"></a><span class="lineno">  660</span>            {</div>
 <div class="line"><a id="l00661" name="l00661"></a><span class="lineno">  661</span>                archive &amp; p_purkinje_cell;</div>
@@ -529,17 +529,17 @@ $(document).ready(function(){initNavTree('AbstractCardiacTissue_8hpp_source.html
 <div class="line"><a id="l00691" name="l00691"></a><span class="lineno">  691</span>                <span class="comment">// Note that the original local_index was relative to the archived partition (distributed vector)</span></div>
 <div class="line"><a id="l00692" name="l00692"></a><span class="lineno">  692</span>                <span class="comment">// The new_local_index is local relative to the new partition in memory</span></div>
 <div class="line"><a id="l00693" name="l00693"></a><span class="lineno">  693</span>                <span class="keywordtype">unsigned</span> new_local_index = global_index - p_mesh_factory-&gt;<a class="code hl_function" href="classDistributedVectorFactory.html#a32b26bc9a9e3be1fad359e4e35c8cd78">GetLow</a>();</div>
-<div class="line"><a id="l00694" name="l00694"></a><span class="lineno">  694</span>                assert(<a class="code hl_variable" href="classAbstractCardiacTissue.html#abdcc6b5f783233ff10f1a382dc18f15b">mCellsDistributed</a>[new_local_index] == NULL);</div>
+<div class="line"><a id="l00694" name="l00694"></a><span class="lineno">  694</span>                assert(<a class="code hl_variable" href="classAbstractCardiacTissue.html#abdcc6b5f783233ff10f1a382dc18f15b">mCellsDistributed</a>[new_local_index] == <span class="keyword">nullptr</span>);</div>
 <div class="line"><a id="l00695" name="l00695"></a><span class="lineno">  695</span>                <a class="code hl_variable" href="classAbstractCardiacTissue.html#abdcc6b5f783233ff10f1a382dc18f15b">mCellsDistributed</a>[new_local_index] = p_cell;</div>
 <div class="line"><a id="l00696" name="l00696"></a><span class="lineno">  696</span>                <span class="keywordflow">if</span> (<a class="code hl_variable" href="classAbstractCardiacTissue.html#a97210a0efa5ecb81a26d01a927810042">mHasPurkinje</a>)</div>
 <div class="line"><a id="l00697" name="l00697"></a><span class="lineno">  697</span>                {</div>
-<div class="line"><a id="l00698" name="l00698"></a><span class="lineno">  698</span>                    assert(<a class="code hl_variable" href="classAbstractCardiacTissue.html#aa0e7546cdf5925d5ae7682289b0bb1f5">mPurkinjeCellsDistributed</a>[new_local_index] == NULL);</div>
+<div class="line"><a id="l00698" name="l00698"></a><span class="lineno">  698</span>                    assert(<a class="code hl_variable" href="classAbstractCardiacTissue.html#aa0e7546cdf5925d5ae7682289b0bb1f5">mPurkinjeCellsDistributed</a>[new_local_index] == <span class="keyword">nullptr</span>);</div>
 <div class="line"><a id="l00699" name="l00699"></a><span class="lineno">  699</span>                    <a class="code hl_variable" href="classAbstractCardiacTissue.html#aa0e7546cdf5925d5ae7682289b0bb1f5">mPurkinjeCellsDistributed</a>[new_local_index] = p_purkinje_cell;</div>
 <div class="line"><a id="l00700" name="l00700"></a><span class="lineno">  700</span>                }</div>
 <div class="line"><a id="l00701" name="l00701"></a><span class="lineno">  701</span>            }</div>
 <div class="line"><a id="l00702" name="l00702"></a><span class="lineno">  702</span>            <span class="keywordflow">else</span> <span class="keywordflow">if</span> (halo)</div>
 <div class="line"><a id="l00703" name="l00703"></a><span class="lineno">  703</span>            {</div>
-<div class="line"><a id="l00704" name="l00704"></a><span class="lineno">  704</span>                assert(<a class="code hl_variable" href="classAbstractCardiacTissue.html#a842622e20f8ea2ae46e066d12a916044">mHaloCellsDistributed</a>[halo_position-&gt;second] == NULL);</div>
+<div class="line"><a id="l00704" name="l00704"></a><span class="lineno">  704</span>                assert(<a class="code hl_variable" href="classAbstractCardiacTissue.html#a842622e20f8ea2ae46e066d12a916044">mHaloCellsDistributed</a>[halo_position-&gt;second] == <span class="keyword">nullptr</span>);</div>
 <div class="line"><a id="l00705" name="l00705"></a><span class="lineno">  705</span>                <a class="code hl_variable" href="classAbstractCardiacTissue.html#a842622e20f8ea2ae46e066d12a916044">mHaloCellsDistributed</a>[halo_position-&gt;second] = p_cell;</div>
 <div class="line"><a id="l00706" name="l00706"></a><span class="lineno">  706</span>            }</div>
 <div class="line"><a id="l00707" name="l00707"></a><span class="lineno">  707</span>            <span class="keywordflow">else</span></div>
