@@ -1,6 +1,5 @@
 var NAVTREEINDEX36 =
 {
-"classNodesOnlyMesh.html#abc7aa9f16b271161b5d3e617cfef3032":[1,0,484,64],
 "classNodesOnlyMesh.html#ac140afb47edd7b3373582924db4df035":[1,0,484,37],
 "classNodesOnlyMesh.html#ac6472bf2d5c06f1a3b775b7ded509f6e":[1,0,484,3],
 "classNodesOnlyMesh.html#ac8602be03110821cef09f7d3f81e4548":[1,0,484,18],
@@ -249,5 +248,6 @@ var NAVTREEINDEX36 =
 "classOperatorSplittingMonodomainSolver.html#ab90e70668a8d6342b944837e84cda650":[1,0,507,11],
 "classOperatorSplittingMonodomainSolver.html#ac125c792cda1a8aac502c44391edb537":[1,0,507,8],
 "classOperatorSplittingMonodomainSolver.html#ad2f445e13703a8f715a9c451db8abfc1":[1,0,507,9],
-"classOrthotropicConductivityTensors.html":[1,0,508]
+"classOrthotropicConductivityTensors.html":[1,0,508],
+"classOrthotropicConductivityTensors.html#adddaf5ba2c5779b9aaca8174f9e7c9a0":[1,0,508,0]
 };

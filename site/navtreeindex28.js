@@ -1,6 +1,5 @@
 var NAVTREEINDEX28 =
 {
-"classHeartConfig.html#a1310e3597293f259dc41aaacea64b7f7":[1,0,388,21],
 "classHeartConfig.html#a13d8d5bf14ff8f52ccced4d9d10a9922":[1,0,388,14],
 "classHeartConfig.html#a1471127f954fea7a8eb5811ec448f0cc":[1,0,388,179],
 "classHeartConfig.html#a16bdac7c8f00948b957b99d4c606bf80":[1,0,388,138],
@@ -249,5 +248,6 @@ var NAVTREEINDEX28 =
 "classHeartGeometryInformation.html#a404ad6ad449dff2dc3d51ec5d27ad2e9":[1,0,392,3],
 "classHeartGeometryInformation.html#a5c96a29f29be295d19556a5e1d6c5527":[1,0,392,10],
 "classHeartGeometryInformation.html#a631e7f4468e1ef847e6ffb58950fcdcf":[1,0,392,12],
-"classHeartGeometryInformation.html#a682fb0a93af002b4f4365a2730bfdfab":[1,0,392,32]
+"classHeartGeometryInformation.html#a682fb0a93af002b4f4365a2730bfdfab":[1,0,392,32],
+"classHeartGeometryInformation.html#a69b793eafa71e6402eba2b25100ed6d0":[1,0,392,11]
 };

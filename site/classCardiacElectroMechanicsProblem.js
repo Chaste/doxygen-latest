@@ -5,7 +5,6 @@ var classCardiacElectroMechanicsProblem =
     [ "DetermineWatchedNodes", "classCardiacElectroMechanicsProblem.html#a809fb4d4726df374ae8544c1190da2af", null ],
     [ "GetMechanicsSolver", "classCardiacElectroMechanicsProblem.html#afbe7572396907a08795869834baeecfa", null ],
     [ "Initialise", "classCardiacElectroMechanicsProblem.html#a36f370f8e03572c6780e9c8d0b204bae", null ],
-    [ "Max", "classCardiacElectroMechanicsProblem.html#a1b6de8d366c3cc066dfc94de56ce9613", null ],
     [ "OnEndOfTimeStep", "classCardiacElectroMechanicsProblem.html#a23e8c9ecfbbce9ec993893c6b588a8ea", null ],
     [ "PrepareForSolve", "classCardiacElectroMechanicsProblem.html#a65396a2c70984dd8cf9c4051767c752a", null ],
     [ "rCalculateModifiedConductivityTensor", "classCardiacElectroMechanicsProblem.html#ab20e1cbd73a6b3296e6c831b28629e7f", null ],
