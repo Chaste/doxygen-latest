@@ -1,5 +1,8 @@
 var NAVTREEINDEX41 =
 {
+"classSphereGeometryBoundaryCondition.html#ac98d07dd8f7b70e16ccb9a01abf56b9c":[1,0,599,7],
+"classSphereGeometryBoundaryCondition.html#ad637d2e9c0fa2cc3005f495c14deb9d8":[1,0,599,8],
+"classSphereGeometryBoundaryCondition.html#aefae240dfff4b4d9fa511326dc1b71f5":[1,0,599,1],
 "classSteadyStateRestitutionStimulus.html":[1,0,601],
 "classSteadyStateRestitutionStimulus.html#a007c00ca2adb5f2a3a7b819d64a626e9":[1,0,601,1],
 "classSteadyStateRestitutionStimulus.html#a60c96fe419e00396def150bebbf006e7":[1,0,601,0],
@@ -246,8 +249,5 @@ var NAVTREEINDEX41 =
 "classTimer.html":[1,0,626],
 "classTimer.html#a450d65a94c000ab612e84951068e1237":[1,0,626,3],
 "classTimer.html#a452a4702a00ee933fe00b8fe176f7a0a":[1,0,626,5],
-"classTimer.html#a522bfd6c51ae92bfff3a268ae5e824ab":[1,0,626,2],
-"classTimer.html#a8945ecc944ec54da1191a2e9eeee335f":[1,0,626,1],
-"classTimer.html#abee36a752625ebb88c77e41979e8b3d6":[1,0,626,0],
-"classTimer.html#ae7c0c1e7d12de4b8a6e7c64e451cdd2a":[1,0,626,4]
+"classTimer.html#a522bfd6c51ae92bfff3a268ae5e824ab":[1,0,626,2]
 };

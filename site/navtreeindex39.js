@@ -1,5 +1,8 @@
 var NAVTREEINDEX39 =
 {
+"classPseudoEcgCalculator.html#ade4785423377d0e7cbdc47f822e3fb75":[1,0,550,7],
+"classPurkinjeVentricularJunctionStimulus.html":[1,0,551],
+"classPurkinjeVentricularJunctionStimulus.html#a1b798951d966aea7ed18812c0ce5bb59":[1,0,551,0],
 "classPurkinjeVentricularJunctionStimulus.html#a2397da0e27efacfcd571493a01ba3d92":[1,0,551,6],
 "classPurkinjeVentricularJunctionStimulus.html#a29d997e7e5f952cac2b5b7c37a9ff0d8":[1,0,551,8],
 "classPurkinjeVentricularJunctionStimulus.html#a403f6576c7c718107df579ebdf335a8c":[1,0,551,2],
@@ -246,8 +249,5 @@ var NAVTREEINDEX39 =
 "classS1S2Stimulus.html#afdc69dc1244642400f956d3b9e712bb4":[1,0,574,4],
 "classS1S2Stimulus.html#afef278a0f24b2f4cda9de04e14e56432":[1,0,574,5],
 "classSchmidCostaExponentialLaw2d.html":[1,0,575],
-"classSchmidCostaExponentialLaw2d.html#a3f86f0604c3016254ceab03309e45c74":[1,0,575,2],
-"classSchmidCostaExponentialLaw2d.html#a4316f3ec4b0ebe249c1be66bcfd30690":[1,0,575,5],
-"classSchmidCostaExponentialLaw2d.html#a53394b19607dfd6c9a8f586e4c8bd308":[1,0,575,4],
-"classSchmidCostaExponentialLaw2d.html#a5c1107e363dbae69ad9753f36ea292e7":[1,0,575,7]
+"classSchmidCostaExponentialLaw2d.html#a3f86f0604c3016254ceab03309e45c74":[1,0,575,2]
 };

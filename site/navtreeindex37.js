@@ -1,5 +1,8 @@
 var NAVTREEINDEX37 =
 {
+"classOperatorSplittingMonodomainSolver.html#ad2f445e13703a8f715a9c451db8abfc1":[1,0,507,9],
+"classOrthotropicConductivityTensors.html":[1,0,508],
+"classOrthotropicConductivityTensors.html#adddaf5ba2c5779b9aaca8174f9e7c9a0":[1,0,508,0],
 "classOutputDirectoryFifoQueue.html":[1,0,511],
 "classOutputDirectoryFifoQueue.html#a15d8f3113b32d8de96e5f47da4a550fa":[1,0,511,3],
 "classOutputDirectoryFifoQueue.html#a20cf31e49e3d071d950b36a4675ddbbb":[1,0,511,4],
@@ -152,8 +155,8 @@ var NAVTREEINDEX37 =
 "classPetscMatTools.html#ad78e39050573affee9679e2b5b2807fd":[1,0,527,4],
 "classPetscMatTools.html#ae34f801127811d479e384e725514c9bb":[1,0,527,14],
 "classPetscSetup.html":[1,0,528],
-"classPetscSetup.html#a98ae54c7070e599dae5d812ff4ca1684":[1,0,528,0],
 "classPetscSetup.html#a98ae54c7070e599dae5d812ff4ca1684":[1,0,528,1],
+"classPetscSetup.html#a98ae54c7070e599dae5d812ff4ca1684":[1,0,528,0],
 "classPetscSetup.html#ad8778f7766eb4be4dbfd98d1bed642f0":[1,0,528,3],
 "classPetscSetup.html#ad8778f7766eb4be4dbfd98d1bed642f0":[1,0,528,2],
 "classPetscSetupUtils.html":[1,0,529],
@@ -246,8 +249,5 @@ var NAVTREEINDEX37 =
 "classPlaneBoundaryCondition.html#ad6ec9bb8346b5d5444b978aaddcc4eb9":[1,0,534,5],
 "classPlaneBoundaryCondition.html#ae26eb58da035548f4f0e0a6af9af917b":[1,0,534,1],
 "classPlaneBoundaryCondition.html#ae5c8aaf1ef5e0b511f1e25e4f1ef7072":[1,0,534,12],
-"classPlaneBoundaryCondition.html#ae6f165e864938e58b9859d6fe85c74c5":[1,0,534,7],
-"classPlaneStimulusCellFactory.html":[1,0,535],
-"classPlaneStimulusCellFactory.html#a38bf05d5a800c0434e60f7435c10c10f":[1,0,535,1],
-"classPlaneStimulusCellFactory.html#aa1c0bc08689a1820237e1d119ad1a553":[1,0,535,0]
+"classPlaneBoundaryCondition.html#ae6f165e864938e58b9859d6fe85c74c5":[1,0,534,7]
 };

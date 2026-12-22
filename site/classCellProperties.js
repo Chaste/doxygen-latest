@@ -1,6 +1,7 @@
 var classCellProperties =
 [
     [ "CellProperties", "classCellProperties.html#ab16ae632d11686acf4a12725c0ced497", null ],
+    [ "CellProperties", "classCellProperties.html#a2c3c7c8a990004fb336bae420c682393", null ],
     [ "CalculateActionPotentialDurations", "classCellProperties.html#a8a90b8eae0e383fd7df237da487a7859", null ],
     [ "CalculateProperties", "classCellProperties.html#ac227be9d1633ef96c7a5ef79855a2d5e", null ],
     [ "CheckExceededThreshold", "classCellProperties.html#a36b70edeb1ad9e1fece9a049925026fe", null ],
@@ -31,6 +32,7 @@ var classCellProperties =
     [ "mMaxUpstrokeVelocities", "classCellProperties.html#a4b4d1239a94273c63d4c2f52ad52b25d", null ],
     [ "mOnsets", "classCellProperties.html#a1353e79961ed1e48cd9bb33949e04316", null ],
     [ "mPeakValues", "classCellProperties.html#a33e6a2ce1847814909d42e96d2c57256", null ],
+    [ "mpVoltageDerivative", "classCellProperties.html#aabe89b15d321c37e9e2fd501fcab7574", null ],
     [ "mRestingValues", "classCellProperties.html#a61ffbc14b66612ed37ec6030dcaf752c", null ],
     [ "mrTime", "classCellProperties.html#a2b8cebf49cba9c8bc277f237986b3671", null ],
     [ "mrVoltage", "classCellProperties.html#acb35e82b54d57a23177d9b127543b56a", null ],

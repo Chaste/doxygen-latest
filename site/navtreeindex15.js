@@ -1,5 +1,6 @@
 var NAVTREEINDEX15 =
 {
+"classAbstractUpdateRule.html#a8af3c97d6fe31cc59a89649c8f4d40b6":[1,0,132,3],
 "classAbstractUpdateRule.html#a8f00a64a52ce5acc4748c2464ba8d18d":[1,0,132,4],
 "classAbstractUpdateRule.html#ac98d07dd8f7b70e16ccb9a01abf56b9c":[1,0,132,5],
 "classAbstractUpdateRule.html#adcc99045f597d5437af76b52ea0f82a4":[1,0,132,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX15 =
 "classBackwardEulerIvpOdeSolver.html#a92e1c3a8400f196f77b5804833dbb9f6":[1,0,153,10],
 "classBackwardEulerIvpOdeSolver.html#aae3859dc5a1680fbd859bf4d9143edd0":[1,0,153,8],
 "classBackwardEulerIvpOdeSolver.html#ac0d5f0cf43ac2e6af664d3dc843768ea":[1,0,153,3],
-"classBackwardEulerIvpOdeSolver.html#ac98d07dd8f7b70e16ccb9a01abf56b9c":[1,0,153,12],
-"classBackwardEulerIvpOdeSolver.html#acd4a7959ea83ad8539253bc7644e9f38":[1,0,153,13]
+"classBackwardEulerIvpOdeSolver.html#ac98d07dd8f7b70e16ccb9a01abf56b9c":[1,0,153,12]
 };

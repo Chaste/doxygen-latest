@@ -27,6 +27,7 @@ var classAbstractCvodeSystem =
     [ "SetupCvode", "classAbstractCvodeSystem.html#a51add75a4d081fb996d901719234b214", null ],
     [ "Solve", "classAbstractCvodeSystem.html#a3174dd94d94a9c2fe474925206e0dd44", null ],
     [ "Solve", "classAbstractCvodeSystem.html#a9d579f823bf5126752ad022016dfc577", null ],
+    [ "SolveAndRecordInternalSteps", "classAbstractCvodeSystem.html#a2ccd231249eb057c74274deaa09fe7fd", null ],
     [ "mAbsTol", "classAbstractCvodeSystem.html#a5a3a741308325ad0fe14b035cfc428e5", null ],
     [ "mForceMinimalReset", "classAbstractCvodeSystem.html#aed4a5bf116657df41e5edf463d34faa1", null ],
     [ "mForceReset", "classAbstractCvodeSystem.html#a437f174b7c0035e5f0a6367784bdec1f", null ],
